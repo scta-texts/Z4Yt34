@@ -1,0 +1,139 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1167-d1e109": {
+    "summary": "The chapter rubric: \"Three rules by which external judgments of faith are to be guided\" (\"Caput decimum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "iudicia externa fidei",
+      "regulae iudicandi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1167-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1167-d1e119": {
+    "summary": "First rule: the accused's own testimony against himself, especially voluntary confession. Confession extracted by torture is also valid in external courts under civil and canon law, but Cano leaves that topic to jurists and private conversation. The rule does not mean that the accused, who may not understand what heresy is, judges his own heresy. He testifies to his words, deeds and conscience, and the judges, who must keep the concept of heresy before their eyes, infer heresy from these. Two anecdotes. Vitoria once met a man who insisted he was a heretic because he 'held against the catholic faith', yet he denied that the catholic faith was false. Vitoria laughed and told him that the more he thought himself a heretic, the less he was one, since he believed himself in error precisely when he opposed the faith. Cano himself was once asked by the judges of faith to censure the errors of a man who had come to the tribunal voluntarily on his confessor's advice and confessed many heresies. The errors drew on Arius, Macedonius, Wyclif and Luther, but had no connection or coherence, which suggested madness rather than heresy. Cano asked to see the prisoner, found him of unsound mind, persuaded the reluctant judges, and the man was sent home to his parents without punishment. Such matters are not for theologians to legislate, but they belong to the use jurists make of the theological loci.",
+    "claims": [
+      "The accused's own testimony, especially voluntary confession, is admissible evidence of heresy in external courts.",
+      "The accused does not judge his own heresy. Judges must infer it from his words, deeds and mind, keeping the true concept of heresy in view.",
+      "One who believes he is in error precisely because he contradicts catholic faith is not a heretic (Vitoria's anecdote).",
+      "A confession of many unconnected heresies may indicate insanity rather than heresy, and judges should examine the confessor's mind before condemning."
+    ],
+    "concepts": [
+      "confessio rei",
+      "tormenta",
+      "forum externum",
+      "iudices fidei",
+      "amentia",
+      "Vitoria",
+      "inquisitio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1167-d1e109",
+        "Z4Yt34-d1e1156-d1e2154"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1167-d1e275": {
+    "summary": "Second rule, from Aquinas: if the error concerns matters that the person cannot plausibly be ignorant are of catholic faith, judges may safely pronounce heresy. Examples: a commoner who denies that Christ was crucified, died and rose, or says prayer for the dead is useless, or that God neither rewards nor punishes. Or a long-trained scholastic theologian who denies the filioque, makes Father and Son two principles of the Spirit, denies the three parts of penance, denies that Christians may ever wage war, or denies that a bishop is superior to a simple priest. Cano believes judges have sometimes erred through excessive leniency or ignorance. He recalls recent cases of theologians thought very learned who were caught in errors plainly Lutheran and contrary to the Church's faith, yet were made to abjure only as 'suspect' rather than convicted. By common law and reason the verdict was easy, since no one can plausibly be ignorant of what he has long studied. He refrains from listing their errors because the accused are now dead, though he wanted to warn future judges not to mistake laxity for mercy, since what is done by example is thought to be done by right. He warns jurists that pertinacy does not exist only in those who have despised judges' warnings. True heretical pertinacy exists beforehand in those who know their views contradict the Church's faith. The common voice of all the faithful counts for a thousand warnings, and despising it is worse than despising six hundred warnings of theologians or judges.",
+    "claims": [
+      "When an error concerns matters that the person cannot plausibly be ignorant are of faith, judges may safely pronounce heresy (Aquinas).",
+      "A commoner who denies Christ's death and resurrection, or a trained theologian who denies the filioque or episcopal superiority, cannot plausibly claim ignorance.",
+      "Judges have sometimes erred by excessive leniency, as in recent cases where learned theologians holding plainly Lutheran errors were made to abjure only as suspects.",
+      "Leniency toward the guilty is not mercy and sets a dangerous precedent.",
+      "Heretical pertinacy can exist without any warning from judges, in anyone who knows his views contradict the Church's faith. The common sense of the faithful counts for a thousand warnings."
+    ],
+    "concepts": [
+      "ignorantia improbabilis",
+      "praesumptio pertinaciae",
+      "iudices fidei",
+      "abiuratio de suspicione",
+      "haeresis Lutherana",
+      "sensus fidelium",
+      "severitas et clementia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1167-d1e119",
+        "Z4Yt34-d1e1167-d1e418"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1167-d1e418": {
+    "summary": "Third rule: when judges doubt someone's pertinacy, they must settle two things. The first belongs to theologians, from whom jurists must borrow it: whether the error clearly contradicts catholic faith. This excludes heresy if the opposed dogma is not certainly of faith or if the conflict is obscure and a matter of opinion. Example: some think it heresy to deny that Paul wrote Hebrews while holding it canonical. Cano thinks that, apart from a Church definition, faith is not endangered by ignorance of a canonical book's author, so in Jerome's time such an error would not have been heresy. Similarly, that we need special divine help to believe, hope and love is certain dogma. Denying infused habits of hope and charity may conflict with it, but not manifestly, so before Trent it was rash and impudent, not even suspect of heresy. So judges must consult learned, experienced theologians who know which loci are certain and which only probable. The second thing, shared by theologians and jurists: establishing pertinacy. If it cannot be inferred from earlier words, deeds or the person's condition, the best method is to show him a certain mark of the catholic truth he contradicts, such as a clear scriptural text, a general council's definition, or a settled decree of the Apostolic See. If he yields, that is very probable evidence of ignorance. If he resists, especially if he is not uneducated, it is most certain evidence of pertinacy. For the very uneducated, the rough rule is the Church's common sense: if he opposes it while seeing everyone against him, he is pertinacious. This does not require polling the whole world. Practical prudence suffices, as one need not test every fire to convict someone who denies that fire heats, so opposing all the faithful of one's province or city suffices. Cano admits these rules fit ordinary prudence more than strict science, since such cases are conjectural and judges try to penetrate hearts through signs.",
+    "claims": [
+      "When pertinacy is doubtful, judges must first learn from theologians whether the error clearly contradicts catholic faith. Heresy is excluded if the dogma is uncertain or the contradiction obscure.",
+      "Apart from a Church definition, ignorance of the author of a canonical book (for example, whether Paul wrote Hebrews) does not endanger faith, provided its canonicity is held.",
+      "Before Trent, denying infused habits of hope and charity was rash but not heresy, because its conflict with dogma was probable, not manifest.",
+      "Judges must consult learned and experienced theologians who can tell certain loci from merely probable ones.",
+      "The best test of pertinacy is to show the accused a certain mark of the truth he contradicts. Yielding indicates ignorance, and resisting proves pertinacy, especially in the educated.",
+      "For the very uneducated, persisting against the common sense of the faithful of one's province or city indicates pertinacy.",
+      "Rules for judging heresy belong to practical prudence rather than strict science, since judges must infer interior states from signs."
+    ],
+    "concepts": [
+      "dubium de pertinacia",
+      "consilium theologorum",
+      "repugnantia manifesta",
+      "auctor epistolae ad Hebraeos",
+      "habitus infusi",
+      "concilium Tridentinum",
+      "notae veritatis catholicae",
+      "sensus fidelium",
+      "prudentia iudicialis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1167-d1e275",
+        "Z4Yt34-d1e1134-d1e146"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1167": {
+    "summary": "Chapter 8 of Book XII gives three practical rules for external judgments of heresy, applying the preceding definition to the work of inquisitors and jurists. (1) The accused's own testimony, especially voluntary confession, is valid evidence. But the judges, not the accused, must judge whether it amounts to heresy. Two anecdotes illustrate this: Vitoria's man who called himself a heretic while believing the faith true, and Cano's own intervention to free a self-accused madman whose confessed heresies had no coherence. (2) Following Aquinas, when someone errs about matters he cannot plausibly be ignorant are of faith (a commoner denying the resurrection, a theologian denying the filioque), judges may pronounce heresy. Cano criticizes recent lenient treatment of learned Lutheranizing theologians as mere suspects, and insists that pertinacy exists before any warning in those who know they contradict the Church, whose common voice counts for a thousand warnings. (3) In doubtful cases, judges must first learn from competent theologians whether the error clearly contradicts certain dogma (not, for example, the authorship of Hebrews, or infused habits before Trent). Then they must test pertinacy by presenting a certain mark of catholic truth, and for the very uneducated, the common sense of the local faithful. Cano admits that these are rules of prudence for conjectural cases.",
+    "claims": [
+      "Voluntary confession is valid evidence, but judges must assess whether what is confessed is truly heresy.",
+      "Error about matters one cannot plausibly be ignorant are of faith justifies a verdict of heresy.",
+      "Pertinacy can exist without judicial warnings, in anyone who knows he contradicts the Church's common faith.",
+      "In doubtful cases, judges must consult competent theologians on whether the error manifestly contradicts certain dogma, then test pertinacy by presenting a certain mark of catholic truth.",
+      "Judgments of heresy are matters of practical prudence about conjectural signs of interior states."
+    ],
+    "concepts": [
+      "iudicia externa fidei",
+      "confessio rei",
+      "praesumptio pertinaciae",
+      "consilium theologorum",
+      "notae veritatis catholicae",
+      "sensus fidelium",
+      "inquisitio",
+      "prudentia iudicialis"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1167-d1e109",
+        "Z4Yt34-d1e1167-d1e119",
+        "Z4Yt34-d1e1167-d1e275",
+        "Z4Yt34-d1e1167-d1e418"
+      ]
+    }
+  }
+}

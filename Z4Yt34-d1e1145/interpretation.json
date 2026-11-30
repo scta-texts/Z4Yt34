@@ -1,0 +1,107 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1145-d1e109": {
+    "summary": "The chapter rubric: \"On the various grades of error, and first on heresy or the heretical proposition\" (\"Caput octavum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "gradus errorum",
+      "haeresis",
+      "propositio haeretica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1145-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1145-d1e119": {
+    "summary": "Before defining the grades of censured propositions, Cano asks whether everything required to make someone a heretic is also required for a proposition to be heresy. One group (Ockham, Dialogus I.2.11; Torquemada; Adrian VI on Sentences IV; Alfonso de Castro, De iusta haereticorum punitione I.1) holds that every proposition contrary to the truth of faith is heresy even when ignorantly defended without pertinacy, although only a pertinacious person is a heretic. Their reasons: otherwise the same proposition, such as 'Moses was an Egyptian', would be heresy from a learned man and not from a peasant, making the proposition depend on who asserts it. A catholic truth is catholic whoever asserts it, so its contrary is heresy absolutely. Cano adds their strongest argument, which they omit: theologians judge whether a proposition is heretical without inquiring into the speaker. Hence the Church's definition only declares what was already heretical. Others, Cajetan (on ST II-II q.11 a.1) and Aquinas (on 1 Corinthians 11, lect. 4), disagree. Their reasons: Constance's distinction of heretical, erroneous and savouring-of-heresy propositions would be hard to keep if every error in faith were heresy before definition. Canon law speaks of new and old heresies. Pertinacy belongs to the heretic and so to heresy, as 'heretic' is named from heresy as 'white' from whiteness, and fornication cannot exist where there is no fornicator. Heresy is a sin of will as well as intellect. The act of catholic faith is assent to what the Church has defined, so heresy requires opposing defined truth. And no one would have called it heresy to deny that the divine persons are distinguished by relations before the Church defined it.",
+    "claims": [
+      "Ockham, Torquemada, Adrian VI and Alfonso de Castro hold that any proposition contrary to the truth of faith is heresy, even when held ignorantly and without pertinacy.",
+      "Their argument: a proposition's truth or falsity does not depend on who asserts it, so its heretical character should not either, and the Church's definition only declares what was already heretical.",
+      "Cajetan and Aquinas hold that heresy requires pertinacy and opposition to a truth certainly defined as catholic.",
+      "Their argument: Constance's grades of censure, canon law's 'new' and 'old' heresies, the derivation of 'heretic' from 'heresy', and heresy being a sin of the will all show that heresy cannot exist without a heretic."
+    ],
+    "concepts": [
+      "haeresis",
+      "haereticus",
+      "pertinacia",
+      "propositio haeretica",
+      "ignorantia",
+      "definitio ecclesiae",
+      "veritas catholica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1145-d1e109",
+        "Z4Yt34-d1e1145-d1e314",
+        "Z4Yt34-d1e1134-d1e1130"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1145-d1e314": {
+    "summary": "Cano sides with the more common view. Speaking properly, heresy requires the same conditions as a heretic, since heresy is a crime that denominates its subject: whoever can rightly be branded with heresy is a heretic. A spoken or written proposition is called heretical only improperly, as urine is called healthy, because it is usually a sign of heresy, even when the speaker is excused by ignorance. The other view is true in that sense, or in the sense of heresy 'by genus and object', as Jacob's union with Leah is fornication by kind. Scholastics speaking strictly, however, would not call it fornication. So there is no heresy proper without pertinacy and the other conditions of the crime. Not every error contrary to faith is heresy, as not everything contrary to white is black. Inchoate errors approach heresy as yellow or pale approach the opposite of white, or as an embryo is a human only in a qualified sense. Heresy opposes faith formally, not only materially. A believer who errs through culpable ignorance contradicts faith logically and may sin mortally, but unless he knowingly and willingly separates himself from catholic dogma, he founds no sect and commits no heresy. Moral opposition depends on the subject and the will. The same error, 'Christ is not true God', is Jewish unbelief in a Jew, pagan unbelief in a pagan, and heresy in a Christian. So defining heresy merely as 'error contrary to catholic truth' is bad, since it fits all unbelief. The scholastic definition is right: heresy is the pertinacious error of one who has professed the faith, manifestly contrary to a truth certainly catholic.",
+    "claims": [
+      "In the proper sense, heresy requires everything required for a heretic, including pertinacy, because heresy is a crime that denominates its subject.",
+      "A spoken or written proposition is called heretical only improperly, as a usual sign of heresy, even when the speaker is excused by ignorance.",
+      "Not every error contrary to faith is heresy. Inchoate errors approach heresy as imperfect forms approach the perfect.",
+      "Heresy opposes faith formally and morally, not merely materially or logically. A believer erring through culpable ignorance, without knowingly separating himself from dogma, is not a heretic, though he may sin mortally.",
+      "The same error is Jewish unbelief in a Jew, pagan unbelief in a pagan, and heresy in a Christian. The kind of unbelief depends on the person's profession.",
+      "Heresy is properly defined as the pertinacious error of one who has professed the faith, manifestly contrary to a truth certainly catholic."
+    ],
+    "concepts": [
+      "haeresis",
+      "pertinacia",
+      "propositio haeretica ut signum",
+      "repugnantia formalis et materialis",
+      "repugnantia moralis et dialectica",
+      "species infidelitatis",
+      "definitio haeresis",
+      "error inchoatus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1145-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1145": {
+    "summary": "Chapter 6 of Book XII begins Cano's treatment of the grades of censured error with heresy. He sets out a dispute. Ockham, Torquemada, Adrian VI and Alfonso de Castro hold that any proposition contrary to the faith is heresy, even without pertinacy, since a proposition's character should not depend on its speaker and the Church only declares what was already heretical. Cajetan and Aquinas require pertinacy and opposition to defined truth, on the grounds of Constance's grades of censure, canon law's new and old heresies, the derivation of 'heretic' from 'heresy', and heresy being a sin of the will. Cano sides with the second view as proper usage. Heresy is a crime of the person, requiring pertinacy and formal, moral opposition to faith, and a proposition is called heretical only as a sign. Ignorant or inchoate errors approach heresy without reaching it. The kind of unbelief depends on the professing subject (the same error is Jewish, pagan or heretical). So heresy is defined as the pertinacious error of a professed Christian manifestly contrary to a certainly catholic truth.",
+    "claims": [
+      "Heresy in the proper sense requires pertinacy and the other conditions that make a person a heretic. A proposition is called heretical only as a sign of heresy.",
+      "Not every error against faith is heresy. Ignorant or inchoate errors oppose faith imperfectly.",
+      "Heresy is the pertinacious error of one who has professed the faith, manifestly contrary to a truth certainly catholic."
+    ],
+    "concepts": [
+      "haeresis",
+      "propositio haeretica",
+      "pertinacia",
+      "gradus errorum",
+      "censurae theologicae",
+      "definitio haeresis",
+      "species infidelitatis"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1145-d1e109",
+        "Z4Yt34-d1e1145-d1e119",
+        "Z4Yt34-d1e1145-d1e314"
+      ]
+    }
+  }
+}

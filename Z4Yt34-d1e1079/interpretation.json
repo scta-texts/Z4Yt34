@@ -1,0 +1,72 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1079-d1e109": {
+    "summary": "The title rubric of the twelfth book (\"De locorum usu in scholastica disputatione liber duodecimus\"), announcing that Book XII turns from the theological loci themselves to their use in scholastic disputation.",
+    "claims": [],
+    "concepts": [
+      "usus locorum",
+      "disputatio scholastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1079-d1e125"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1079-d1e125": {
+    "summary": "Cano's prologue to Book XII, framed as a tribute to his teacher Francisco de Vitoria. He recalls Vitoria's worry that Cano's talent would make him rash toward his master, having heard that Cano rejected one or two of his opinions. Cano answers by defining the theologian's proper independence: he follows Vitoria as his guide, but no theologian is bound to swear by any master's words. He cites Vitoria's own rule for reading Aquinas: give Thomas's opinion decisive weight when no stronger reason opposes it, but do not accept his words without examination, imitating Thomas's own modesty toward the ancients. Cano then sets out the plan of the remaining books. Three books on the use of the loci are promised: in scholastic disputation (XII), in the exposition of Scripture (XIII), and against the enemies of the faith, namely heretics, pagans, Jews and Saracens (XIV). Because Vitoria left no written works, Cano presents the treatise on the use of the loci as a record of his teacher's teaching and as repayment of a debt to him.",
+    "claims": [
+      "A theologian is not bound to swear by the words of any master, not even Aquinas or his own teacher; authority yields to stronger reason.",
+      "Aquinas's opinion should carry the day when no weightier reason opposes it, but his words should still be weighed and examined, not accepted without discrimination.",
+      "Of all the fields of theology, none is more fruitful than the use of the loci and the arguments drawn from them.",
+      "The use of the loci is treated in three books: in scholastic disputation (XII), in scriptural exposition (XIII), and against heretics, pagans, Jews and Saracens (XIV)."
+    ],
+    "concepts": [
+      "auctoritas magistri",
+      "libertas theologi",
+      "auctoritas Thomae",
+      "usus locorum",
+      "disputatio scholastica",
+      "expositio Scripturae",
+      "controversia contra infideles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1079-d1e109",
+        "Z4Yt34-d1e1079-Hd1e106"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1079": {
+    "summary": "The prooemium to Book XII of De locis theologicis. After the book's title, a single programmatic paragraph presents Book XII and its two successors as the application of the loci theologici. Book XII covers their use in scholastic disputation, XIII their use in scriptural exposition, and XIV their use against heretics, pagans, Jews and Saracens. The work is dedicated to the memory of Francisco de Vitoria, whose unwritten teaching Cano claims to record. Along the way the prologue sets out a principle of theological method: the theologian follows his masters, Aquinas included, with great deference but is not bound to their words when a stronger reason points elsewhere.",
+    "claims": [
+      "Book XII treats the use of the theological loci in scholastic disputation, as the first of three books on their use.",
+      "The theologian owes deference to masters, including Aquinas, but not unconditional assent; reason may override authority."
+    ],
+    "concepts": [
+      "usus locorum",
+      "disputatio scholastica",
+      "auctoritas magistri",
+      "libertas theologi"
+    ],
+    "_metadata": {
+      "level": "prooemium",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1079-d1e109",
+        "Z4Yt34-d1e1079-d1e125"
+      ]
+    }
+  }
+}

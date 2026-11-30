@@ -1,0 +1,403 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1134-d1e109": {
+    "summary": "The chapter rubric: \"By what marks questions of faith can be judged\" (\"Caput septimum\" in the print, though the EDF counts it as chapter 5).",
+    "claims": [],
+    "concepts": [
+      "notae quaestionum fidei",
+      "iudicium fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e119": {
+    "summary": "The opening clause of the chapter, cut off mid-word by the paragraph division. Cano states the task: to weigh carefully by what reasons we can acquire the ability to judge, so as not to err in settling cases of faith. The sentence continues in the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "iudicium fidei",
+      "notae quaestionum fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e126"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e126": {
+    "summary": "Completing the opening sentence, Cano introduces his point of departure: Juan de Torquemada's Summa de ecclesia (IV, pt. 2, c. 9), which sets out seven ordered grades of catholic propositions, called questions of faith when they come into dispute.",
+    "claims": [
+      "Torquemada distinguishes seven grades of catholic propositions, which become questions of faith when disputed."
+    ],
+    "concepts": [
+      "propositiones catholicae",
+      "gradus veritatum catholicarum",
+      "quaestio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e119",
+        "Z4Yt34-d1e1134-d1e146"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e146": {
+    "summary": "Cano lists Torquemada's seven grades: (1) what Scripture states expressly; (2) what follows from it by certain and necessary inference; (3) what Christ handed to the apostles, and they to the Church, orally; (4) what universal councils have defined; (5) what the Apostolic See has proposed for belief; (6) what the holy doctors unanimously taught on faith and against heresies; (7) what follows necessarily from grades 3 to 6. Torquemada also lists seven corresponding kinds of heretical propositions. Finding this lawyerly and over-minute, Cano reduces it to a more compact scheme. Since truth of faith is either immediate or mediate, there are two general grades. The first is theology's legitimate principles (primary or secondary), all that God revealed in themselves to the Church. These are either written in the canonical books or handed down orally by Christ and the apostles. The second is what follows necessarily from them, either from principles of faith alone or with the help of one or more naturally known principles. All of these may be called questions of faith without qualification, because the connection forces one who grants the antecedent to grant the consequent and one who denies the consequent to deny the antecedent. 'Appendix' questions, by contrast, belong to faith only in a qualified sense: error about them makes faith sick but does not kill it.",
+    "claims": [
+      "Torquemada's seven grades are: express Scripture, necessary consequences of Scripture, oral apostolic tradition, conciliar definitions, papal propositions, unanimous teaching of the Fathers, and necessary consequences of grades 3–6.",
+      "Truths of faith reduce to two general grades: revealed principles (written or unwritten), and conclusions necessarily derived from them (from faith alone, or from faith together with naturally known premises).",
+      "Necessary conclusions from revealed principles are questions of faith in the full sense, because denying the consequent requires denying the antecedent.",
+      "'Appendix' questions belong to faith only in a qualified sense. Error about them weakens faith without destroying it."
+    ],
+    "concepts": [
+      "gradus veritatum catholicarum",
+      "propositiones haereticae",
+      "immediate et mediate de fide",
+      "Scriptura et traditio",
+      "conclusio theologica",
+      "quaestiones appendices",
+      "Torquemada"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e126",
+        "Z4Yt34-d1e1123-d1e813"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e258": {
+    "summary": "Cano explains the need for marks of faith. The native sense of Scripture is sometimes obscure, the content of unwritten apostolic tradition is not always certain, and whether a disputed conclusion follows necessarily from matters of faith is often unclear. So he will give marks by which truths of faith can be recognized, whether written, handed down orally, or derived from either. This will be useful to scholastic theologians and especially necessary for those entrusted by the Apostolic See with judging and censuring in matters of faith. Without a firm art of theological argument, errors against the faith cannot be marked consistently, and since contraries fall under the same discipline, to establish catholic truths is also to mark the opposite errors.",
+    "claims": [
+      "Marks of faith are needed because Scripture's sense can be obscure, the content of apostolic tradition uncertain, and the necessity of inferences unclear.",
+      "These marks are especially necessary for those entrusted by the Apostolic See with censuring in matters of faith.",
+      "Since contraries fall under the same discipline, establishing truths of faith also identifies the opposing errors."
+    ],
+    "concepts": [
+      "notae veritatis catholicae",
+      "censura theologica",
+      "ars disserendi",
+      "contrariorum eadem disciplina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e146",
+        "Z4Yt34-d1e1134-d1e308"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e308": {
+    "summary": "No rule is needed for what is plain. When a passage of Scripture has an open sense, from context, from a parallel passage, or from the clear meaning of the words, that open sense itself marks catholic truth. A theologian of modest scriptural learning can therefore easily brand most Lutheran heresies as contrary to Scripture, for example that the universal Church can err in faith, that all human actions are sinful, or that sorrow for sin is useless. This applies only to books the Church has firmly defined as canonical. A book like Baruch, whose canonicity Cano in Book II judged not firmly settled, cannot by its plain sense alone produce certain catholic truths. Cano now turns to the harder cases, drawing on the earlier books.",
+    "claims": [
+      "When Scripture's sense is plain, from context, parallels or the clarity of the words, that plain sense is itself a sure mark of catholic truth.",
+      "Many Lutheran errors, such as that the universal Church can err, that all human acts are sinful, or that contrition is useless, are easily refuted as contrary to plain Scripture.",
+      "Only books firmly defined as canonical can ground certain catholic truths by their plain sense. A book whose canonicity is unsettled, such as Baruch, cannot."
+    ],
+    "concepts": [
+      "sensus apertus Scripturae",
+      "canon Scripturae",
+      "Baruch",
+      "haereses Lutheranae",
+      "nota veritatis catholicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e258",
+        "Z4Yt34-d1e1134-d1e373"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e373": {
+    "summary": "First rule: when Scripture's sense is obscure, the Church's understanding is its true understanding, and it provides both a sure mark of catholic truth and a sure source of arguments for theological conclusions. If the Church can discern God's words from human words (Book II), it can also discern God's sense within those words. Otherwise it would hold Scripture as the Ptolemies or the Jews did, as mere 'book-keepers' (Augustine). Both Scripture and its understanding were entrusted to the Church, and Isaiah 59:21 and Christ's promise of the Spirit of truth guarantee both. As Jerome says, the Gospel lies in the sense, not in the letters. Without the true sense the Church would lack the Gospel and faith, while heretics and the devil quote Scripture to false ends. Since disputes with heretics concern sense, not text, without the Church as judge there would be no end to dissent and no unity of faith. Christ opened the apostles' minds to the Scriptures for the Church's sake. The apostles handed on the sense, not only the words, or their preaching would have been like a parrot's. And the Church is the surest witness to what it received.",
+    "claims": [
+      "When Scripture's sense is obscure, the Church's understanding is the true sense of Scripture and a sure mark of catholic truth.",
+      "If the Church can discern which writings are God's word, it can also discern God's meaning within them.",
+      "Christ entrusted to the Church both Scripture and its understanding, guaranteed by the promised Spirit of truth.",
+      "The Gospel consists in Scripture's sense rather than its letters (Jerome), so possessing the text without the true sense would mean lacking the Gospel and the faith.",
+      "Since disputes with heretics concern sense rather than text, without the Church as certain judge of interpretation there could be no unity of faith.",
+      "The apostles handed down the sense of Scripture to the churches, and the Church is the surest witness of what it received."
+    ],
+    "concepts": [
+      "interpretatio ecclesiae",
+      "sensus Scripturae",
+      "iudex controversiarum",
+      "Spiritus veritatis",
+      "traditio apostolica",
+      "unitas fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e308",
+        "Z4Yt34-d1e1134-d1e516"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e516": {
+    "summary": "Further support for the first rule. The Church is the pillar and foundation of truth (1 Tim 3:15). Truth resides properly in the understanding of Scripture and only improperly in the text as a sign, as urine is called healthy only by reference to the animal. So the Church has firm knowledge of the truths contained in Scripture. Since Book IV showed that the Church cannot err in faith, and nothing concerns faith more than the true sense of God's words, the Church holds the sure understanding of Scripture, which marks catholic truth and contrary errors. Example: the earthly paradise, Adam's formation from earth, Eve's from his rib, and the serpent's temptation, which the Origenists allegorized. Because the Church always took these literally, the Sixth Council (act. 11) rightly condemned the allegorists.",
+    "claims": [
+      "Truth resides properly in the sense of Scripture and in the text only as in a sign.",
+      "Since the Church is the pillar of truth and cannot err in faith, it holds the sure understanding of Scripture.",
+      "The Church's constant literal reading of the paradise narrative and of Adam's and Eve's formation marks catholic truth against the Origenists' allegorizing, which the Sixth Council condemned."
+    ],
+    "concepts": [
+      "columna et firmamentum veritatis",
+      "infallibilitas ecclesiae",
+      "sensus litteralis",
+      "allegoria",
+      "Origenistae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e373"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e568": {
+    "summary": "Second rule: by 'the Church' is meant not only the whole body of the faithful but also its pastors and doctors, especially when gathered in council (Book IV c.4; Book V c.4). Cano gives examples of conciliar or ecclesial interpretations of obscure texts that bind as firmly as if Scripture stated them plainly. 'Do this in memory of me' was always understood by priests as commanding the eucharistic sacrifice, as the canon of the Mass shows, so the Wycliffites and Lutherans are heretics. The Lateran Council read 'I and the Father are one' as unity of substance, condemning Joachim's reading as unity of will. The Council of Ephesus took the Spirit's procession from the Son from 'He will receive of mine'. The Council of Vienne took from Genesis 2:7 that the rational soul is subsistent yet the true substantial form of the body, and from Hebrews 2:16 that otherwise Christ would have assumed an angelic nature. Such interpretations give an absolute formula of catholic truth and sure marks of heresy.",
+    "claims": [
+      "'The Church' includes not only the whole body of the faithful but also its pastors and doctors, especially gathered in council.",
+      "When the Church's pastors fix the sense of an obscure text, their decree is as firm as if Scripture stated it openly.",
+      "'Do this in memory of me' commands the eucharistic sacrifice, as the Church's priests have always understood, so denying the Mass is heretical.",
+      "The Lateran Council interpreted 'I and the Father are one' as unity of nature, against Joachim of Fiore's unity of will.",
+      "The Council of Vienne derived from Genesis 2:7 and Hebrews 2:16 that the rational soul is subsistent yet the substantial form of the body."
+    ],
+    "concepts": [
+      "ecclesia ut pastores et doctores",
+      "concilia",
+      "interpretatio conciliaris",
+      "sacrificium missae",
+      "unitas essentiae",
+      "processio Spiritus Sancti",
+      "anima forma corporis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e516",
+        "Z4Yt34-d1e1134-d1e711"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e711": {
+    "summary": "Third rule: if the Apostolic See has fixed a sense of Scripture, that sense is catholic truth. Cano refers to Book VI, which showed that the Apostolic See cannot err in judging faith, and interpreting disputed Scripture is a judgment of faith. The rule applies only to settled decrees, not to texts a pope cites in passing as his own opinion, which can be misread or misapplied. The Clementine constitution on the Trinity confirms that such interpretive judgments belong especially to the Apostolic See. Cano adds Peter's keys, binding and loosing, the rock, and Christ's prayer that Peter's faith not fail, then checks himself for repeating Book VI. Example: Benedict XII's constitution Benedictus Deus (which Cano attributes to Benedict XI) declares heretical the denial that the souls of the just, if they need no purgation, see the divine essence immediately after death. Cano argues that the pope drew this from 2 Corinthians 4:17–5:8. Glory follows immediately on the dissolution of the earthly dwelling and consists in being present to the Lord by sight rather than faith, which Aquinas also presses in the Summa contra gentiles IV. Twisting these words otherwise is heretical.",
+    "claims": [
+      "A sense of Scripture fixed by a settled decree of the Apostolic See is catholic truth, because the Apostolic See cannot err in judging faith.",
+      "Scriptural interpretations offered by popes in passing, not by settled decree, establish nothing certain and may be mistaken.",
+      "Benedictus Deus defines that the souls of the just who need no purgation see the divine essence immediately after death. Cano argues that the definition was drawn from 2 Corinthians 4:17–5:8."
+    ],
+    "concepts": [
+      "auctoritas sedis apostolicae",
+      "infallibilitas pontificis",
+      "interpretatio pontificia",
+      "visio beatifica",
+      "Benedictus Deus",
+      "claves Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e568",
+        "Z4Yt34-d1e1134-d1e875"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e875": {
+    "summary": "Fourth rule: the agreeing, unanimous understanding of Scripture by all the saints is itself catholic truth. Cano notes that Book VII (c.3, concl. 5) already established this at length with examples, reasons and testimonies, so he adds nothing.",
+    "claims": [
+      "The unanimous interpretation of Scripture by all the saints is catholic truth."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "interpretatio Scripturae",
+      "nota veritatis catholicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e711",
+        "Z4Yt34-d1e1134-d1e891"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e891": {
+    "summary": "Fifth rule: if the Church's common practice, derived from apostolic tradition, displays a particular interpretation of Scripture, that interpretation must be held as truth of faith. Example: the Church's perpetual custom shows that 'Whatever you loose on earth' gave Peter and his successors power to dispense vows and relax oaths, so whoever denies this power is a heretic. Cano refers to Book III for proof and further examples.",
+    "claims": [
+      "An interpretation of Scripture expressed in the Church's common practice derived from apostolic tradition is a truth of faith.",
+      "The Church's custom shows that Matthew 16:19 grants Peter and his successors the power to dispense vows and relax oaths, and denying this is heresy."
+    ],
+    "concepts": [
+      "usus ecclesiae",
+      "traditio apostolica",
+      "interpretatio Scripturae",
+      "potestas clavium",
+      "dispensatio votorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e875",
+        "Z4Yt34-d1e1134-d1e917"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e917": {
+    "summary": "Sixth rule: any dogma held by the Church, prescribed by a council confirmed by the pope, prescribed by the pope himself, or held unanimously and constantly by all the saints, must be held as catholic truth, so that its contrary is heretical, even if it is in Scripture neither openly nor obscurely. Book III showed that dogmas come from apostolic tradition as well as Scripture, and that the Church is the best guide to identifying traditions. The Church's authority includes the faithful as a body, conciliar decrees, the Apostolic See and the consensus of doctors. Nothing belongs to the Church's faith except what Christ and the apostles revealed, and none of these authorities can err in judging faith. So a dogma they hand down that is not in Scripture must have come from Christ and the apostles by tradition, and it has the same rank as if Scripture taught it.",
+    "claims": [
+      "A dogma held by the Church, a papally confirmed council, the pope, or the unanimous saints is catholic truth even if it is in Scripture neither openly nor obscurely, and its contrary is heresy.",
+      "Since nothing belongs to the Church's faith except what Christ and the apostles revealed, and these authorities cannot err in faith, any such non-scriptural dogma must come from apostolic tradition.",
+      "Dogmas known through these authorities have the same rank as if Scripture stated them openly."
+    ],
+    "concepts": [
+      "traditio apostolica",
+      "auctoritas ecclesiae",
+      "concilia",
+      "sedes apostolica",
+      "consensus sanctorum",
+      "dogma non scriptum",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e891",
+        "Z4Yt34-d1e1134-d1e991"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e991": {
+    "summary": "Seventh rule: if the Church, a council, the Apostolic See, or the saints unanimously have drawn a theological conclusion, properly speaking one following firmly from theology's principles, and prescribed it to the faithful, it counts as catholic truth as if Christ had revealed it, and opposing it is heresy. Examples. The Sixth Council concluded that Christ has two wills and two operations, from 'Not as I will' and from Christ being perfect God and perfect man. The Council of Lyons under Gregory X concluded that the Spirit proceeds from Father and Son as from one principle by one spiration, since Father and Son are one in everything except relative opposition. So both Erasmus, who thought this did not concern faith, and Ambrogio Catarino, who counted it among the articles, were wrong: it is a theological conclusion of faith. The Lateran Council under Innocent III argued against Joachim that the divine essence neither begets nor is begotten, since begetter and begotten must be really distinct. The Fathers reasoned from 'This is my body' to the conversion of the bread. Lateran IV defined transubstantiation, and Constance drew the consequences that the bread does not remain and the accidents remain without a subject. The synod of Alcalá, confirmed by Sixtus IV, concluded from John 20:21–23 both the institution of penance and the precept of confession, as Cano's relectio on penance argued.",
+    "claims": [
+      "A theological conclusion, one following firmly from theology's principles, that is drawn and prescribed by the Church, a council, the pope or the unanimous saints is catholic truth as if directly revealed, and opposing it is heresy.",
+      "The Sixth Council concluded that Christ has two wills and two operations, from Scripture and from his perfect divinity and humanity.",
+      "The Council of Lyons concluded that the Spirit proceeds from Father and Son as from one principle by one spiration, since in God all is one except where relative opposition intervenes.",
+      "The procession of the Spirit from one principle is a theological conclusion belonging to faith: Erasmus wrongly denied that it concerns faith, and Catarino wrongly counted it among the articles.",
+      "Lateran IV defined transubstantiation from the Fathers' reasoning on 'This is my body', and Constance concluded that the bread does not remain and the accidents remain without a subject.",
+      "From John 20:21–23 the Church concluded both the institution of the sacrament of penance and the precept of confession (synod of Alcalá, Sixtus IV)."
+    ],
+    "concepts": [
+      "conclusio theologica",
+      "definitio ecclesiae",
+      "duae voluntates Christi",
+      "filioque",
+      "unum principium spirationis",
+      "transsubstantiatio",
+      "accidentia sine subiecto",
+      "praeceptum confessionis",
+      "critica Erasmi",
+      "Catharinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e917",
+        "Z4Yt34-d1e1134-d1e146"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134-d1e1130": {
+    "summary": "Eighth rule: if all scholastic theologians unanimously and constantly teach a conclusion as a certain theological decree to be embraced by the faithful, it must be embraced as catholic truth (Book VIII). Example: Christ's soul saw God clearly from its first union with the body, which the scholastics unanimously hold and only Erasmus questions. The scholastics as a whole cannot err in defining certain theological decrees, because the Church has no other eyes for such matters, so their error would be the Church's error. Cano then answers an objection. If denying a theological conclusion is heresy, faith and theology seem to be the same virtue. His reply: faith concerns, mediately, conclusions drawn by evident and necessary inference from the articles, so unbelief concerns, mediately, contrary conclusions. Such errors corrupt faith, so they really, if indirectly, oppose it. The Church presumes a rational person will not deny what is rationally evident, so one who denies such a conclusion is judged to deny the premise of faith. But someone ignorant of the inference or of the natural premise, such as an uneducated man who denied that all men can laugh and so denied that Christ could laugh, would not properly be a heretic, since he opposes natural light rather than supernatural light. Yet because such folly indirectly corrupts the judgment of faith, the Church rightly treats it as an offense. Cano presents these eight rules as the best marks of catholic truths and of the opposite heresies, defends the severity of the third and eighth against charges of harshness, and announces a discussion of the grades of error listed at Constance: heretical, erroneous, savouring of heresy, rash, scandalous, and offensive to pious ears.",
+    "claims": [
+      "A conclusion that all scholastic theologians unanimously and constantly teach as a certain theological decree must be embraced as catholic truth.",
+      "The scholastic theologians as a whole cannot err in certain theological decrees, because the Church judges such matters through their eyes. Their error would be the Church's error.",
+      "Christ's soul saw God clearly from the first moment of union, as all scholastics teach. Erasmus alone questions it.",
+      "Faith concerns, mediately, conclusions necessarily inferred from the articles, so denying such a conclusion really, though indirectly, opposes faith and is heresy, without making faith and theology the same virtue.",
+      "Someone who denies a theological conclusion because he is ignorant of the natural premise or of the inference is not properly a heretic, since he opposes natural rather than supernatural light, but the Church rightly treats this as an offense.",
+      "The Council of Constance distinguishes grades of censured propositions: heretical, erroneous, savouring of heresy, rash, scandalous and offensive to pious ears."
+    ],
+    "concepts": [
+      "consensus scholasticorum",
+      "auctoritas theologorum",
+      "visio beatifica animae Christi",
+      "haeresis",
+      "infidelitas mediata",
+      "conclusio theologica",
+      "censurae theologicae",
+      "critica Erasmi",
+      "severitas censurae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1134-d1e991",
+        "Z4Yt34-d1e1089-d1e772"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1134": {
+    "summary": "Chapter 5 of Book XII gives the marks by which questions of faith can be identified, so that theologians and those charged with censure can tell catholic truths from heresies. Cano starts from Juan de Torquemada's seven grades of catholic propositions and condenses them into two: revealed principles (written in Scripture or handed down orally) and conclusions necessarily derived from them (from faith alone or with natural premises), both of which are of faith without qualification, unlike 'appendix' questions. Plain senses of canonical Scripture need no rule. For obscure cases he lays down eight rules. (1) The Church's understanding of an obscure text is its true sense, since the Church received both Scripture and its sense and is the judge of interpretation. (2) This includes the pastors and doctors in council (examples: the Mass, homoousios against Joachim, the filioque, the soul as form). (3) Interpretations fixed by the Apostolic See bind (Benedictus Deus on the immediate vision of God). (4) The unanimous interpretation of the saints binds. (5) So does interpretation embodied in the Church's apostolic practice (dispensing vows). (6) Dogmas held by the Church, councils, pope or unanimous saints are catholic truths even without scriptural basis, since they must come from tradition. (7) Theological conclusions they define rank as revealed (two wills of Christ, one principle of spiration, transubstantiation, the precept of confession). (8) The unanimous constant teaching of the scholastics is catholic truth (Christ's soul saw God from the first instant). Cano explains how denying a theological conclusion can be heresy without collapsing faith into theology, and announces the grades of censure from Constance.",
+    "claims": [
+      "Truths of faith fall into two grades: revealed principles, written or unwritten, and conclusions necessarily derived from them. Both are of faith without qualification.",
+      "When Scripture is obscure, its true sense is fixed by the Church, councils, the Apostolic See, the unanimous Fathers, or the Church's apostolic practice.",
+      "Dogmas held by the Church or its infallible organs are catholic truths even without scriptural support, since they must come from apostolic tradition.",
+      "Theological conclusions defined by the Church, councils, popes or unanimous Fathers rank as revealed truth, and denying them is heresy.",
+      "The unanimous, constant teaching of the scholastic theologians on a theological decree is catholic truth, since the Church judges through them.",
+      "Denying a theological conclusion is heresy because faith concerns such conclusions mediately. Ignorance of a natural premise excuses from heresy proper but not from fault."
+    ],
+    "concepts": [
+      "notae veritatis catholicae",
+      "gradus veritatum catholicarum",
+      "interpretatio ecclesiae",
+      "concilia",
+      "sedes apostolica",
+      "consensus patrum",
+      "traditio apostolica",
+      "conclusio theologica",
+      "consensus scholasticorum",
+      "haeresis",
+      "censurae theologicae",
+      "Torquemada"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1134-d1e109",
+        "Z4Yt34-d1e1134-d1e119",
+        "Z4Yt34-d1e1134-d1e126",
+        "Z4Yt34-d1e1134-d1e146",
+        "Z4Yt34-d1e1134-d1e258",
+        "Z4Yt34-d1e1134-d1e308",
+        "Z4Yt34-d1e1134-d1e373",
+        "Z4Yt34-d1e1134-d1e516",
+        "Z4Yt34-d1e1134-d1e568",
+        "Z4Yt34-d1e1134-d1e711",
+        "Z4Yt34-d1e1134-d1e875",
+        "Z4Yt34-d1e1134-d1e891",
+        "Z4Yt34-d1e1134-d1e917",
+        "Z4Yt34-d1e1134-d1e991",
+        "Z4Yt34-d1e1134-d1e1130"
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1190-d1e109": {
+    "summary": "The chapter rubric: \"How theological arguments are to be found and drawn from the loci\" (\"Caput duodecimum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "inventio argumentorum",
+      "loci theologici",
+      "usus locorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e119": {
+    "summary": "Having given the marks of catholic truth and of error, Cano turns to the art of finding arguments and drawing them from the theological loci. The same loci supply arguments on both sides, so heretics argue from them as much as theologians, but the heretic's arguments are uncertain and only seem true, while the theologian's are firm. Not every argument the theologian draws is certain. Not only do some loci give only probable arguments, but a firm locus can yield a weak argument (Scripture read in a mystical sense, or a literal sense not yet settled) and a weak locus a firm one (human history). So after invention comes judgment, without which abundance of arguments is valued only by those who count rather than weigh. The complete theologian, like the complete dialectician, needs both invention and judgment. Judgment was already provided by Cano's account of the force of each of the ten loci and of the marks of catholic truth, which also serve as the surest arguments for theological conclusions. So it needs no further rules here and does not belong to the treatment of the use of the loci. For invention, the theologian should first hold the dialecticians' common rules for finding arguments, since arguments are drawn from theological loci in much the same way as from dialectical ones, though there is also a special route to the theological loci, especially for the firm arguments the theologian most needs. The first rule is to know the loci thoroughly, their number, nature, force and properties, and to have them ready to hand, not merely memorized. The earlier books teach this.",
+    "claims": [
+      "The same loci supply arguments on both sides, but the heretic's arguments from them are uncertain and only seem true, while the theologian's are firm.",
+      "A firm locus can yield a merely probable argument (Scripture read mystically or with an unsettled literal sense), and a weak locus, such as human history, can sometimes yield a certain one.",
+      "The complete theologian needs both invention and judgment, as the complete dialectician does.",
+      "Judgment of theological arguments was provided by the earlier account of the force of the ten loci and of the marks of catholic truth, which also serve as the surest arguments for theological conclusions.",
+      "Arguments are drawn from theological loci by much the same rules as from dialectical loci, but there is also a special way of drawing firm arguments from the theological loci.",
+      "The first rule of theological invention is to know the loci thoroughly and have them ready for use."
+    ],
+    "concepts": [
+      "inventio et iudicium",
+      "loci theologici",
+      "loci dialectici",
+      "argumentum firmum et probabile",
+      "sensus mysticus",
+      "historia humana",
+      "usus locorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e109",
+        "Z4Yt34-d1e1100-d1e914"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e303": {
+    "summary": "Second rule: one must have studied all the loci themselves. Whoever has not read or understood Scripture cannot argue from the first locus, nor from tradition without having observed it, nor from the Church, councils and popes without study of them, nor from the Fathers without reading them, nor from the scholastics without practice in disputation, nor from physics, metaphysics, astronomy or geometry, philosophers and historians without study of them. Cano does not blame a theologian for lacking all this, only for claiming the name of theologian without pursuing it. Argument drawn aptly from all the loci is perfect and belongs only to the consummate theologian. The common run of theologians, unable to see what is missing, are pleased with recent booklets that offer only common, probable arguments, a disputation watered from one thin source, as the ignorant praise poems and pictures for some small merit. Aquinas is far richer and stronger, arguing from every locus with both testimonies and reasons. If Thomas seems obscure and they lucid, the obscurity lies in the matter, not in his intent, since proper arguments are more obscure than common ones, as watered wine is clearer but weaker than unmixed wine.",
+    "claims": [
+      "The theologian must have studied each locus himself: Scripture, tradition, Church, councils, popes, Fathers, scholastics, the natural sciences, philosophers and historians.",
+      "Argument drawn aptly from all the loci is perfect and is possible only for the consummate theologian.",
+      "Recent theological booklets offer only common, probable arguments from a single source and please only those who cannot judge.",
+      "Aquinas argues from every locus, combining testimonies and reasons. His obscurity comes from the matter and from his use of proper rather than common arguments."
+    ],
+    "concepts": [
+      "inventio argumentorum",
+      "eruditio theologi",
+      "loci theologici",
+      "argumenta propria et communia",
+      "auctoritas Thomae",
+      "critica iuniorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e119",
+        "Z4Yt34-d1e1190-d1e431"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e431": {
+    "summary": "Third rule: refer the arguments found in approved doctors to their loci. This is easy but useful. It builds a treasury from others' findings and shows which loci they failed to use, so one can supply what is missing, as Aquinas added theological reasons to the testimonies from Scripture, councils, popes and Fathers with which Augustine had won the case against the Pelagians. Recognizing the loci in the old theologians helps one appreciate their strengths, distinguish their methods, and supply similar arguments for similar cases. In every art it pays to know both what to do and how, and imitating the skilled teaches both. For invention, the examples of the ancients help theologians more than any rules, since the old theologians excelled in prudence of argument as well as knowledge, were better men, and are unmatched in Scripture, the chief treasury of theological argument. Recent theologians neglect Scripture and proper theological arguments. Cano does not despise them, but their subtleties are minute and over-elaborate beside the ancients, whose arguments have more authority and strength both to move the affections and to defeat adversaries.",
+    "claims": [
+      "Referring the arguments of approved doctors to their loci builds a store of arguments and shows which loci were left unused.",
+      "Aquinas supplemented Augustine's anti-Pelagian testimonies from Scripture, councils, popes and Fathers with theological reasons.",
+      "For invention, the examples of the ancient theologians help more than any rules.",
+      "The ancient theologians excelled in prudence of argument and above all in knowledge of Scripture, the chief treasury of theological argument.",
+      "Recent theologians neglect Scripture and proper theological arguments, and their subtle arguments carry less authority and force than those of the ancients."
+    ],
+    "concepts": [
+      "inventio argumentorum",
+      "imitatio veterum",
+      "exempla et praecepta",
+      "Scriptura ut thesaurus argumentorum",
+      "veteres et recentiores",
+      "controversia Pelagiana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e303",
+        "Z4Yt34-d1e1190-d1e536"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e536": {
+    "summary": "The main rule: once the loci are known, the theologian must run the question through them, consider what can be argued on both sides from each, collect what agrees and what conflicts, and judge which side the arguments prove, since invention and judgment cannot be separated in seeking truth. Not every locus will yield arguments, as a hunter who knows the places may still catch nothing. The more loci, and the weightier, the better. If none yields anything, one must keep seeking, trusting God's grace. This holds for probable questions. Dogmas of faith all flow from the loci of authority, so arguments for them are always there to be found, more or fewer according to the seeker's learning, talent and diligence. Prepared arguments are preferable to improvised ones. Cano's formula: first determine the kind of question, above all whether it is of faith. Then run it through the fitting loci: supernatural questions through the loci of divine authority, natural ones through those of natural reason, mixed ones through all. In fact every question benefits from all the loci, since Scripture teaches natural things and reason persuades or explains supernatural ones, and divine and human reason point to the same end. Then argue both sides and conclude what is true, teaching first what the faith holds, with certain testimonies, and then what reason prescribes (for natural questions) or persuades (for supernatural ones). Cano says he improved the schools here by reversing Aquinas's order in the Summa contra gentiles, which puts reasons before testimonies because Scripture carries little weight with pagans. For Christian students authority comes first and reason second, the natural order according to Augustine, as Aquinas himself follows in the Summa theologiae. Arguments are graded: Scripture, then tradition, then Church decrees, and so on. Whether Scripture's or the Church's authority comes first is disputed, but this belongs to arrangement, not invention. The Spirit's authority in both is the same. The Church is prior, older and better known, but one should consider whom one is disputing with, as Peter appealed to 'the firmer prophetic word' with Jews. Practice is needed, as for physicians, generals and orators, hence disputing theses on both sides, a Peripatetic exercise praised by the schools, since truth emerges only from contest and contrary opinions must be refuted first. Augustine and Thomas are the models. Thomas is endlessly rich in arguments on both sides, though his chopping into articles with fixed numbers of arguments, his dry style and his lack of ornament put off fastidious readers. Cano answers an eloquent but poorly theological speaker at Trent who said scholastic disputation was of little use against Lutherans and that one should argue rhetorically. Cano holds scholastic form all the more effective because heretics hate it. Lutherans are too hardened to be won by rhetoric, and are to be struck not with words but with force and scourges. Others may use gentle speech to win them, provided Cano keeps the bones and sinews of the school. Augustine's subtle anti-heretical arguments are the more effective for being cut to the quick, and oratory sweeps much along but holds nothing. Thomas's sober method gives solid sentences and arguments suited to the matter, and his small faults are outweighed by great virtues. The paragraph breaks off mid-sentence.",
+    "claims": [
+      "The theologian must run each question through all the loci, collect arguments on both sides, and judge which side they prove.",
+      "Not every locus will yield arguments for every question, but dogmas of faith always have arguments in the loci of authority.",
+      "The theologian must first determine the kind of question, above all whether it is of faith, then run it chiefly through the loci suited to it: divine authority for supernatural questions, natural reason for natural ones, all loci for mixed ones.",
+      "Every question benefits from all the loci, because divine and human reason are not opposed but aim at the same end.",
+      "One should teach first what faith holds, with certain testimonies, and then what reason prescribes (natural questions) or persuades (supernatural questions).",
+      "For Christian students authority should precede reason. Aquinas put reasons first in the Summa contra gentiles only because Scripture carries little weight with pagans.",
+      "Arguments are graded: Scripture first, tradition second, Church decrees third, and so on.",
+      "The Holy Spirit's authority is the same in Scripture and in the Church. Which to put first in a dispute depends on the opponent.",
+      "Disputing on both sides is necessary practice, since truth emerges only from contest and contrary opinions must first be refuted.",
+      "Augustine and Aquinas are the chief models of theological disputation. Aquinas's dry style is outweighed by his richness of argument.",
+      "Against a speaker at Trent, scholastic disputation is more effective against Lutherans than rhetoric, and heretics' hatred of it shows its force. Hardened Lutherans are to be met with coercion rather than words."
+    ],
+    "concepts": [
+      "inventio et iudicium",
+      "genus quaestionis",
+      "loci auctoritatis et rationis",
+      "ordo auctoritatis et rationis",
+      "gradus argumentorum",
+      "Scriptura et ecclesia",
+      "disputatio in utramque partem",
+      "methodus scholastica",
+      "eloquentia et theologia",
+      "Lutherani",
+      "concilium Tridentinum",
+      "auctoritas Thomae",
+      "Augustinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e431",
+        "Z4Yt34-d1e1123-d1e726",
+        "Z4Yt34-d1e1190-d1e1108"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e1108": {
+    "summary": "A fragment of a sentence mutilated in the source page, continuing from the preceding paragraph: Cano says he thinks not only Aquinas but certain other scholastic authors could have written elegantly, had they wished (continued in the following fragments).",
+    "claims": [],
+    "concepts": [
+      "eloquentia et theologia",
+      "theologia scholastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e536",
+        "Z4Yt34-d1e1190-d1e1113"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e1113": {
+    "summary": "A mutilated fragment continuing the thought: the scholastics, had they cultivated letters, could have expressed what they learned in the school.",
+    "claims": [],
+    "concepts": [
+      "eloquentia et theologia",
+      "bonae litterae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e1108",
+        "Z4Yt34-d1e1190-d1e1118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e1118": {
+    "summary": "A mutilated fragment: had the scholastics wished, they could have written most elegantly and splendidly, and men devoted to eloquence, had they not shunned the school and been willing to learn and treat this theology, could have written most weightily and copiously.",
+    "claims": [
+      "Scholastic theologians who cultivated letters, and humanists who did not shun the schools, could each have written theology both elegantly and weightily."
+    ],
+    "concepts": [
+      "eloquentia et theologia",
+      "humanistae",
+      "theologia scholastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e1113",
+        "Z4Yt34-d1e1190-d1e1129"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e1129": {
+    "summary": "A mutilated fragment: each side, delighted with its own pursuit, despised the other, or else, since nothing is blessed in every respect, we lack something. Cano begins to say which he would prefer if one must be chosen.",
+    "claims": [
+      "Scholastics and humanists each despised the other's pursuit, so neither combined wisdom and eloquence."
+    ],
+    "concepts": [
+      "eloquentia et theologia",
+      "humanistae et scholastici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e1118",
+        "Z4Yt34-d1e1190-d1e1138"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190-d1e1138": {
+    "summary": "If one must choose, Cano prefers learned knowledge without eloquence to eloquent talk without knowledge. But fully perfect examples of theological disputation can be supplied only by one who has joined eloquence to wisdom. He closes by offering his own examples, which, though not better than the old ones, may be better suited to the times. This introduces the worked examples of disputation that follow.",
+    "claims": [
+      "Knowledge without eloquence is preferable to eloquence without knowledge.",
+      "Perfect models of theological disputation require joining eloquence to wisdom.",
+      "Cano will offer his own examples of theological disputation as better suited to his time, though not better than the ancients'."
+    ],
+    "concepts": [
+      "eloquentia et sapientia",
+      "exempla disputationis",
+      "theologia scholastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1190-d1e1129",
+        "Z4Yt34-d1e1190-d1e536"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1190": {
+    "summary": "Chapter 10 of Book XII gives Cano's method for finding theological arguments and drawing them from the loci. The same loci serve heretics and theologians, and firm loci can yield weak arguments and weak loci firm ones, so invention must be joined with judgment. Judgment was already supplied by the account of the loci's force and the marks of catholic truth. For invention he gives rules. (1) Know the loci thoroughly. (2) Have actually studied each of them, from Scripture to history. Recent booklets with common, probable arguments compare poorly with Aquinas, who argues from every locus. (3) Refer the arguments of approved doctors to their loci, imitating the ancients, who excelled in Scripture and prudence. (4) Above all, run each question through the loci after identifying its kind (of faith or not; natural, supernatural or mixed), argue both sides, and conclude by stating first what faith holds and then what reason prescribes or persuades. Cano claims to have reversed Aquinas's contra gentiles order for Christian students, putting authority before reason. He grades arguments (Scripture, tradition, Church decrees and so on) and treats the relative authority of Scripture and Church as depending on the opponent. Practice through disputation on both sides is essential, with Augustine and Thomas as models. He defends scholastic method against a speaker at Trent who urged rhetoric against the Lutherans, saying that hardened heretics need coercion, not oratory. A mutilated passage at the end wishes that scholastics and humanists had joined eloquence to wisdom, prefers knowledge to mere eloquence, and introduces Cano's own worked examples.",
+    "claims": [
+      "Theological argument requires both invention from the loci and judgment of their force. Firm loci can yield weak arguments and weak loci firm ones.",
+      "The theologian must know and have studied all the loci and should learn from the ancients' arguments by referring them to their loci.",
+      "Each question should be classified, run through the suitable loci, argued on both sides, and settled by stating first what faith holds and then what reason shows.",
+      "For Christian audiences authority precedes reason. Aquinas reversed the order against pagans.",
+      "Scholastic disputation is more effective against heretics than rhetoric. Augustine and Aquinas are the models.",
+      "The ideal theologian joins eloquence to wisdom, but knowledge is preferable to mere eloquence."
+    ],
+    "concepts": [
+      "inventio argumentorum",
+      "inventio et iudicium",
+      "loci theologici",
+      "genus quaestionis",
+      "ordo auctoritatis et rationis",
+      "gradus argumentorum",
+      "disputatio in utramque partem",
+      "methodus scholastica",
+      "eloquentia et sapientia",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1190-d1e109",
+        "Z4Yt34-d1e1190-d1e119",
+        "Z4Yt34-d1e1190-d1e303",
+        "Z4Yt34-d1e1190-d1e431",
+        "Z4Yt34-d1e1190-d1e536",
+        "Z4Yt34-d1e1190-d1e1108",
+        "Z4Yt34-d1e1190-d1e1113",
+        "Z4Yt34-d1e1190-d1e1118",
+        "Z4Yt34-d1e1190-d1e1129",
+        "Z4Yt34-d1e1190-d1e1138"
+      ]
+    }
+  }
+}

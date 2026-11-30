@@ -1,0 +1,316 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1100-d1e109": {
+    "summary": "The chapter rubric (\"What the principles of theology are\"; the print says \"Caput tertium\"), followed by the opening clause of the chapter's first sentence. Every discipline has sources, called principles, and streams flowing from them, called conclusions. The sentence breaks off mid-word (\"dein-\") and continues in the next paragraph, an artifact of how the transcription is divided into paragraphs.",
+    "claims": [
+      "Every discipline has principles (its sources) and conclusions (the streams that flow from them)."
+    ],
+    "concepts": [
+      "principia theologiae",
+      "conclusiones",
+      "fontes scientiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e126"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e126": {
+    "summary": "Cano finishes the opening sentence: a theologian preparing to use the loci must first learn the principles of his discipline and the conclusions connected to them. He then faces an objection to the whole project of a treatise on the use of the loci. The loci were already identified and explained in Books I–XI. Theologians argued well before any such 'art' existed. And Aquinas, the perfect theologian, would not have left this part untouched if it were necessary. Cano answers that the teaching on the loci is needed in every disputation and in scriptural exposition, and that to deny an art of the greatest things, when even small things have arts, is careless. Aquinas did indicate most of the loci in ST I q.1 a.8 ad 2 and is Cano's guide for the work. But he explained their nature only briefly, and no one, Aquinas included, has explained how to handle them. Similarly, Aristotle's Topics lists the dialectical loci without teaching how to find arguments in them. Cano will supply the missing part 'by his own strength'. Like a general who trains his soldiers in using arms and not merely issues them, he will teach the use of the loci and also demonstrate it in mock combat. Art makes even gifted theologians more reliable, since, as Cicero says, art is a surer guide than nature. The paragraph breaks off mid-word (\"artifi-\") and continues in the next.",
+    "claims": [
+      "A theologian must know the principles of theology and the conclusions connected with them before using the loci.",
+      "A treatise on the use of the loci is not superfluous, even though the loci themselves were explained in earlier books.",
+      "Aquinas indicated most of the theological loci in ST I q.1 a.8 ad 2 and is the author and master of Cano's work, but neither he nor anyone else explained how to handle the loci in argument.",
+      "Aristotle's Topics listed the dialectical loci without teaching how to find arguments from them or how to use them.",
+      "Art is a surer guide than natural talent in theological argument, even for those who have argued well without it."
+    ],
+    "concepts": [
+      "usus locorum",
+      "ars disserendi",
+      "inventio argumentorum",
+      "loci dialectici",
+      "auctoritas Thomae",
+      "ars et natura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e109",
+        "Z4Yt34-d1e1100-d1e369"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e369": {
+    "summary": "Continuing the defense of his project, Cano argues that it is one thing to scatter arguments and another to marshal them by method. Whoever knows where each argument lies can always dig it out. So the lack of predecessors makes the work more necessary, not superfluous. He then criticizes the order of scholastic theology. Aquinas is always excepted, for his wonderful order of questions and articles and his abundance of arguments on both sides. Other scholastics followed Lombard, whose Sentences show wide reading but little real ordering: a heap of testimonies rather than a discipline. The Trinity comes before what is absolutely prior, justice and mercy are touched in passing, the virtues are in Book III, and so on. Cano disclaims any wish to diminish Lombard or the scholastics, but says they neglected the art of disputation and seem not to have known some sources of argument. They rarely argue from apostolic tradition or councils, not often from Scripture, and almost never from history. No theologian can be complete without knowing all the loci and having ready practice in arguing from them.",
+    "claims": [
+      "Knowing where each argument is located lets a disputant always recover it and remain master of the disputation.",
+      "Aquinas alone among the scholastics has a wonderfully coherent order of questions and articles and an abundance of arguments on both sides.",
+      "Lombard's Sentences are a heap of testimonies rather than an ordered discipline, and the scholastics who followed him inherited that disorder.",
+      "The scholastics neglected the art of disputation and largely ignored some loci: they rarely argue from apostolic traditions or councils, not very often from Scripture, and almost never from history.",
+      "No one can be a complete theologian without knowing all the loci and having ready practice in arguing from them."
+    ],
+    "concepts": [
+      "ordo disciplinae",
+      "critica scholasticorum",
+      "Sententiae Lombardi",
+      "traditiones apostolicae",
+      "concilia",
+      "historia humana",
+      "usus locorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e126",
+        "Z4Yt34-d1e1100-d1e502"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e502": {
+    "summary": "Cano turns from the preamble to his subject, the principles of theology. He distinguishes natural theology, the part of metaphysics that investigates God by natural reasons and is shared with pagan philosophers, from supernatural theology, which investigates God's nature and properties through principles divinely revealed. He takes 'revelation' here in the theologians' narrow sense, as what exceeds human understanding, while noting that Paul also attributes naturally known truths to God's revelation. Supernatural theology belongs properly to Christians and surpasses other disciplines as divine authority surpasses human reason. He endorses Aquinas's statement that arguing from authority is most proper to this doctrine because its principles come by revelation: the locus from authority based on human reason is the weakest, but the locus from authority based on divine revelation is the most effective. Since his whole discussion concerns supernatural theology, he will examine only its principles, first stating and resolving the difficulties that tie up the matter.",
+    "claims": [
+      "Natural theology is the part of metaphysics that investigates God by natural reasons and is common to Christians and pagan philosophers.",
+      "Supernatural theology investigates God's nature and properties through principles revealed by God, taking revelation as what exceeds human understanding.",
+      "Arguing from authority is most proper to supernatural theology because its principles are had by revelation.",
+      "The argument from authority grounded in human reason is the weakest, but the argument from authority grounded in divine revelation is the most effective."
+    ],
+    "concepts": [
+      "theologia naturalis",
+      "theologia supernaturalis",
+      "metaphysica",
+      "revelatio",
+      "locus ab auctoritate",
+      "auctoritas divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e586"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e586": {
+    "summary": "Cano sets out the first two 'knots' concerning theology's principles. The first is a set of apparent faults in Aquinas. (1) He contradicts himself, sometimes making the articles of faith the principles, sometimes everything in Scripture, sometimes everything revealed, which includes unwritten apostolic traditions. (2) Paul counts 'that God exists and rewards those who seek him' among what must be believed, yet Aquinas says these are presupposed by the articles rather than contained in them. On that view they would not be theological principles, being naturally known. This also seems to go against reason, since every discipline must first posit that its subject exists. So 'God exists' is theology's first principle as speculative, and 'God rewards' as practical. (3) Like most theologians, Aquinas grounds faith and theology only on revelations made to the canonical authors and not on those made to saints such as Martin, Nicholas, Benedict, Dominic and Francis. Yet divine revelation in general is the formal ratio of faith, and faith believes God whenever he speaks. The second knot binds almost all theologians. No discipline proves its own principles; it posits them. But theology proves by reasoning what faith holds. So theology's principles cannot be the same as the decrees of faith.",
+    "claims": [
+      "Aquinas appears to identify theology's principles inconsistently: the articles of faith, everything in Scripture, or everything divinely revealed.",
+      "Objection: 'God exists and rewards those who seek him' should be theology's first principles, since Paul lists them as objects of faith and every discipline first posits its subject's existence.",
+      "Objection: since divine revelation in general is the formal ratio of faith, faith and theology should rest on all of God's revelations, including those made to later saints, not only on those made to the canonical authors.",
+      "Objection: since no discipline proves its own principles but theology proves by reason what faith holds, the principles of theology cannot be identical with the decrees of faith."
+    ],
+    "concepts": [
+      "principia theologiae",
+      "articuli fidei",
+      "praeambula fidei",
+      "Deum esse et remuneratorem esse",
+      "revelationes privatae",
+      "ratio formalis fidei",
+      "petitiones"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e502",
+        "Z4Yt34-d1e1100-d1e722",
+        "Z4Yt34-d1e1100-d1e914"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e722": {
+    "summary": "Cano supports the second knot, that theology proves the doctrines of faith by argument. Truths received by faith, such as that God is one, immortal and provident, are demonstrated by clear philosophical arguments. That God is creator is an article of faith and is also shown by natural reason. Peter commands us to give a reason for our hope, and so for our faith. And theologians, following Augustine, commonly say that theology begets, nourishes, defends and strengthens faith, so theology reveals matters of faith by natural reason. If so, faith does not hand theology its principles unless theology proves its own principles, which is foreign to every discipline.",
+    "claims": [
+      "Several truths held by faith, such as God's unity, immortality, providence and creatorship, are also demonstrated by natural reason.",
+      "1 Peter 3:15 obliges believers to give a reason for their hope and faith.",
+      "Following Augustine, theologians attribute to theology the power to beget, nourish, defend and strengthen faith.",
+      "If theology proves what faith holds, then faith's decrees cannot be theology's principles without theology proving its own principles, which no discipline does."
+    ],
+    "concepts": [
+      "demonstratio praeambulorum",
+      "ratio naturalis",
+      "reddere rationem fidei",
+      "fides gignitur nutritur defenditur roboratur",
+      "principia theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e586"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e727": {
+    "summary": "The third knot, again from Aquinas's words. Aquinas teaches that something pertains to faith directly (what God principally handed down) or indirectly (what, if denied, entails something contrary to faith, as denying that Samuel was Elkanah's son makes Scripture false). Elsewhere he says that everything in Scripture other than what makes us blessed, such as Abraham's two sons or David's descent from Jesse, belongs to faith only accidentally. But what pertains to faith only indirectly and accidentally cannot be a principle of theology, since no discipline's foundations are accidental to it. Cano declines to add further arguments and announces his plan: first the formal ratio of theology, then its native principles (distinguishing the principal from the legitimate but secondary), and finally the extraneous principles borrowed from other disciplines.",
+    "claims": [
+      "According to Aquinas, something pertains to faith directly (what God principally delivered) or indirectly (what, if denied, entails something manifestly contrary to faith).",
+      "According to Aquinas, scriptural content other than what concerns beatitude, such as Abraham's two sons, belongs to faith only accidentally.",
+      "Objection: what pertains to faith only indirectly or accidentally cannot be a principle of theology, since a discipline's foundations are not accidental to it.",
+      "The principles of theology are to be divided into its formal ratio, its native principles (principal and secondary), and principles borrowed from other disciplines."
+    ],
+    "concepts": [
+      "directe et indirecte ad fidem pertinere",
+      "per accidens ad fidem",
+      "principia theologiae",
+      "ratio formalis",
+      "principia propria et aliena"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e586",
+        "Z4Yt34-d1e1100-d1e790"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e790": {
+    "summary": "Cano begins his resolution with the formal ratio of theology, which is twofold. There is the formal ratio of the object as a thing (ratio quae), which is deity, and the formal ratio that moves the mind to assent (ratio sub qua), which is the first truth revealing. This is like color and light as reasons for seeing. Cano allows the use of scholastic terms when Latin lacks them. Since no one disputes the first, he gives conclusions about the second. First conclusion: the formal ratio of faith is not the formal ratio of theology. If theology's principles were known by the light of prophecy or of glory, the conclusions drawn would still be theology. Christ, the foremost theologian, assented to theological conclusions without faith. Faith requires obscurity, while theology, as reasoning about God, can be evident. And since prophecy and faith are distinct lights, a prophet who reasoned from principles known by prophetic light would be a theologian.",
+    "claims": [
+      "Theology's formal ratio is twofold: deity as the formal ratio of the object (ratio quae), and the first truth revealing as the ratio moving assent (ratio sub qua).",
+      "The formal ratio of faith is not, as such, the formal ratio of theology.",
+      "Christ had theology in the highest degree and assented to theological conclusions without faith.",
+      "Faith requires obscurity in its formal ratio, but theology can be evident and clear.",
+      "A prophet who drew conclusions from principles known by prophetic light would be a theologian whose formal ratio is the light of prophecy rather than of faith."
+    ],
+    "concepts": [
+      "ratio formalis",
+      "ratio quae et ratio sub qua",
+      "deitas",
+      "veritas prima revelans",
+      "lumen fidei",
+      "lumen prophetiae",
+      "lumen gloriae",
+      "scientia Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e727",
+        "Z4Yt34-d1e1100-d1e875"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e875": {
+    "summary": "Second conclusion: the formal ratio of theology is being revealed by God, that is, a divinely infused light, whether of faith, prophecy or glory. Supernatural theology requires some light above nature for knowing its principles, but neither its name nor its concept determines which one. Since theologians discuss the theology of wayfarers rather than of the blessed, and what fits our condition, they commonly say that theology's principles are grasped by faith. The light of prophecy is either too rare to affect the general rule or, being obscure like faith, is included broadly under it. Cano adopts this usage.",
+    "claims": [
+      "The formal ratio of theology is divine revelation or divinely infused light, whether of faith, prophecy or glory.",
+      "Supernatural theology requires a light above nature for its principles, but its concept does not fix which kind of light.",
+      "Because theologians treat the theology of wayfarers, they rightly say that theology's principles are received through faith; prophecy is either too rare to matter or included under faith because it is likewise obscure."
+    ],
+    "concepts": [
+      "ratio formalis theologiae",
+      "lumen supernaturale",
+      "lumen fidei",
+      "lumen prophetiae",
+      "lumen gloriae",
+      "theologia viatorum",
+      "theologia beatorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e790",
+        "Z4Yt34-d1e1100-d1e914"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100-d1e914": {
+    "summary": "Cano's main positive doctrine. Third conclusion: our theology has the same formal ratio as faith, although faith moves assent to principles without a middle term and theology moves assent to conclusions by syllogism. That difference separates them in kind. He then narrows faith's formal ratio. Aquinas sometimes extends faith to anything God revealed to anyone, even to Balaam and Caiaphas. But in ST I q.1 a.8 ad 2 he says faith rests only on revelations to the apostles and prophets, the canonical authors, and Ephesians 2:20 confirms it. Faith is a theological virtue joined to the Church's religion, catholic and public, not private. Private revelations, such as Bridget's or Catherine of Siena's, are not proposed through the Church's public ministers and do not belong to catholic faith. So the formal ratio of faith and theology is the first truth revealing to the Church what pertains to religion, which faith's certainty requires. Angels too had a common, public revelation. Balaam's and Caiaphas's words belong to faith because the sacred authors recorded them. Next, the proper principles of theology are everything divinely revealed to the Church through the sacred authors, written or unwritten (Book III). Sacred authors include Christ and the apostles. Councils, popes and the Fathers make dogma certain but reveal nothing new: they transmit, interpret and draw out consequences. So the principles are fully contained in Scripture and apostolic tradition, the first two loci. Councils, popes and doctors build on the foundation laid by the apostles. The principles are graded. First are the axioms (dignitates) 'God exists and rewards those who seek him', which implicitly contain all the articles. Then come the principal articles of faith, about God's eternal being and saving dispensation, which are suppositions of the discipline. Then come secondary principles: everything else in Scripture, accidentally joined to the articles but received without proof as self-evident principles are. Principles taken from metaphysics, physics or mathematics are borrowed, not native, so theology keeps one formal ratio, the supernatural light of faith. Hence of the ten loci, the first two contain theology's proper principles, the last three borrowed ones, and the five intermediate ones either interpretation of the proper principles or conclusions from them. Cano turns to answer the objections.",
+    "claims": [
+      "Theology has the same formal ratio as faith, but faith assents to principles without a middle term while theology assents to conclusions through syllogism. This distinguishes them in kind.",
+      "Faith and theology rest only on revelation made publicly to the Church through the canonical authors (prophets, Christ and the apostles), not on private revelations.",
+      "Private revelations, such as those to Bridget or Catherine of Siena, do not pertain to catholic faith because they are not proposed by the Church's public ministers.",
+      "The formal ratio of faith and theology is the first truth revealing to the Church what pertains to religion.",
+      "The words of Balaam and Caiaphas belong to faith only because the sacred authors recorded them.",
+      "The proper principles of theology are everything revealed to the Church through the sacred authors, whether written in Scripture or handed down orally as apostolic tradition.",
+      "Councils, popes and the Fathers make no new revelations. They transmit, interpret and draw out the consequences of apostolic revelation, so they do not add principles.",
+      "'God exists' and 'God rewards those who seek him' are theology's first axioms (dignitates) and implicitly contain all the articles of faith.",
+      "The principal articles of faith are theology's immediate principles, or suppositions.",
+      "Everything else in Scripture is a secondary principle, accidentally joined to the articles but received without proof.",
+      "Principles borrowed from metaphysics, physics or mathematics are extraneous to theology and do not multiply its single formal ratio, the supernatural light of faith.",
+      "Of the ten loci, the first two (Scripture and tradition) contain theology's proper principles, the last three borrowed ones, and the middle five interpretation of the principles or conclusions from them."
+    ],
+    "concepts": [
+      "ratio formalis theologiae",
+      "ratio formalis fidei",
+      "revelatio publica",
+      "revelationes privatae",
+      "fides catholica",
+      "veritas prima revelans ecclesiae",
+      "Scriptura et traditio",
+      "principia propria theologiae",
+      "dignitates",
+      "suppositiones",
+      "principia secundaria",
+      "principia aliena",
+      "decem loci theologici",
+      "concilia",
+      "auctoritas pontificis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1100-d1e875",
+        "Z4Yt34-d1e1100-d1e586",
+        "Z4Yt34-d1e1100-d1e727"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1100": {
+    "summary": "Chapter 2 of Book XII establishes what the principles of theology are, the first prerequisite for using the loci in disputation. It opens with a defense of the whole project. The loci were described in Books I–XI, but no one, not even Aquinas, who indicated them in ST I q.1 a.8 ad 2, nor Aristotle in the Topics, taught how to use them. The scholastics after Lombard argued in disorder and neglected tradition, councils, Scripture and history. Cano distinguishes natural theology, a part of metaphysics, from supernatural theology, whose principles are revealed and for which the argument from divine authority is most effective. He then states three knots: Aquinas's apparently inconsistent identification of the principles and his treatment of 'God exists and rewards'; the problem that theology proves what faith holds; and the merely accidental relation of much of Scripture to faith. He resolves them. Theology's formal ratio is twofold: deity, and the first truth revealing. In principle it is any supernatural light (faith, prophecy or glory). For wayfarers it is the same as faith's, though theology reaches conclusions by syllogism. Faith's formal ratio is restricted to public revelation to the Church through the canonical authors, which excludes private revelations. Theology's proper principles are therefore everything contained in Scripture and apostolic tradition, which councils, popes and Fathers only transmit and interpret. They are ranked as axioms ('God exists and rewards'), principal articles, and secondary scriptural truths. Principles borrowed from other disciplines do not multiply theology's single formal ratio. This yields a map of the ten loci: two contain proper principles, five interpretation or conclusions, and three borrowed principles.",
+    "claims": [
+      "No one before Cano, Aquinas included, explained how to use the theological loci in argument, and the scholastics after Lombard neglected several of them.",
+      "Arguing from divine authority is most proper to supernatural theology, whose principles are revealed.",
+      "Theology's formal ratio for wayfarers is the same as faith's, the first truth revealing to the Church, but theology assents to conclusions by syllogism.",
+      "Faith and theology rest only on public revelation to the Church through the canonical authors, not on private revelations.",
+      "Theology's proper principles are everything contained in Scripture and apostolic tradition. Councils, popes and Fathers add no new revelation.",
+      "The principles are graded into axioms ('God exists and rewards'), principal articles of faith, and secondary scriptural truths.",
+      "Of the ten loci, Scripture and tradition contain theology's proper principles, the middle five their interpretation or consequences, and the last three borrowed principles."
+    ],
+    "concepts": [
+      "principia theologiae",
+      "usus locorum",
+      "theologia naturalis et supernaturalis",
+      "ratio formalis",
+      "veritas prima revelans",
+      "revelatio publica et privata",
+      "Scriptura et traditio",
+      "dignitates",
+      "principia secundaria",
+      "principia aliena",
+      "decem loci theologici"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1100-d1e109",
+        "Z4Yt34-d1e1100-d1e126",
+        "Z4Yt34-d1e1100-d1e369",
+        "Z4Yt34-d1e1100-d1e502",
+        "Z4Yt34-d1e1100-d1e586",
+        "Z4Yt34-d1e1100-d1e722",
+        "Z4Yt34-d1e1100-d1e727",
+        "Z4Yt34-d1e1100-d1e790",
+        "Z4Yt34-d1e1100-d1e875",
+        "Z4Yt34-d1e1100-d1e914"
+      ]
+    }
+  }
+}

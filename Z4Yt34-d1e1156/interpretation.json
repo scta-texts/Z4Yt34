@@ -1,0 +1,484 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1156-d1e109": {
+    "summary": "The chapter rubric, garbled by OCR: \"Certain arguments against the definition of heresy\" (\"Caput nonum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "definitio haeresis",
+      "obiectiones"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e119": {
+    "summary": "Cano tests his definition of heresy (the pertinacious error, manifestly contrary to certain catholic truth, of one who has professed the faith) against objections. (1) Philo, as quoted by Eusebius, calls Christian doctrine a 'heresy', yet it is truth, not error. (2) An apostate openly opposes the truth he once professed, yet is not a heretic. (3) According to 'Jerome', heresy is incurred by disordered words, so without error or pertinacy. (4) 'One doubtful in faith is an unbeliever' (canon law), so doubt, which involves no assent, would be heresy without error. (5) Aquinas (ST I q.32 a.4) says that holding falsehoods about what faith principally teaches induces heresy, 'especially' with pertinacy, so heresy is possible without pertinacy, as the Church's practice of judging someone a heretic for a single act of idolatry or circumcision confirms. (6) The disciples' unbelief and hardness of heart about the resurrection implies pertinacy against a plainly foretold article, so under the definition they would be heretics. He then answers the first objection with a short account of the word. Haeresis derives from 'choice' (Jerome, Isidore, Aquinas). The Vulgate sometimes keeps the Greek word and sometimes renders it secta. The word was neutral among the ancients (Platonic or Stoic 'heresies'), but Christian writers narrowed it to a sect separating from the Church's common faith by private opinion. The gospel is neither a heresy nor a sect, because it is received by divine tradition rather than chosen and has always been catholic, universal. Philo used the word in the neutral sense of his time.",
+    "claims": [
+      "Objections to the definition of heresy: Philo calls Christianity a heresy; apostates oppose the faith without being heretics; heresy can be incurred by words alone; doubt in faith is unbelief without error; Aquinas seems to allow heresy without pertinacy; the disciples would be heretics for doubting the resurrection.",
+      "'Heresy' derives from the Greek for 'choice' and means the same as 'sect'.",
+      "Among the ancients 'heresy' was a neutral term for any school, but Christian writers restricted it to separation from the Church's common faith through private opinion.",
+      "The gospel is neither a heresy nor a sect, because it is received from divine tradition rather than chosen, and it has always been universal.",
+      "Philo called Christianity a 'heresy' in the neutral usage of his time."
+    ],
+    "concepts": [
+      "haeresis",
+      "secta",
+      "electio",
+      "etymologia haeresis",
+      "definitio haeresis",
+      "doctrina catholica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e109",
+        "Z4Yt34-d1e1145-d1e314"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e314": {
+    "summary": "On the second objection, whether apostasy is heresy. Opinions differ. Sylvester seems inconsistent. Cajetan says apostates are truly heretics, since they profess Christ by the baptismal character, though elsewhere he says apostasy is worse than heresy. Torquemada denies apostates are heretics. Aquinas (ST II-II q.11 a.1; q.12 a.1 ad 3) teaches that apostasy is not a determinate species of unbelief but takes its species from its endpoint. Patristic usage agrees: a heretic is one who, after professing Christian faith, resists Christ's doctrine under the Christian name (Augustine, City of God XVIII.51 and XVI.2, where Ham is a type of heretics; Origen, Ambrose, Gregory, Bede). No ancient writer called Julian a heretic, only an apostate. Aquinas's reasoning holds. One who rejects all of Christ's teaching chooses nothing within it but departs entirely. And motion takes its species from its endpoint, so an apostate who moves to Judaism is guilty of Jewish unbelief, and one who moves to paganism of pagan unbelief. Apostasy as departure from Christianity is an aggravating circumstance, not a species. Cano turns to the arguments of the other side.",
+    "claims": [
+      "Cajetan holds that apostates are truly heretics, since they still profess Christ by the baptismal character. Torquemada and Aquinas deny it.",
+      "According to Aquinas, apostasy is not a determinate species of unbelief but takes its species from the term to which the apostate moves.",
+      "In patristic usage a heretic is one who resists Christ's doctrine under the Christian name. Julian was called an apostate, never a heretic.",
+      "One who rejects all of Christ's doctrine chooses nothing within it and so is not a heretic.",
+      "Departure from the Christian faith is an aggravating circumstance of the resulting unbelief, Jewish or pagan, rather than a species of its own."
+    ],
+    "concepts": [
+      "apostasia",
+      "haeresis",
+      "species infidelitatis",
+      "terminus ad quem",
+      "circumstantia aggravans",
+      "character baptismalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e119",
+        "Z4Yt34-d1e1156-d1e434"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e434": {
+    "summary": "Cano reports three arguments that apostates are heretics and answers the first. (1) A heretic who added heresy upon heresy until he abandoned the whole faith would cease to be a heretic by adding heresies. (2) The canonical penalties against heretics also cover apostates, which would make no sense unless apostates were heretics. (3) Boniface VIII decreed that Christians who pass to Jewish rites are to be proceeded against 'as heretics'. To the first: however heresies accumulate, so long as a person professes Christ generally and attacks his faith under the Christian name, he remains a heretic. When he abandons Christ's name and the whole religion, he becomes an apostate through a new and graver crime, not through an added heresy. Lesser states give way to greater, as dispositions become habits and wayfaring knowledge becomes vision. The Fathers describe heretics as false prophets in sheep's clothing, lepers mixing healthy and diseased colour, Pharaoh's magicians imitating truth, clouds without water. The word 'heretic' connotes a general profession of Christ, and when that connotation is absent the name lapses, as a supper prolonged into the next day becomes breakfast.",
+    "claims": [
+      "Arguments that apostates are heretics: accumulated heresies would otherwise cease to be heresy; canonical penalties for heretics cover apostates; Boniface VIII ordered apostates to Judaism to be treated 'as heretics'.",
+      "A person who attacks the faith under the Christian name remains a heretic however many heresies he holds. He becomes an apostate only by abandoning Christ's name and religion altogether.",
+      "Apostasy is a distinct and graver crime than heresy, and it absorbs the lesser name as greater states replace lesser ones.",
+      "'Heretic' connotes a general profession of Christ. Where that profession is absent, the name does not apply."
+    ],
+    "concepts": [
+      "apostasia",
+      "haeresis",
+      "professio Christi",
+      "connotatio",
+      "haereticus ut falsus propheta"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e314",
+        "Z4Yt34-d1e1156-d1e546"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e546": {
+    "summary": "Answer to the second and third arguments. Apostates certainly incur the penalties of heretics, as the Church has done since the beginning (Cyprian). Many people wrongly think that all church law must be found in the collections compiled by Raymond, Gratian and others. So Cajetan could hardly establish the Lenten fast, or the obligation of professed religious clergy to recite the Office, because he could not find them in the decretals. Many church laws are established by custom, not writing. The custom of punishing apostates existed before Boniface VIII, who only resolved a doubt by decreeing that apostates be proceeded against 'as' heretics. But 'as' (tanquam) sometimes indicates likeness rather than identity, so the decree does not show that apostates are heretics.",
+    "claims": [
+      "Apostates incur the penalties of heretics, a practice observed since the early Church.",
+      "Many church laws exist by custom and are not found in the canonical collections of Gratian, Raymond and others. Cajetan erred in seeking written law for the Lenten fast and for clerics' obligation to the Office.",
+      "Boniface VIII's decree that apostates be treated 'as heretics' expresses likeness of procedure, not identity, so it does not prove that apostates are heretics."
+    ],
+    "concepts": [
+      "apostasia",
+      "poenae haereticorum",
+      "consuetudo ecclesiae",
+      "lex non scripta",
+      "ius canonicum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e434"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e614": {
+    "summary": "Answer to the third objection, about disordered words. The saying 'heresy is incurred by words disorderly spoken' is not Jerome's but comes from Lombard and was repeated by Aquinas and others. In his letter to Damasus on the three hypostases, Jerome actually holds that heresy is judged by sense, not words: he accepted the meaning (three subsisting persons) while refusing the new term, suspecting poison under the honey. Hilary likewise says that heresy arises from understanding, not from scripture, and that the crime lies in the sense, not the speech. Disordered words may bring suspicion of heresy, but not heresy itself without error, since unbelief, like faith, is in the intellect, and only error is contrary to truth. In the external forum, however, legislators and judges by legal fiction and presumption call external words and deeds heresies and punish them as such, as with those who outwardly worship idols out of fear. Just as outward profession of faith is called 'faith', outward testimony of heresy is called 'heresy'. So the saying is true in ordinary speech, not in proper speech. Cano advises inquisitors to judge words and deeds differently. Inherently wicked deeds, such as circumcising by Jewish rite or sacrificing to idols, may be punished with heretics' penalties, though he agrees with experts that judges should inquire whether such deeds come from interior unbelief or from fear or passion, and if the latter, punish more lightly. Words, however disordered, are often free of heresy or of any crime. If the speaker's sense proves sound, he should be warned and corrected but punished mildly, sometimes even pardoned, though reckless talk by frivolous people must be restrained because it can harm hearers.",
+    "claims": [
+      "The maxim that heresy is incurred by disordered words is not Jerome's but comes from Lombard.",
+      "Jerome and Hilary hold that heresy lies in the sense, not in the words.",
+      "Disordered words may cause suspicion of heresy but not heresy itself, since heresy, as a species of unbelief, is an error in the intellect.",
+      "In the external forum, judges by legal fiction treat outward words and deeds that usually signify heresy as heresy.",
+      "Inquisitors should judge deeds and words differently. Even for wicked deeds like idolatry, they should inquire whether these came from interior unbelief or from fear or passion, and punish more lightly in the latter case.",
+      "One whose disordered words conceal a sound sense should be warned and corrected but treated mildly, though reckless speech must be restrained because of its effect on hearers."
+    ],
+    "concepts": [
+      "verba inordinate prolata",
+      "sensus et verba",
+      "haeresis in intellectu",
+      "forum externum",
+      "fictio iuris",
+      "praesumptio",
+      "iudices fidei",
+      "inquisitio",
+      "clementia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e794": {
+    "summary": "On the fourth objection: is one who doubts in faith, or doubts any one catholic truth, a heretic? Cano sets out the arguments of those who say yes, if the doubt is pertinacious. The canon 'Dubius in fide infidelis est'. Augustine's definition of erring as including holding the certain for uncertain. Bernard's dictum that faith has nothing ambiguous. The Council of Vienne's condemnation of teaching that asserts or 'calls into doubt' that the rational soul is the body's form. The canon's placement at the head of the title on heretics. Doubt loses faith, and baptismal faith is lost only by heresy. And pertinacious doubt corrupts faith's firmness, so it is at least indirectly contrary to faith, as error against a theological conclusion is. All agree that doubt from weakness ('O you of little faith') is not heresy. Others hold that doubt is opposed to faith privatively, not contrarily, and so is not properly heresy even when deliberate. Their arguments: Aquinas (on 1 Corinthians 11) and Jerome say that heresy involves firm adherence to a chosen private teaching, and Augustine that a heretic begets or follows false opinions. But one who doubts neither adheres, nor chooses, nor follows a false opinion. Heresy is contrary to faith, while doubt has neither assent nor dissent. Heresy is error, which is false assent or dissent. And doubt is a mean between the two extremes, near to heresy but not heresy.",
+    "claims": [
+      "Arguments that pertinacious doubt in faith is heresy: the canon 'Dubius in fide infidelis est'; Augustine on error; Bernard on faith's lack of ambiguity; Vienne's condemnation of calling the soul's being the body's form into doubt; doubt's loss of baptismal faith; doubt's corruption of faith's firmness.",
+      "All agree that doubt arising from weakness rather than pertinacy is not heresy.",
+      "Arguments that doubt is not properly heresy: heresy requires firm adherence to a chosen private teaching (Aquinas, Jerome); heresy is contrary to faith while doubt is only privative; error is false assent or dissent, which doubt lacks; doubt is a mean between faith and heresy."
+    ],
+    "concepts": [
+      "dubitatio in fide",
+      "haeresis",
+      "oppositio contraria et privativa",
+      "error",
+      "pertinacia",
+      "firmitas fidei",
+      "infirmitas fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e119",
+        "Z4Yt34-d1e1156-d1e963"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e963": {
+    "summary": "The second group answers its opponents. Unbelief is threefold (Aquinas, ST II-II q.10 a.1): pure negation, in those who never heard (a penalty rather than a fault); contrariety, resisting or despising the faith heard (unbelief proper); and an intermediate wavering between the two, which is what the canon of Pope Stephen means. Only the second is contrary to faith. Holding the certain for uncertain is error only if one affirms that the certain is uncertain or denies that it is certain. One who affirms or denies nothing does not err properly, except in the loose sense in which sinners 'miss the mark'. Otherwise one who merely opined that Christ is God would err and be a heretic, since opinion's fear also excludes faith's certainty, which is absurd. So the doubter is perhaps a heretic by legal fiction but not properly. He is an unbeliever negatively or privatively, not contrarily. The Vienne decree supports this view, since it condemns as erroneous the teaching that asserts or doubts, but declares heretics only those who pertinaciously assert, defend or hold the contrary. Doctrine that calls catholic truths into doubt is hostile to faith imperfectly, as intermediate colours oppose white. The canon's placement under 'heretics' shows legal fiction, as with the next canon, which treats as heretics those who fail to correct others or favour heretics. Stephen's decree concerns which witnesses are admissible in causes of faith: unbelievers, whether by ignorance, doubt or contrary error, should not testify against Christians.",
+    "claims": [
+      "Unbelief is threefold: pure negation in those who never heard, contrariety in those who resist the faith heard, and intermediate wavering. Only contrariety is unbelief in the proper sense.",
+      "Holding the certain for uncertain is properly error only when one affirms or denies something. Mere suspension is not error.",
+      "If uncertainty as such were heresy, a true opinion that Christ is God would be heresy, which is absurd.",
+      "The doubter is an unbeliever negatively or privatively, not contrarily, and is a heretic only by legal fiction.",
+      "The Council of Vienne condemned as erroneous those who doubt the soul's being the body's form but declared heretical only those who pertinaciously assert the contrary.",
+      "The canon 'Dubius in fide' concerns which witnesses are admissible in causes of faith, not who is to be judged a heretic."
+    ],
+    "concepts": [
+      "infidelitas negativa contraria media",
+      "dubitatio",
+      "opinio",
+      "error",
+      "fictio iuris",
+      "concilium Viennense",
+      "testes in causa fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e794",
+        "Z4Yt34-d1e1156-d1e1199"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1199": {
+    "summary": "Cano finds it very probable that one who doubts pertinaciously, not from weakness, loses the habit of faith, since any doubt, pertinacious or weak, removes the act of faith. The authors of the second view readily deny that baptismal faith is lost only by heresy. White is expelled not only by black but also by yellow and the other intermediate colours, and faith is removed not only by unbelief but also by clear vision. So faith can be removed by heresy, which is perfectly contrary to it, and also by doubt and opinion, which are partly contrary to it.",
+    "claims": [
+      "Pertinacious doubt very probably destroys the habit of faith, and every doubt destroys the act of faith.",
+      "Baptismal faith can be lost by means other than heresy: by doubt and opinion, which are partly contrary to it, and by clear vision."
+    ],
+    "concepts": [
+      "habitus fidei",
+      "actus fidei",
+      "dubitatio pertinax",
+      "amissio fidei",
+      "visio clara"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e963",
+        "Z4Yt34-d1e1156-d1e1219"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1219": {
+    "summary": "Answer to the last argument, that error against a theological conclusion is heresy because it indirectly corrupts faith. Such error involves both false assent and contumacy in falsehood, so it opposes faith indirectly but on every side, in intellect and will. Pertinacious doubt opposes faith perfectly on the side of the will, but not on the side of the intellect, since the doubter has no error or assent. Heresy is contrary to faith on every side, not only in part, so doubt, however pertinacious, is not properly heresy.",
+    "claims": [
+      "Error against a theological conclusion opposes faith on every side, in intellect by false assent and in will by contumacy, and is therefore heresy.",
+      "Pertinacious doubt opposes faith in the will but not in the intellect, since it involves no assent.",
+      "Since heresy opposes faith wholly, doubt, however pertinacious, is not properly heresy."
+    ],
+    "concepts": [
+      "dubitatio pertinax",
+      "conclusio theologica",
+      "intellectus et voluntas",
+      "contrarietas",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e963",
+        "Z4Yt34-d1e1134-d1e1130"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1248": {
+    "summary": "Cano's verdict on doubt. As a metaphysician he approves the second view: doubt posits no form, and contraries are two forms most opposed, so doubt is neither heresy nor contrary to faith. As a moral philosopher, attending to what usually happens, he finds it incredible that someone who pertinaciously doubts catholic truth has no error truly contrary to faith. Doubting a conclusion or a single principle is unsurprising. But doubting all the principles without assenting to any is implausible, unless we imagine someone who doubts everything. And if a doubter professes Christ generally, he accepts Scripture or the Church's authority. Shown a scriptural dogma or a Church definition, he must either drop his doubt or hold that the testimony of Church or Scripture is uncertain, which is error. So ecclesiastical judges, backed by theologians and jurists, rightly condemn as heretics all who pertinaciously doubt a catholic dogma. He turns to define pertinacy.",
+    "claims": [
+      "Metaphysically, doubt posits no form and so is neither heresy nor strictly contrary to faith.",
+      "Morally, someone who pertinaciously doubts a catholic dogma almost certainly holds an error contrary to faith.",
+      "A professing Christian who accepts Scripture or the Church yet pertinaciously doubts a defined dogma must implicitly hold that their testimony is uncertain, which is error against faith.",
+      "Ecclesiastical judges rightly condemn as heretics those who pertinaciously doubt a catholic dogma."
+    ],
+    "concepts": [
+      "dubitatio pertinax",
+      "metaphysica et philosophia moralis",
+      "contrarietas formarum",
+      "auctoritas Scripturae et ecclesiae",
+      "iudicium ecclesiasticum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e1219",
+        "Z4Yt34-d1e1156-d1e1340"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1340": {
+    "summary": "Cano shows that heresy cannot exist without pertinacy, by the common agreement of theologians and jurists and by authorities. Augustine is cited in Gratian (C.24 q.3). The decretals Damnamus, the constitution in the Sext, and the Clementine all condemn as heretics only those who 'presume' or 'pertinaciously presume' to defend the contrary, and presumption is the root of pertinacy. Aquinas goes further and makes pertinacy part of the definition of heresy. He argues from the etymology (a heretic knowingly chooses a doctrine contrary to faith, which requires pertinacy), from 1 Timothy 6:3 (one who does not acquiesce in sound words resists the Church's doctrine), and from the parallel that perfect faith requires right will confirming true assent, so perfect heresy requires perverse will confirming false error. Since no one disputes this, common consent would confirm it even without the arguments.",
+    "claims": [
+      "Heresy cannot exist without pertinacy. Theologians and jurists agree on this.",
+      "Church law condemns as heretics only those who 'presume' or 'pertinaciously presume' to defend doctrine contrary to faith.",
+      "Aquinas includes pertinacy in the very definition of heresy, arguing from its etymology as choice, from 1 Timothy 6:3, and from the parallel with faith's need for a right will.",
+      "As perfect faith requires right will confirming true assent, perfect heresy requires perverse will confirming false error."
+    ],
+    "concepts": [
+      "pertinacia",
+      "praesumptio",
+      "haeresis",
+      "electio",
+      "voluntas in fide et haeresi",
+      "ius canonicum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e1248",
+        "Z4Yt34-d1e1156-d1e1429"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1429": {
+    "summary": "What is the pertinacy that makes a heretic? Common definitions ('one who persists in what he ought to give up', 'one who persists in an error he is bound to abandon') are too broad. Everyone is bound to abandon errors against faith even when ignorant, since ignorance excuses from fault, not from obligation. And an uneducated man who keeps his error after being warned by his bishop, by inquisitors, by university theologians or by learned friends would count as pertinacious and so heretical. Yet he is not a heretic if he thinks those warners mistaken rather than his view contrary to the Church. Lists of seven, twelve or twenty signs of pertinacy are also unreliable, and uncertain signs may lead judges to condemn non-heretics. Cano will define pertinacy theologically first and then give jurists a few fixed signs. Theologically, pertinacy is not measured by duration. The Church condemns for a single act of idolatry. A brief knowing denial of the whole faith is apostasy. And the act of faith needs no length of time. A heretic is one who willingly assents to a doctrine while understanding that it contradicts the Church's faith, that is, after it is clear to him that it conflicts with Scripture or a clear Church definition. Cajetan proves it. Faith is perfected by the intellect's assent with the will's consent in one who knows the thing to be catholic truth, so unbelief is perfected by dissent with the will's consent in one who knows his view is against the Church's faith. Augustine confirms this: one who held Photinus's view thinking it catholic is not yet a heretic unless, when catholic doctrine is made manifest, he prefers to resist. And one not ready to be corrected by the Church is a heretic (Augustine to Glorius and Eleusius). So heretical pertinacy is found always and only in one who continues to hold a dogma he knows the catholic view opposes. As Jerome says, the heretic is condemned by his own judgment.",
+    "claims": [
+      "Definitions of pertinacy as persisting in what one ought to abandon are too broad, since they would make heretics of those who are warned but sincerely think their warners mistaken.",
+      "Ignorance excuses from fault, not from the obligation to avoid errors against faith.",
+      "Lists of many signs of pertinacy are unreliable and risk condemning innocent people.",
+      "Heretical pertinacy is not measured by duration. A single act or a brief deliberate denial suffices.",
+      "Heretical pertinacy consists in willingly holding a doctrine while knowing that it contradicts Scripture or a clear definition of the Church.",
+      "As faith is perfected by the will's consent to what one knows is catholic truth, heresy is perfected by the will's choice of what one knows contradicts the Church's faith (Cajetan).",
+      "One who holds an error thinking it catholic is not a heretic unless, once catholic doctrine is made clear, he prefers to resist it (Augustine on Photinus)."
+    ],
+    "concepts": [
+      "pertinacia",
+      "definitio pertinaciae",
+      "signa pertinaciae",
+      "ignorantia",
+      "obligatio",
+      "electio contra ecclesiam",
+      "paratus corrigi",
+      "iudicium proprium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e1340",
+        "Z4Yt34-d1e1156-d1e1702"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1702": {
+    "summary": "Consequences. (1) If a dogma is not yet certainly of catholic faith, even though most learned men think it revealed, one who opposes it sins gravely and is pertinacious against their authority, but is not a heretic, because his pertinacy is directed against fallible scholars, not the Church. (2) If a dogma is certainly of faith but someone does not know it, and he obstinately defends his view even after warnings from his bishop, the inquisitors or learned men, he may be called rash, contumacious, savouring of heresy and the like, but not a heretic, since his pertinacy still opposes fallible people, not the truth of faith and the Church's authority. Aquinas rightly says that one ready to be corrected by the Church's determination is not a heretic, since he errs from ignorance, not malice. Cano extends this to crass ignorance, but not to affected ignorance, which deliberately avoids the Church's teaching and is equivalent to knowing choice. One who errs from unaffected ignorance is in a sense unwilling and will not resent correction by the Church.",
+    "claims": [
+      "Opposing a dogma not yet certainly of faith, against the authority of most scholars, is a grave sin and pertinacy but not heresy, since the pertinacy is directed against fallible men, not the Church.",
+      "One who, unaware that a dogma is of faith, obstinately resists warnings from bishops, inquisitors or scholars is rash and savours of heresy but is not a heretic.",
+      "One who is ready to be corrected by the Church's determination is not a heretic, since he errs from ignorance, not malice (Aquinas). This holds even for crass ignorance.",
+      "Affected ignorance does not excuse, because it is equivalent to a knowing choice to avoid the Church's teaching."
+    ],
+    "concepts": [
+      "pertinacia",
+      "ignorantia crassa",
+      "ignorantia affectata",
+      "paratus corrigi",
+      "sapiens haeresim",
+      "auctoritas doctorum",
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e1429",
+        "Z4Yt34-d1e1156-d1e1787"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e1787": {
+    "summary": "Objections to Cano's account, with answers. (1) Culpably ignorant error against faith, especially after warnings, is a mortal sin. It must fall under unbelief, which Aquinas divides into paganism, Judaism and heresy, and it is neither of the first two, so it is heresy. (2) One who kills through crass ignorance is truly a homicide and incurs the penalties, as with sacrilege, so one in crass error after baptism is a heretic. (3) Aquinas says that simplicity does not excuse error about the articles from heresy, especially regarding what the Church solemnly holds and what is common in the mouths of the faithful, while regarding indirect matters (Isaac was Abraham's son) one is a heretic only if one persists after seeing what follows. (4) Chrysostom reads 2 Timothy 2:25 as concerning those who resist truth from desire to learn, yet Paul spoke of heretics. Cano answers by distinguishing sins placed in a species formally and directly from those placed in it materially and by reduction, as matter is placed in substance or an embryo in its species. Culpably ignorant error against catholic truth is reduced to the species of heresy but is imperfect heresy, not perfect heresy or perfect unbelief. To the homicide objection: in common usage among theologians and jurists only one who formally and by choice opposes the common faith is called a heretic, while 'homicide' means unjust killing, even if passionate or imprudent. Hence 'we excommunicate every heresy raising itself against the catholic faith', not against bishops, inquisitors, theologians, or the universities of Paris, Salamanca, Alcalá or Bologna. And 'does not acquiesce in the sound words of our Lord', not in those of bishops or theologians. One who rejects Scripture or Church doctrine is a heretic even without warnings, while one who rejects all warnings but rejects God's and the Church's words only through ignorance is not.",
+    "claims": [
+      "Culpably ignorant error against catholic truth belongs to the species of heresy only by reduction, as imperfect heresy, not as perfect heresy or perfect unbelief.",
+      "Sins are placed in a species either formally and directly, when committed knowingly, or materially and by reduction, when committed in ignorance.",
+      "In proper usage of theologians and jurists, a heretic is only one who formally and by choice opposes the common faith. 'Homicide', by contrast, covers any unjust killing, including imprudent ones.",
+      "Heresy is opposition to the catholic faith and Christ's words, not to bishops, inquisitors, theologians or universities.",
+      "One who knowingly rejects Scripture or the Church's doctrine is a heretic even without prior warnings. One who resists all warnings but rejects God's word only through ignorance is not."
+    ],
+    "concepts": [
+      "haeresis perfecta et imperfecta",
+      "reductio ad speciem",
+      "ignorantia crassa",
+      "species infidelitatis",
+      "homicidium",
+      "auctoritas ecclesiae",
+      "inquisitores",
+      "universitates"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e1702",
+        "Z4Yt34-d1e1156-d1e2004"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e2004": {
+    "summary": "Answers continued. Aquinas's text on simple folk either gives judges a prudent rule of presumption, or assumes that what all catholics commonly say cannot be unknown except by affected ignorance, or concerns imperfect heresy, which does not require pertinacy. The same applies to his statement in ST I q.32. Chrysostom supports Cano: one who resists doctrine from desire to learn, ready to be taught, is not a heretic, though he sins gravely. So there is error against faith that is culpable but not heresy. On Chrysostom's reading, Paul in 2 Timothy was not speaking of obstinate heretics, who are to be avoided rather than admonished. That is the reading inquisitors follow when they order heretics to be denounced without prior fraternal correction, which Cano calls a most prudent rule. Not all heretics are deaf to truth from a learned friend, but only a few very prudent and close friends should hope to recall them. In this dangerous age, when heretics are mostly obstinate, no one should risk fraternal correction instead of denunciation without a firm judgment that the heretic will be converted, given the harm it has caused in Spain. As the Church revised Paul's advice that a convert wife stay with an unbelieving husband once experience showed that wives were corrupted among the Jews, so inquisitors' law on denouncing even hidden heretics confirms Christ's law of fraternal correction rather than violating it. Deuteronomy 13, on not sparing even kin who entice to other gods, must be kept in heresy cases, lest false mercy to one person become cruelty to the Christian commonwealth.",
+    "claims": [
+      "Aquinas's statements on simple folk give a prudent rule of presumption for judges, or assume that ignorance of commonly held doctrine is affected, or concern imperfect heresy.",
+      "Chrysostom shows that error against faith resisted from a desire to learn is culpable but not heresy.",
+      "The inquisitorial rule that heretics be denounced without prior fraternal correction is prudent, given how obstinate heretics are in the present age.",
+      "Fraternal correction of a heretic should be attempted only by close, prudent friends with firm grounds to expect conversion.",
+      "The Church may adapt Paul's counsels to experience, as with mixed marriages, without overturning them. The law of denunciation confirms rather than violates the law of fraternal correction.",
+      "In cases of heresy, Deuteronomy 13 must be followed: false mercy to an individual is cruelty to the Christian commonwealth."
+    ],
+    "concepts": [
+      "haeresis imperfecta",
+      "praesumptio iudicum",
+      "correctio fraterna",
+      "denuntiatio",
+      "inquisitio",
+      "respublica Christiana",
+      "matrimonium cum infideli"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e1787",
+        "Z4Yt34-d1e1156-d1e2154"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156-d1e2154": {
+    "summary": "Answer to the last objection: the apostles were not heretics. To say that all the first ministers of the gospel were heretics is absurd. They sinned through confusion and ignorance, not malice, since they did not understand Christ's plain predictions of his death and resurrection (Luke). Their 'unbelief and hardness of heart' was toward the human witnesses who had seen the risen Lord, credible but fallible. So they were pertinacious against men, not against God. Cano then sums up five conditions for a heretic: (1) error; (2) contrary to catholic truth; (3) certainly and clearly so; (4) joined with pertinacy, specifically pertinacy that conflicts with the Church's certain rule; (5) in one who has professed faith in Christ. A heretical proposition is the spoken or written sign of interior heresy. Since God alone knows hearts and external signs can deceive, it is hard to give judges firm formulas. Theologians often declare a proposition heretical once they find it manifestly contrary to faith, speaking of the thing itself and leaving circumstances to the judges. Because heresy as condemned by law requires more, censors must be warned again and again to examine the accused's judgment, character and mind, above all whether they have the pertinacy defined above. Suspicion is not enough: certainty is needed. Civil law requires proofs clearer than noon light in capital cases, and heresy cases endanger not only one person's goods, honour and life but the lasting reputation of a whole family. Cano will now set norms for ecclesiastical judges.",
+    "claims": [
+      "The apostles were not heretics. Their doubts about the resurrection came from confusion and ignorance, and their unbelief was directed at fallible human witnesses, not at God.",
+      "Five conditions are required for a heretic: error; contrary to catholic truth; certainly known to be so; pertinacy that conflicts with the Church's certain rule; and prior profession of faith in Christ.",
+      "A heretical proposition is the spoken or written sign of interior heresy.",
+      "Since only God knows hearts and external signs can mislead, judges of faith must carefully investigate the accused's mind, especially their pertinacy, before condemning.",
+      "Condemnation for heresy requires certain proof, not suspicion, since it threatens not only the accused's life and honour but the reputation of a whole family."
+    ],
+    "concepts": [
+      "condiciones haeresis",
+      "propositio haeretica",
+      "pertinacia",
+      "iudices fidei",
+      "probatio",
+      "fama familiae",
+      "apostoli"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1156-d1e2004",
+        "Z4Yt34-d1e1156-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1156": {
+    "summary": "Chapter 7 of Book XII defends and refines Cano's definition of heresy against six objections and in doing so develops a full account of what makes a heretic. 'Heresy' means a chosen sect. It was a neutral word for ancient schools, but Christian usage restricted it to separation from the Church's common faith, so the gospel is no 'heresy'. Apostasy is not heresy, following Aquinas and the Fathers against Cajetan. It takes its species from its endpoint, and an apostate incurs heretics' penalties by custom, not because he is a heretic. Disordered words cause suspicion of heresy, not heresy, which lies in the sense. Judges should distinguish words from deeds and inquire into interior motives. On doubt, Cano agrees as metaphysician that doubt is not formally heresy, but holds as moral philosopher that pertinacious doubt about a defined dogma almost always implies error and is rightly punished as heresy. Pertinacy is essential to heresy. It is not measured by duration or by lists of signs, and it consists in knowingly holding a view one understands to contradict Scripture or a clear Church definition. Resisting bishops, inquisitors or scholars while sincerely thinking one agrees with the Church is not heresy, though it may be rash. Culpably ignorant error is imperfect heresy. Cano defends the inquisitorial rule of denunciation without fraternal correction in the present age, and he concludes with five conditions for heresy and an urgent warning that judges require certainty, especially about pertinacy, before condemning.",
+    "claims": [
+      "'Heresy' properly means separation by private choice from the Church's common faith. The gospel is not a heresy.",
+      "Apostasy is not heresy. It takes its species from its endpoint, and apostates incur heretics' penalties by custom.",
+      "Heresy lies in the sense, not the words. Disordered words create suspicion only.",
+      "Pertinacious doubt is not formally heresy, but in practice it implies error and is rightly condemned as heresy.",
+      "Heretical pertinacy consists in knowingly holding a view while understanding that it contradicts Scripture or a clear Church definition. It is not measured by duration or by resistance to fallible authorities.",
+      "Culpably ignorant error against faith is imperfect heresy, not heresy proper.",
+      "A heretic requires error, contrariety to certain catholic truth, pertinacy against the Church's rule, and prior Christian profession. Judges must have certain proof of these."
+    ],
+    "concepts": [
+      "haeresis",
+      "definitio haeresis",
+      "apostasia",
+      "dubitatio in fide",
+      "pertinacia",
+      "haeresis imperfecta",
+      "iudices fidei",
+      "correctio fraterna",
+      "condiciones haeresis"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1156-d1e109",
+        "Z4Yt34-d1e1156-d1e119",
+        "Z4Yt34-d1e1156-d1e314",
+        "Z4Yt34-d1e1156-d1e434",
+        "Z4Yt34-d1e1156-d1e546",
+        "Z4Yt34-d1e1156-d1e614",
+        "Z4Yt34-d1e1156-d1e794",
+        "Z4Yt34-d1e1156-d1e963",
+        "Z4Yt34-d1e1156-d1e1199",
+        "Z4Yt34-d1e1156-d1e1219",
+        "Z4Yt34-d1e1156-d1e1248",
+        "Z4Yt34-d1e1156-d1e1340",
+        "Z4Yt34-d1e1156-d1e1429",
+        "Z4Yt34-d1e1156-d1e1702",
+        "Z4Yt34-d1e1156-d1e1787",
+        "Z4Yt34-d1e1156-d1e2004",
+        "Z4Yt34-d1e1156-d1e2154"
+      ]
+    }
+  }
+}

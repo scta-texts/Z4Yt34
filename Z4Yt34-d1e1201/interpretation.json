@@ -1,0 +1,1432 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1201-d1e109": {
+    "summary": "The chapter rubric: \"First example, where a principle of theology is called into question\" (\"Caput tertium decimum\" in the print). It opens the series of worked examples of theological disputation.",
+    "claims": [],
+    "concepts": [
+      "exemplum disputationis",
+      "principium theologiae in quaestionem vocatum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e119",
+        "Z4Yt34-d1e1190-d1e1138"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e119": {
+    "summary": "Cano introduces the first worked example, the controversy with Wycliffites and Lutherans over the sacrifice of the Eucharist. Against his usual practice he will dispute a matter already settled, not to prove what the Church has defined but to confirm one of theology's principles by exposition rather than reasoning, so that error is dispelled once the truth is illuminated. He judges the Church's arguments certain and the Lutherans' arguments, great as they seem to them, frivolous: no reason to depart from the common sense of the faithful, or even from one friend's opinion.",
+    "claims": [
+      "Settled doctrines should normally not be argued, lest argument make them seem doubtful. But a principle of theology attacked by heretics may be confirmed by exposition.",
+      "The arguments for the sacrifice of the Mass are certain, and the Lutheran objections are frivolous."
+    ],
+    "concepts": [
+      "sacrificium missae",
+      "Lutherani",
+      "Wycliffistae",
+      "expositio et argumentatio",
+      "principium theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e109",
+        "Z4Yt34-d1e1123-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e167": {
+    "summary": "Calvin's first objection, from Hebrews 7:23–28. The Old Testament had many priests because they were mortal and needed successors. Christ, immortal, has an eternal priesthood and offered once for all, and needs no daily offerings for his own sins as the old priests did. So daily sacrificing priests, many and mortal and sinful, revert to the shadows of the law: they are legal priests, not evangelical ones. Moreover, a priest must be called by God like Aaron (Hebrews 5:4), and Catholics can show no such call, so without priests there is no sacrifice.",
+    "claims": [
+      "Calvin argues from Hebrews 7 that Christ's eternal and unique priesthood excludes successor priests offering daily sacrifice.",
+      "Calvin argues that Catholic priests, being many, mortal and sinful, are like the legal priests of the Old Testament.",
+      "Calvin argues that Catholic priests lack the divine calling required by Hebrews 5:4, and so there is no priesthood and no sacrifice."
+    ],
+    "concepts": [
+      "sacerdotium Christi",
+      "sacerdotium leviticum",
+      "vocatio sacerdotis",
+      "Calvinus",
+      "sacrificium missae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e119",
+        "Z4Yt34-d1e1201-d1e2993"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e245": {
+    "summary": "Calvin's second objection, from Hebrews 9:25–26. Christ does not offer himself often, as the high priest enters yearly, otherwise he would have had to suffer often. Priests who enter daily offering 'another's blood' are legal priests. Paul assumes that a victim offered in sacrifice must be slain, so if Christ is offered at every Mass he is killed at every Mass. Otherwise Paul's argument ('he would have had to suffer often') fails. Since Catholics offer a living, impassible body, there may be an oblation but no sacrifice. Calvin and Oecolampadius boast of this argument as unanswerable.",
+    "claims": [
+      "Calvin and Oecolampadius argue that a sacrificial victim must be slain, so repeated sacrifice of Christ would require his repeated suffering, which Hebrews 9 excludes.",
+      "They conclude that offering Christ's living and impassible body could be an oblation but not a sacrifice."
+    ],
+    "concepts": [
+      "sacrificium et mactatio",
+      "oblatio",
+      "iteratio sacrificii",
+      "Calvinus",
+      "Oecolampadius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e167",
+        "Z4Yt34-d1e1201-d1e301"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e301": {
+    "summary": "The Lutherans' objection from Hebrews 10. The law's repeated sacrifices could not perfect, or they would have ceased. Christ, by one offering, has perfected forever those who are sanctified. Repetition shows weakness, as Chrysostom and Theophylact say a strong medicine works once and a repeated one is weak. So repeating the sacrifice implies that Christ's offering was imperfect. 'Where there is remission, there is no more offering for sin' and 'for those who sin willfully no sacrifice remains' (Hebrews 10:18, 26). So after the cross and the sacraments no sacrifice for sin remains. They reject two Catholic replies. That the new law has one sacrifice repeated rather than many fails, because Paul condemns repeated offering of the same victim ('nor that he should offer himself often'), and Catholics say Christ offers himself on the altar. That Paul speaks of the bloody sacrifice while the Mass is unbloody fails, because any repetition, bloody or not, implies that the first did not sanctify perfectly, and Hebrews 10 excludes any offering for sin.",
+    "claims": [
+      "The Lutherans argue from Hebrews 10 that repeated sacrifice implies the imperfection of earlier sacrifices, so repeating the Mass impugns the perfection of Christ's single offering.",
+      "They argue from Hebrews 10:18, 26 that after remission no offering for sin remains.",
+      "They reject the replies that the Mass is one sacrifice repeated rather than many, and that Hebrews concerns only the bloody sacrifice."
+    ],
+    "concepts": [
+      "unica oblatio Christi",
+      "iteratio sacrificii",
+      "perfectio sacrificii crucis",
+      "sacrificium cruentum et incruentum",
+      "remissio peccatorum",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e245",
+        "Z4Yt34-d1e1201-d1e460"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e460": {
+    "summary": "Further objection: Matthew, Luke and Paul report that at the Last Supper Christ did not offer his body and blood to God but distributed the Eucharist to the disciples. The best Mass is the one most like the first, and the first was a supper, not a sacrifice. If Christ had offered his blood for sins then, sins would have been remitted before the cross, or else his blood offered at the Supper was offered in vain, without obtaining remission. Neither could it obtain remission now when offered by priests.",
+    "claims": [
+      "The Lutherans argue that the Last Supper was a meal, not an offering to God, so the Mass should be a meal, not a sacrifice.",
+      "They argue that if Christ had offered his blood for sin at the Supper, sins would have been remitted before the cross."
+    ],
+    "concepts": [
+      "ultima cena",
+      "sacrificium missae",
+      "remissio peccatorum",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e301",
+        "Z4Yt34-d1e1201-d1e489"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e489": {
+    "summary": "Luther's objection: the cup is called a 'testament', and a testament is the work of the testator, not the heir, while a sacrifice is our work, so the sacrament is not a sacrifice. Cano mocks Luther's rhetorical dressing ('an ape in purple'). Luther argues that it is rash to call a promise of inheritance our work offered to the testator in satisfaction, to come proudly to give where we should receive, and that the same thing cannot be both given and received at once. Patristic texts are also adduced. Chrysostom says we offer not another sacrifice but always the same, 'or rather we make a remembrance of it', and Theophylact likewise. From this self-correction Oecolampadius infers that the Mass is not properly a sacrifice but an exemplar. They also cite Augustine (Christ gave the image of his holocaust to be celebrated, Christians celebrate the memory of a completed sacrifice, the sign is given the name of the thing, in the letter to Boniface) and Basil (as quoted by Euthymius) calling these 'exemplars of the true sacrifice'. So the Mass is a figure of sacrifice, not a true one.",
+    "claims": [
+      "Luther argues that the Eucharist, as a testament, is God's gift to us, not our work offered to God, so it cannot be a sacrifice.",
+      "Oecolampadius argues from Chrysostom's and Theophylact's 'or rather a remembrance' that the Mass is only an exemplar of Christ's sacrifice.",
+      "The Protestants cite Augustine and Basil calling the Eucharist an image, memory or exemplar of the sacrifice, and conclude that it is a figure, not a true sacrifice."
+    ],
+    "concepts": [
+      "testamentum",
+      "sacramentum et sacrificium",
+      "memoria sacrificii",
+      "exemplar et figura",
+      "Lutherus",
+      "Oecolampadius",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e460",
+        "Z4Yt34-d1e1201-d1e2616"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e570": {
+    "summary": "An objection from reason: if sins were redeemed by the sacrifice, as Catholics claim, our redemption would come from ourselves through our offerings, so humans would be their own redeemers alongside Christ, which is plainly foolish.",
+    "claims": [
+      "The Protestants argue that a propitiatory Mass would make humans their own redeemers through their offerings."
+    ],
+    "concepts": [
+      "redemptio",
+      "sacrificium propitiatorium",
+      "Christus solus redemptor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e489",
+        "Z4Yt34-d1e1201-d1e586"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e586": {
+    "summary": "The objection the Lutherans consider decisive and the crux of the controversy: no human work can remit another's sin by the force of the work itself (ex opere operato). Only Christ's works do so, and the Mass is our work, so it is wicked to say it appeases God and blots out sin by its own force. Irenaeus is adduced: sacrifices do not sanctify a person, but the pure conscience of the offerer sanctifies the sacrifice, which is how Bucer argues. Remission is justification, which comes through each person's own faith (Romans 3:25), so no priest's offering remits others' sins ex opere operato. If it did, it would confer grace. Nor can Catholics say it remits only venial sins, since Christ's blood, shed for all sins, would remit all, as Catholic prayers ask it to do.",
+    "claims": [
+      "The Lutherans hold that no human work, including the Mass, remits another's sin ex opere operato, and they treat this as the crux of the controversy.",
+      "Bucer cites Irenaeus: the offerer's pure conscience sanctifies the sacrifice, not the reverse.",
+      "They argue that remission of sins comes only through one's own faith, so a priest's offering cannot remit others' sins.",
+      "They argue that if the Mass offered Christ's blood it would remit all sins, not only venial ones."
+    ],
+    "concepts": [
+      "ex opere operato",
+      "ex opere operantis",
+      "remissio peccatorum",
+      "iustificatio per fidem",
+      "Bucerus",
+      "Irenaeus",
+      "crux controversiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e570",
+        "Z4Yt34-d1e1201-d1e684"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e684": {
+    "summary": "Further objections. If the sacrifice contains Christ's blood, of infinite value, one Mass would abolish all penalties of sin, and multiple Masses for the same intention would be pointless. The Lutherans refute the Catholic reply that the infinite fruit is limited by the offering priest. The fruit of sacraments is not limited by ministers. The sacrifice benefits its beneficiary even when the priest is in mortal sin. An infinite price is not diminished by a poor offerer. A martyr's blood, once offered, suffices for all sins whatever his merit. Christ himself, the eternal high priest, now offers the sacrifice to the Father (Hebrews 7:25), as Lateran IV ('the same is priest and sacrifice'), Trent (Christ offers our satisfactions), Ambrose and the Greek canon attest. Priests offer in Christ's name, not their own, so the value must be infinite and one offering would remit all penalties. Finally Calvin says that sacrament and sacrifice conflict: the Eucharist is a gift received with thanksgiving, a sacrifice a price God receives in satisfaction, as far apart as giving and receiving. The sacrament promises life and grace to the reconciled, while sacrifice presupposes an angry God and unexpiated sins. Cano dismisses other arguments as ridiculous, calls even these merely plausible at first glance, and turns to set out his own position.",
+    "claims": [
+      "The Protestants argue that since the Mass offers Christ's infinitely valuable blood, one Mass should remit all penalties, making repeated Masses pointless.",
+      "They reject the reply that the priest limits the sacrifice's fruit: sacramental fruit is not limited by ministers, the sacrifice works even through a sinful priest, an infinite price is not diminished by the offerer, and Christ himself is the principal offerer.",
+      "Calvin argues that sacrament (a gift received) and sacrifice (a price paid to God) are opposed, so the Eucharist cannot be both."
+    ],
+    "concepts": [
+      "valor infinitus sacrificii",
+      "fructus missae",
+      "Christus principalis offerens",
+      "sacerdos in persona Christi",
+      "sacramentum et sacrificium",
+      "Calvinus",
+      "concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e586",
+        "Z4Yt34-d1e1201-d1e839"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e839": {
+    "summary": "Cano begins his positive account by defining sacrifice, which he thinks necessary because Wycliffites, Lutherans and even some Catholics are ignorant of its nature. First premise: sacrifice is properly an act of the virtue of religion, which gives worship and ceremony to God. Following Gregory, sacrificium is a 'sacred deed', and doing sacred things for God belongs to his worship. So sacrifice is dedicated to the honour of God alone (Augustine, Contra adversarium legis et prophetarum I.18; City of God X.4; Acts 14).",
+    "claims": [
+      "The nature of sacrifice must be defined, because both Protestants and some Catholics err from ignorance of it.",
+      "Sacrifice is properly an act of the virtue of religion and is offered to God alone."
+    ],
+    "concepts": [
+      "definitio sacrificii",
+      "virtus religionis",
+      "cultus Dei",
+      "sacrum factum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e684",
+        "Z4Yt34-d1e1201-d1e876"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e876": {
+    "summary": "Second premise: sacrifice is a species of sacred and religious work, not the whole genus. Extending the term to every sacred ceremony conflicts with the constant usage of Church and Scripture. The Church recognizes seven sacraments, not seven sacrifices. The Council of Florence distinguishes sacrifices from other sacred rites. The old law had separate laws for sacrifices and for other rites. A sacrifice requires a victim, which not every ceremony has. And the Vulgate's sacrificium translates the Greek thysia, which denotes a special ceremony in which something sacred is effected by blood, fire or other means. Theophylact and Porphyry derive thysia from burning, but common usage covers everything immolated by fire or blood.",
+    "claims": [
+      "Sacrifice is a species of sacred work, not every religious rite. The Church recognizes seven sacraments but not seven sacrifices.",
+      "A sacrifice requires a victim.",
+      "Sacrificium translates the Greek thysia, which denotes a special rite in which something is made sacred by blood, fire or other means."
+    ],
+    "concepts": [
+      "definitio sacrificii",
+      "opus sacrum",
+      "hostia",
+      "thysia",
+      "concilium Florentinum",
+      "sacramenta et sacrificia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e839",
+        "Z4Yt34-d1e1201-d1e954"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e954": {
+    "summary": "Third premise: sacrifice exists only when something sacred is offered to God. Without oblation there is no sacrifice. Conferring baptism or other sacraments is sacred but not sacrifice. Even the Eucharist reserved in the pyx is not called a victim until it is offered. Paul often joins priesthood with offering sacrifices (Hebrews 5, 7, 9, 10). Fourth premise, following Aquinas: not every sacred offering is a sacrifice. Something more is required. Theophylact distinguishes gifts (fruits and other bloodless offerings) from sacrifices (offerings by blood, flesh or fire), and Paul observes the distinction ('gifts and sacrifices'), as does Chrysostom on 'sacrifice and oblation you did not desire'. Offering a living animal, or presenting firstborn sons after purification, was never called a sacrifice. But when the priest did something to the offered thing (shed its blood, burned incense, ground grain, fried flour in oil), it was a true sacrifice (Leviticus 2 and 6, Numbers 5, 2 Chronicles 28). So, as Aquinas says, the nature of sacrifice lies in something being done to the offered thing that makes it sacred. If offered whole and untouched, it is a gift or present.",
+    "claims": [
+      "There is no sacrifice without oblation. Other sacraments, and the reserved Eucharist, are not sacrifices because nothing is offered.",
+      "Not every sacred offering is a sacrifice. Gifts offered whole and untouched are distinct from sacrifices (Theophylact, Paul, Chrysostom).",
+      "Following Aquinas, a sacrifice requires that something be done to the offered thing, such as slaying, burning, grinding or frying, by which it is made sacred."
+    ],
+    "concepts": [
+      "definitio sacrificii",
+      "oblatio",
+      "dona et sacrificia",
+      "immutatio rei oblatae",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e876",
+        "Z4Yt34-d1e1201-d1e1078"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1078": {
+    "summary": "From this it follows that the Lutherans' Augsburg Apology wrongly defines sacrifice as any ceremony or work rendered to God to honour him, such as gifts, firstfruits and tithes. Paul refutes this by distinguishing gifts from sacrifices, and by arguing that if Christ offered himself often in sacrifice, he would suffer often.",
+    "claims": [
+      "The Augsburg Apology's definition of sacrifice as any work rendered to God in his honour is too broad, as Paul's distinction between gifts and sacrifices shows."
+    ],
+    "concepts": [
+      "definitio sacrificii",
+      "Apologia Augustana",
+      "dona et sacrificia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e954"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1098": {
+    "summary": "First objection to Cano's narrow definition: the Psalms often mention a 'sacrifice of praise', which Paul interprets as 'the fruit of lips confessing his name' (Hebrews 13:15), so sacrifice is not so narrowly defined.",
+    "claims": [
+      "Objection: the scriptural 'sacrifice of praise' shows that 'sacrifice' extends beyond Cano's narrow definition."
+    ],
+    "concepts": [
+      "sacrificium laudis",
+      "definitio sacrificii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1078",
+        "Z4Yt34-d1e1201-d1e1116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1116": {
+    "summary": "Further objections: Romans 12:1 ('present your bodies a living sacrifice') suggests no slaying is needed. Psalm 51 ('a contrite spirit is a sacrifice to God'), Philippians 4:18 (the Philippians' gifts as 'an acceptable sacrifice') and Hebrews 13:16 (with such sacrifices of beneficence God is pleased) suggest a wider sense, as some have concluded. Cano replies that these texts illuminate rather than obscure his definition. Scripture uses words properly and figuratively, and ignorance of this has misled many on both sides. A definition, guided by philosophy, states what a word properly means, not what it means by metaphor. All the contrary texts use 'sacrifice' by transfer and extension, as becomes clear when they are referred to its proper nature.",
+    "claims": [
+      "Objections from Romans 12:1, Psalm 51, Philippians 4:18 and Hebrews 13:16 suggest that 'sacrifice' has a wider sense.",
+      "Scripture uses words both properly and figuratively, and confusing the two has misled many.",
+      "A definition states a word's proper meaning, not its metaphorical uses. The objection texts use 'sacrifice' figuratively."
+    ],
+    "concepts": [
+      "sensus proprius et figuratus",
+      "metaphora",
+      "definitio",
+      "sacrificium spirituale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1098",
+        "Z4Yt34-d1e1201-d1e1185"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1185": {
+    "summary": "Answer to the first text. The fruit of lips praising God is called a victim when tongue and lips, mortified, are consecrated to God's praise. As a slain calf uttered no sound except for God's glory, so a tongue dead to insult, slander and foul talk and consecrated to God's praise is offered like a sacrifice ('we will render the calves of our lips', Hosea 14:3). In the Psalms the words may even be used without trope, since the law prescribed a thanksgiving sacrifice with real victims. But Paul, as usual, transferred those carnal victims allegorically to the spiritual sacrifice of praise.",
+    "claims": [
+      "The 'sacrifice of praise' is called a sacrifice figuratively, because the tongue mortified to sin and consecrated to praise resembles a slain victim.",
+      "In the Psalms 'sacrifice of praise' may refer literally to the legal thanksgiving sacrifice, which Paul transferred allegorically to spiritual praise."
+    ],
+    "concepts": [
+      "sacrificium laudis",
+      "allegoria",
+      "metaphora",
+      "mortificatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1116",
+        "Z4Yt34-d1e1201-d1e1222"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1222": {
+    "summary": "Answer to the second text. The metaphor is clear. We offer our body as a victim when we mortify our earthly members and offer our flesh dead to sin and living to justice. Jerome calls the virginity unstained in mind and flesh a victim of Christ. 'Living sacrifice' may be Paul's usual play on contradictory words, like 'living dead' or 'spiritual flesh'. So it cannot be inferred that no slaying is needed. If we grasp Paul's mind, the inference runs the other way.",
+    "claims": [
+      "Romans 12:1 calls the body a sacrifice metaphorically, meaning the mortification of the flesh.",
+      "'Living sacrifice' is a deliberate paradox, and it implies rather than denies that sacrifice properly involves death."
+    ],
+    "concepts": [
+      "hostia viva",
+      "mortificatio carnis",
+      "metaphora",
+      "paradoxon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1185",
+        "Z4Yt34-d1e1201-d1e1257"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1257": {
+    "summary": "Answer to the third and fourth texts, then a classification of sacrifices. A contrite heart, crushed like grain and kindled with divine love, is called a sacrifice by likeness. Scripture often gives the names of images to the things signified (Christ called David, or the Rock). Since the old external sacrifices prefigured spiritual realities, those realities are called sacrifices, and the slaying of beasts figured the mortification of carnal affections. Alms and good works are called sacrifices figuratively. Sacrifice belongs to religion, almsgiving to mercy or liberality, and Hosea separates mercy from sacrifice. The apostles called works of mercy sacrifices to show that they please God, since the people thought sacrifices most pleasing and sometimes neglected piety. On classification: the Augsburg Apology admits only two species, propitiatory and eucharistic (thanksgiving). Cano agrees that these must not be confused but says the division omits others: impetratory sacrifices for prosperity (Jacob in Genesis 28; Proverbs 7 'victims for salvation'); the peace offerings, divided into thanksgiving for a prayer answered and votive or voluntary offerings for a prayer to be answered; covenant sacrifices (Exodus 24); the consecration of a high priest; and the holocaust, a tribute of service attesting God's majesty. Before asking whether the New Testament has even one, he notes two points. 'Sacrifice' can mean the thing offered or the act of sacrificing. And Catholics distinguish, in the Eucharistic sacrifice as in the sacrament, an external sacrifice of the species of bread and wine (Augustine's 'sacrifice of bread and wine') and an interior sacrifice of Christ's body and blood, hidden within the species and offered chiefly to the Father.",
+    "claims": [
+      "A contrite heart, alms and good works are called sacrifices figuratively, because spiritual realities take the names of the external sacrifices that prefigured them.",
+      "Sacrifice belongs properly to religion, almsgiving to mercy. Hosea's 'mercy, not sacrifice' distinguishes them.",
+      "The apostles called works of mercy 'sacrifices' to teach that they please God, against a people who overvalued ritual sacrifice.",
+      "The Augsburg Apology's division of sacrifice into propitiatory and eucharistic omits impetratory, votive, covenantal, consecratory and holocaust sacrifices.",
+      "'Sacrifice' can mean the thing offered or the act of sacrificing.",
+      "In the Eucharist there is an external sacrifice of the species of bread and wine and an interior sacrifice of Christ's body and blood hidden within them."
+    ],
+    "concepts": [
+      "sacrificium figuratum",
+      "cor contritum",
+      "eleemosyna",
+      "misericordia et sacrificium",
+      "species sacrificiorum",
+      "sacrificium propitiatorium",
+      "sacrificium eucharisticum",
+      "sacrificium impetratorium",
+      "holocaustum",
+      "sacramentum tantum et res et sacramentum",
+      "sacrificium externum et internum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1222",
+        "Z4Yt34-d1e1201-d1e1500"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1500": {
+    "summary": "First conclusion: in the new law there is now truly and properly a sacrifice. It is shown first from Malachi 1:10–11: 'in every place a pure oblation is sacrificed and offered to my name' among the Gentiles. The Lutherans interpret this as the spiritual sacrifice common to all the faithful, which cannot stand. Our works are like a soiled rag (Isaiah 64:6) and cannot be called a pure oblation, especially for Luther, who holds our righteous deeds to be sins. And the Lutherans call offering our works as a pure sacrifice pharisaic, yet the prophet does not speak of a pharisaic sacrifice.",
+    "claims": [
+      "The new law has a true and proper sacrifice.",
+      "Malachi 1:11 prophesies a pure oblation offered everywhere among the Gentiles.",
+      "The Lutheran reading of Malachi 1:11 as the spiritual sacrifice of all believers fails: on Luther's own principles our works are sinful, not pure, and offering them as a sacrifice is what the Lutherans call pharisaic."
+    ],
+    "concepts": [
+      "sacrificium novae legis",
+      "oblatio munda",
+      "Malachias",
+      "sacrificium spirituale",
+      "Lutherus",
+      "opera iustorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1257",
+        "Z4Yt34-d1e1201-d1e1535"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1535": {
+    "summary": "More arguments on Malachi. Spiritual sacrifices were common to every law, but the prophet speaks of a sacrifice proper to the new law. Malachi 3:3 says the Lord will purify 'the sons of Levi', not of Israel, and they will offer sacrifices in justice, so a special priesthood was to be instituted for a special sacrifice. The Protestants refer chapter 1 to the common spiritual sacrifice and chapter 3 to preaching (Romans 15:16), and this inconsistency shows that they depart from the unity of truth. Since these would be figurative sacrifices, resorting to tropes undermines Scripture and contradicts their own rule that tropes are allowed only when the proper sense would be absurd. Augustine (Contra litteras Petiliani II) reads Malachi of the sacrifice of praise, following the Septuagint, and Jerome of spiritual victims and prayers. But they do not support the adversaries. Jerome's own rule is not to weaken a manifest prophecy with uncertain allegory. The one pure, sacramental sacrifice offered among all nations, external in the species and unbloody within, fulfils the prophecy properly. Recognizing spiritual sacrifices among the Gentiles does not exclude the Eucharistic sacrifice. Augustine, writing to Paulinus, held that all kinds of prayer and praise are contained in the Mass. The Eucharist is pre-eminently the sacrifice of thanksgiving and praise and the true incense that gives prayers their fragrance. So Irenaeus understood Malachi of both: the Eucharist as the proper sacrifice and spiritual sacrifices as figurative ones. Cano turns to a clearer gospel text.",
+    "claims": [
+      "Malachi prophesies a sacrifice proper to the new law, distinct from the spiritual sacrifices common to every law.",
+      "Malachi 3:3's purification of the 'sons of Levi' implies a special priesthood for a special new-law sacrifice.",
+      "The Protestants interpret Malachi 1 and 3 inconsistently and violate their own rule that tropes are allowed only when the proper sense is absurd.",
+      "Augustine's and Jerome's spiritual readings of Malachi do not exclude the Eucharistic sacrifice. Jerome's rule forbids weakening a manifest prophecy by allegory.",
+      "The Eucharist is pre-eminently the sacrifice of thanksgiving and praise and contains all the Church's prayers. Irenaeus read Malachi of both the proper and the figurative sacrifices."
+    ],
+    "concepts": [
+      "Malachias",
+      "sacrificium novae legis",
+      "sacerdotium speciale",
+      "sensus proprius et figuratus",
+      "allegoria",
+      "sacrificium laudis",
+      "Irenaeus",
+      "Hieronymus",
+      "Augustinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1500",
+        "Z4Yt34-d1e1201-d1e1702"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1702": {
+    "summary": "The clearest proof is Luke 22:19–20: Christ took bread, gave thanks, broke it, and said 'This is my body which is given for you; do this in memory of me', and likewise the cup. Cano notes that Cornelio Musso, bishop of Bitonto, was rightly rejected at Trent for saying that Christ did not offer his body and blood at the Supper. Giving thanks to God in the Jewish rite, taking and raising the cup, is truly offering a sacrifice of thanksgiving, and 'Do this' commands the apostles to do the same. So Cyprian to Caecilius ('we offer the cup... as the Lord offered') and Irenaeus ('he taught the new oblation of the new testament, which the Church received from the apostles and offers throughout the world'). From reason: as we offer God gifts first received from him, so, having received Christ's body and blood, we would be ungrateful not to return them to God ('Of your own we have given you'; 'What shall I render... I will take the chalice of salvation', Psalm 116, with the Chaldean paraphrase and its Christological reading). If we shed our own blood for God in gratitude, why not offer Christ's blood that God gave us? Hesiod bids us return what we receive in equal measure or more. Christ, regarding the Father's gifts to us as his own, not only gave thanks in our name but repaid the Father fully and ordered this to be repeated ('Do this'). Cano challenges the Lutherans: by receiving without offering they celebrate the Lord's Supper but not the sacrifice of the cross, as one of them admits ('in our Eucharist Christ's death is proclaimed only in words, not in symbols'). Christ said 'do this', not 'say this', so the memory of his sacrifice must be enacted in symbols. Otherwise the rite would image the Supper but not the sacrifice. The whole Church responds in the canon 'Unde et memores... offerimus... hostiam puram'. So the Church offers Christ's body and blood by Christ's example, by evident reason, and by his command.",
+    "claims": [
+      "At the Last Supper Christ offered a sacrifice of thanksgiving by giving thanks and raising the cup in the Jewish rite, and 'Do this' commanded the apostles to do the same.",
+      "Cornelio Musso was rightly rejected at Trent for denying that Christ offered his body and blood at the Supper.",
+      "Cyprian and Irenaeus testify that the Church offers the cup as Christ did and received this new oblation from the apostles.",
+      "Gratitude requires returning to God the gifts received from him, above all Christ's body and blood.",
+      "Christ commanded 'do this', not 'say this', so his sacrifice must be commemorated in symbols and action, not only in words. The Lutheran supper commemorates the Supper but not the cross.",
+      "The canon of the Mass ('Unde et memores... offerimus') expresses the whole Church's understanding that the Eucharist is an offering."
+    ],
+    "concepts": [
+      "ultima cena",
+      "hoc facite",
+      "sacrificium gratiarum actionis",
+      "memoria passionis",
+      "Cyprianus",
+      "Irenaeus",
+      "canon missae",
+      "concilium Tridentinum",
+      "gratitudo",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1535",
+        "Z4Yt34-d1e1201-d1e1914",
+        "Z4Yt34-d1e1134-d1e568"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1914": {
+    "summary": "Objection: Paul, right after 'Do this', adds 'As often as you eat this bread and drink the cup, you proclaim the Lord's death' (1 Corinthians 11:26), so eating and drinking themselves symbolize the Passion, and offering a sacrifice is unnecessary. Reply: 'whenever we dine, we will converse' does not make dining and conversing the same, so Paul does not identify eating with proclaiming the death. Christ willed the table to be also an altar, instituting both sacrament and sacrifice, the one a symbol of the Supper and the other of his death. Paul means: do not think eating and drinking satisfy the command, for you must also commemorate the death, which is done more by sacrificing than by eating. Cano grants that the separation of blood from body in communion signifies the cross (Augustine: when the host is broken and the blood poured into the mouths of the faithful, what else is signified but the immolation?). But death is signified, not sacrifice, unless the body that dies is offered. The consumption of the offered species belongs to the completion of the sacrifice, as the people once completed the sacrifice by eating the victim with the priest.",
+    "claims": [
+      "1 Corinthians 11:26 does not identify eating with proclaiming the Lord's death. Christ instituted both a sacrament (symbol of the Supper) and a sacrifice (symbol of his death).",
+      "The separation of body and blood in communion signifies Christ's death, but sacrifice is signified only when the body is offered.",
+      "Consuming the offered species belongs to the completion of the sacrifice."
+    ],
+    "concepts": [
+      "sacramentum et sacrificium",
+      "memoria mortis Domini",
+      "mensa et altare",
+      "consumptio hostiae",
+      "1 Cor 11:26"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1702",
+        "Z4Yt34-d1e1201-d1e1992"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e1992": {
+    "summary": "Even if Christ had offered no sacrifice at the Supper, by saying 'This is my body which is given for you... do this in memory of me' he showed that we would mystically hand over his body and shed his blood as he was about to do in fact: he by a bloody sacrifice, we in memory by an unbloody one. But in the Greek Christ uses present-tense verbs: 'which is given', 'which is shed', and in Paul 'which is broken for you', as Ambrose and Bede read. Catholics hold that in the sacrifice of the altar Christ's blood is shed in effect as truly as if it were now shed on the cross, and his body broken in efficacy. In the external sacrifice the blood is mystically shed and the body broken as in an image (Augustine). The Roman council under Nicholas (II) defined that Christ's true body, not only the sacrament, is broken by the priest's hands. So Christ mystically handed over his body at the Supper and instituted the same form for us, as words, things and reasons all show, and the Greek copies confirm it against the Lutherans.",
+    "claims": [
+      "'Do this in memory of me' after 'my body given for you' shows that the Church is to offer mystically and unbloodily what Christ offered on the cross.",
+      "The Greek text uses present tenses ('is given', 'is shed', 'is broken'), indicating that Christ's body was given at the Supper itself.",
+      "In the sacrifice of the altar Christ's blood is shed in effect as truly as on the cross, and is mystically shed in the external sign.",
+      "The Roman council under Nicholas II defined that Christ's true body is broken by the priest's hands."
+    ],
+    "concepts": [
+      "sacrificium incruentum",
+      "tempus praesens in verbis institutionis",
+      "textus Graecus",
+      "effusio mystica",
+      "fractio hostiae",
+      "concilium Romanum sub Nicolao"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1914",
+        "Z4Yt34-d1e1201-d1e2075"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2075": {
+    "summary": "Since the Sacramentarians (Zwinglians) say these arguments assume the real presence, which they deny, Cano argues that even if the species of bread and wine did not contain Christ's body and blood, there would still be a true sacrifice on the altar. By the definition of sacrifice and the Church's constant custom, priests offer bread and wine to God and do something sacred to them: breaking the bread, dipping a portion in the wine, and consuming both. If offering flour mixed with oil prefiguring Christ's death was a sacrifice, breaking bread and dipping it in wine in figure of his past death is one too. What would the Lutherans fault? Returning God's gifts of bread and wine? Then fault Abel, the patriarchs, Moses, and the offerings of the early Church, which they admit, and nature itself, which teaches gratitude. Breaking and dipping? These signify the immolation on the cross, and Christ said 'Do this in memory of me'. Baptism likewise figures Christ's death in symbols. So, even considering only the external species, the priest truly, properly, piously and religiously sacrifices. Augustine calls the bread a 'host', a name so fixed in the faithful's speech that it cannot be removed. So the Sacramentarians, even if they deny the sacrifice of Christ's body and blood, cannot deny the sacrifice of bread and wine without showing ignorance of what sacrifice is.",
+    "claims": [
+      "Even apart from the real presence, the Mass is a true sacrifice of bread and wine, since priests offer them to God and break, dip and consume them.",
+      "Breaking bread and dipping it in wine as a figure of Christ's past death is a sacrifice, as the oblation of flour and oil prefiguring it was.",
+      "Offering God's gifts of bread and wine back to him is endorsed by Abel, the patriarchs, Moses, the early Church and natural gratitude.",
+      "The Sacramentarians cannot consistently deny the sacrifice of bread and wine without misunderstanding the concept of sacrifice."
+    ],
+    "concepts": [
+      "sacramentarii",
+      "sacrificium panis et vini",
+      "fractio et commixtio",
+      "definitio sacrificii",
+      "praesentia realis",
+      "hostia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e1992",
+        "Z4Yt34-d1e1201-d1e954"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2192": {
+    "summary": "Further arguments. (1) Melchizedek, priest of God Most High, offered only bread and wine. Since Christ is priest 'according to the order of Melchizedek', the Church's offering of bread and wine is a true sacrifice, as Aquinas's Corpus Christi office sings. The Lutherans reply that Melchizedek offered bread and wine to Abraham, not God (Epiphanius), and that Christ's likeness to him lies in his spiritual anointing (Hebrews). Cano answers that 'for he was priest of God Most High' implies that he customarily offered to God what he now gave Abraham, as food for one and sacrifice for the other (Cyprian, Ambrose, Jerome, Augustine, Cassiodorus, Damascene, Chrysostom). A perfect figure may resemble in several respects, including the mode of offering. (2) Law, religion and priesthood are inseparable ('when the priesthood is changed, the law must be changed', Hebrews 7:12). Christians have law and religion, so they have priesthood, and every priest is appointed to offer sacrifice. The Lutheran claim that all are priests offering spiritual victims makes the priesthood, and so the religion, merely figurative. (3) Daniel's 'continual sacrifice' that Antichrist will abolish for 1290 days can only be the altar sacrifice, so the Lutherans are Antichrist's ministers. (4) From natural reason: Plato, Aristotle, Cicero and Valerius show how highly the ancients honoured priests and sacrifices, entrusting them to kings and nobles, while the Lutherans would make priests of old women, tailors, butchers and cooks, like the Turks. The ancient Germans reserved judicial punishment to priests. (5) Paul deters from idolatry by contrasting the table and altar of demons with Christ's (1 Corinthians 10), so the Church has an altar and therefore a sacrifice. (6) The name 'Mass' derives, as Catholics and many Lutherans admit, from the Hebrew for oblation.",
+    "claims": [
+      "Melchizedek offered bread and wine to God as a sacrifice as well as to Abraham as food, and Christ's priesthood according to his order includes this mode of offering.",
+      "Law, religion and priesthood are inseparable. Christians have a true priesthood and therefore a true sacrifice.",
+      "The Lutheran doctrine that all believers are priests offering spiritual sacrifices makes Christian priesthood and religion merely figurative.",
+      "Daniel's 'continual sacrifice' to be abolished by Antichrist is the sacrifice of the altar, so those who abolish it serve Antichrist.",
+      "Natural reason and ancient practice honoured priesthood and sacrifice highly. The Lutheran levelling of priesthood resembles Turkish practice.",
+      "1 Corinthians 10's contrast of the altars of Christ and of demons shows that the Church has an altar and therefore a sacrifice.",
+      "The word 'Mass' derives from a Hebrew word for oblation."
+    ],
+    "concepts": [
+      "Melchisedech",
+      "ordo Melchisedech",
+      "sacerdotium et lex",
+      "sacerdotium universale",
+      "iuge sacrificium",
+      "Antichristus",
+      "altare",
+      "missa etymologia",
+      "religio naturalis",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2075",
+        "Z4Yt34-d1e1201-d1e2454"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2454": {
+    "summary": "The argument from apostolic tradition. That altars and the offering of Christ's body and blood come from the apostles is clear by the rules for identifying traditions given in Book III. Irenaeus plainly says it. The letter of the priests of Achaea has the apostle Andrew say 'I sacrifice the immaculate lamb daily on the altar'. The Trullan synod (canon 32) attests that James composed a Mass. The Third Council of Carthage says the Lord handed down that nothing but bread and wine be offered in the sacrament. Cano leaves the application of the rules to the reader.",
+    "claims": [
+      "The offering of Christ's body and blood on altars is an apostolic tradition, by the criteria of Book III.",
+      "Irenaeus, the Acts of Andrew, the Trullan synod and the Third Council of Carthage attest to the apostolic origin of the Eucharistic sacrifice."
+    ],
+    "concepts": [
+      "traditio apostolica",
+      "altare",
+      "sacrificium missae",
+      "Irenaeus",
+      "liturgia Iacobi",
+      "locus de traditione"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2192",
+        "Z4Yt34-d1e1201-d1e2498"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2498": {
+    "summary": "The argument from the authority of the Church, too well known to need showing: nothing resounds more often in the canon and elsewhere than that the Church offers God the pure and immaculate victim of Christ's body and blood.",
+    "claims": [
+      "The Church's authority, expressed constantly in the canon of the Mass, affirms that it offers Christ's body and blood as a pure victim."
+    ],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "canon missae",
+      "locus de ecclesia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2454",
+        "Z4Yt34-d1e1201-d1e2512"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2512": {
+    "summary": "The arguments from councils and popes. Councils: Toledo I, XI and XII, Braga III, Auxerre, Carthage III, Ephesus, Nicaea, Lateran IV, the Trullan synod (cited by Gratian as the Sixth Synod), Florence (decree for the Armenians), and Constance, which condemned the error that it is not founded in the gospel that Christ ordained the Mass. Popes: Anacletus, Clement, Alexander I, Eusebius, Julius, Felix, Soter, Siricius, Innocent I and Leo, all ancient pontiffs professing the same faith of the apostles and the Church.",
+    "claims": [
+      "Numerous councils, including Lateran IV, Florence and Constance, affirm the sacrifice of the Mass. Constance condemned denial that Christ ordained the Mass.",
+      "Many ancient popes profess the Eucharistic sacrifice."
+    ],
+    "concepts": [
+      "concilia",
+      "auctoritas pontificum",
+      "sacrificium missae",
+      "loci conciliorum et sedis apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2498",
+        "Z4Yt34-d1e1201-d1e2564"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2564": {
+    "summary": "The argument from the Fathers, giving only the most noble. Greeks: Dionysius (Ecclesiastical Hierarchy 3), Ignatius (to the Smyrnaeans), Athanasius (Questions to Antiochus 34), Gregory Nazianzen, Eusebius of Emesa, Chrysostom (Homily 17 on Hebrews, wrongly cited by Gratian as Ambrose; On the Priesthood VI), Theophylact and Damascene. Latins: Irenaeus, Cyprian (to Caecilius; sermon on the Lord's Supper), Ambrose (De officiis I.48), Jerome (to Hedibia; on Titus), Paschasius, Augustine (City of God X.20 and XVII.20; Contra Faustum XX.18, which Calvin and Bucer shamelessly cite for themselves), Gregory (Dialogues IV.58) and Fulgentius.",
+    "claims": [
+      "The Greek and Latin Fathers, including Ignatius, Chrysostom, Irenaeus, Cyprian, Ambrose, Jerome and Augustine, teach the Eucharistic sacrifice.",
+      "Calvin and Bucer misuse Augustine's Contra Faustum XX.18 for their side."
+    ],
+    "concepts": [
+      "patres",
+      "locus de sanctis",
+      "sacrificium missae",
+      "Calvinus",
+      "Bucerus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2512",
+        "Z4Yt34-d1e1201-d1e2616"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2616": {
+    "summary": "Calvin answers all these testimonies by saying that the Fathers call the Eucharist a sacrifice because it is an image of the sacrifice, as names of things are given to images (Galatians 3, Romans 6, Revelation 13), and so Chrysostom, Theophylact and Augustine explained. Bucer adds that some Fathers meant the offerings of the faithful's goods, as Luther had said in the 'most pestilent' Babylonian Captivity. Cano replies that they are shameless. If being an image of the cross means not being a true sacrifice, the Old Testament sacrifices, all figures of the one victim, were not true sacrifices either. Both the old and the new signify the same victim, future and past, and both are true sacrifices, unless signifying something to come is more essential to sacrifice than commemorating something done. The Eucharist could not be an image of Christ's sacrifice unless it were itself a sacrifice, just as our supper would not commemorate the Lord's Supper unless we truly ate. Do the Fathers say that we offer Christ's body and blood? Bucer denies it, but Cyprian, Ambrose, Augustine, Damascene, Irenaeus and Pope Alexander plainly say so. If we offer Christ's blood, it is truly a sacrifice and also an image, an unbloody image of the bloody victim, yet such that it is as if the blood were now shed.",
+    "claims": [
+      "Calvin claims the Fathers call the Eucharist a sacrifice only because it is an image of the sacrifice. Bucer and Luther say they meant the offerings of the faithful.",
+      "If being an image of Christ's sacrifice excluded being a true sacrifice, the Old Testament sacrifices, which prefigured it, would not have been true sacrifices either.",
+      "The Eucharist can be an image of Christ's sacrifice only because it is itself a sacrifice, as our supper commemorates the Lord's Supper only because we truly eat.",
+      "The Fathers explicitly say that we offer Christ's body and blood, so the Eucharist is both a true sacrifice and an unbloody image of the bloody one."
+    ],
+    "concepts": [
+      "imago et veritas",
+      "exemplar sacrificii",
+      "sacrificia veteris legis",
+      "patres",
+      "Calvinus",
+      "Bucerus",
+      "Lutherus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2564",
+        "Z4Yt34-d1e1201-d1e489"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2727": {
+    "summary": "These arguments have forced many Lutherans to concede a sacrifice in part. They admit a 'eucharistic' sacrifice of thanksgiving but deny a 'propitiatory' one for sin, claiming that it insults Christ's perfect sacrifice. Cano's second conclusion: the Eucharist is not only a sacrifice of thanksgiving but also one that makes God appeased and propitious, the same victim serving for thanksgiving and for sin. Proof from Luke: 'my body which is given for you', 'which is shed for you', so it is a sacrifice for sins, as the form of consecration ('shed for the remission of sins') shows. Some Lutherans say the words of consecration are recited materially, not significatively. But if so, the priest would not consecrate in Christ's name, nor at all, and Christ's body and blood would not be present by force of the words, which is the folly of the Sacramentarians.",
+    "claims": [
+      "Many Lutherans now concede a sacrifice of thanksgiving in the Eucharist but deny a propitiatory sacrifice for sin.",
+      "The Eucharist is both a sacrifice of thanksgiving and a propitiatory sacrifice that makes God favourable. The same victim serves both ends.",
+      "Christ's words 'given for you' and 'shed for the remission of sins' show that the Eucharist is a sacrifice for sins.",
+      "If the words of consecration were spoken only materially, not significatively, the priest would not consecrate at all."
+    ],
+    "concepts": [
+      "sacrificium propitiatorium",
+      "sacrificium eucharisticum",
+      "forma consecrationis",
+      "in remissionem peccatorum",
+      "Lutherani",
+      "sacramentarii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2616",
+        "Z4Yt34-d1e1201-d1e2795"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2795": {
+    "summary": "Second proof: every priest is appointed to offer gifts and sacrifices for sins (Hebrews 5:1), so either we have no priest or we have a propitiatory sacrifice. Paul was not speaking only of the legal priest, or he would have argued badly that Christ also offered for sins because he was a priest.",
+    "claims": [
+      "Since every priest is appointed to offer sacrifices for sins (Hebrews 5:1), the Christian priesthood implies a propitiatory sacrifice.",
+      "Hebrews 5:1 applies to priesthood as such, not only to the Levitical priesthood, since Paul uses it to argue about Christ."
+    ],
+    "concepts": [
+      "sacerdotium",
+      "sacrificium propitiatorium",
+      "Hebr 5:1"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2727",
+        "Z4Yt34-d1e1201-d1e2811"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2811": {
+    "summary": "Third proof: Church and Scripture teach that some penalty remains after guilt is remitted. Since by God's gift we possess Christ's body and blood as our own, we can offer them to God for the redemption of our souls, just as we offer our own penances and even our blood.",
+    "claims": [
+      "Temporal penalty can remain after guilt is remitted.",
+      "Because Christ's body and blood are given to us as our own, we can offer them to God for the remission of penalties, as we offer our own penances."
+    ],
+    "concepts": [
+      "poena temporalis",
+      "satisfactio",
+      "sacrificium propitiatorium",
+      "remissio poenae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2795",
+        "Z4Yt34-d1e1201-d1e2830"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2830": {
+    "summary": "That the propitiatory sacrifice is apostolic tradition is taught by Epiphanius (Panarion III) and Chrysostom (Homilies to the People of Antioch) and can be shown by the rules given earlier, though the Church alone suffices for certain faith: it professes, especially in the canon, that the holy people offer this victim for the redemption of their souls.",
+    "claims": [
+      "The propitiatory character of the Mass is apostolic tradition, attested by Epiphanius and Chrysostom.",
+      "The canon of the Mass professes that the faithful offer this victim for the redemption of their souls."
+    ],
+    "concepts": [
+      "traditio apostolica",
+      "sacrificium propitiatorium",
+      "canon missae",
+      "pro redemptione animarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2811",
+        "Z4Yt34-d1e1201-d1e2859"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2859": {
+    "summary": "From the Roman pontiffs, only two of the most ancient need be cited: Alexander I (to all the orthodox), who says that crimes and sins are blotted out by these sacrifices, and Julius, with Gregory added.",
+    "claims": [
+      "Popes Alexander I, Julius and Gregory teach that the Eucharistic sacrifice blots out sins."
+    ],
+    "concepts": [
+      "auctoritas pontificum",
+      "sacrificium propitiatorium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2830",
+        "Z4Yt34-d1e1201-d1e2877"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2877": {
+    "summary": "Among councils: Chalon (cited in Gratian), Florence, Trent, and if desired the Trullan synod.",
+    "claims": [
+      "The councils of Chalon, Florence and Trent affirm the propitiatory sacrifice."
+    ],
+    "concepts": [
+      "concilia",
+      "sacrificium propitiatorium",
+      "concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2859",
+        "Z4Yt34-d1e1201-d1e2886"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2886": {
+    "summary": "The Fathers teach the propitiatory sacrifice constantly. Chrysostom (Homily 17 on Hebrews) and Theophylact say that remission of sins is in the mysteries. Eusebius of Emesa calls it an oblation of redemption, Damascene an expiation of all filth, and Athanasius agrees. Epiphanius answers Aerius's denial that Mass benefits the dead: such prayers do benefit the dead, though they do not remove all guilt. Bucer twists this text. Chrysostom (Homily 69 to the people of Antioch) says the apostles ordained the commemoration of the dead in the dreadful mysteries because it brings them great gain. Gregory (Dialogues IV) says the sacred offering helps souls after death. Theophylact on Luke 12 says that oblations for the dead benefit even those who died in grave sins. Ambrose, Cyprian (who calls the sacrifice an expiation of iniquities), Paschasius and Augustine (De cura pro mortuis, Confessions IX, De haeresibus 53, Enchiridion 110) also bear witness. The scholastic theologians, victorious in many battles against heretics, could be added. They come late to this battle but in time for the victory, needed here not to confirm by arguments but to refute objections in the scholastic manner, since scholastic theology is so strong at refuting heretics that it easily shows their weighty arguments to be very light.",
+    "claims": [
+      "The Greek and Latin Fathers teach that the Eucharistic sacrifice remits sins and expiates.",
+      "The Fathers attest that offering the Eucharist for the dead benefits them, an apostolic practice according to Chrysostom. Epiphanius defends it against Aerius.",
+      "Bucer distorts Epiphanius's response to Aerius.",
+      "Scholastic theology's proper role here is to refute heretical objections, at which it is especially powerful."
+    ],
+    "concepts": [
+      "patres",
+      "sacrificium propitiatorium",
+      "missa pro defunctis",
+      "Aerius",
+      "Bucerus",
+      "theologia scholastica",
+      "refutatio obiectionum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2877",
+        "Z4Yt34-d1e1201-d1e2993"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e2993": {
+    "summary": "Reply to Calvin's first argument (Hebrews 7). It is commonplace that Christ, the one priest, achieved by his own blood what the old priests could not, that he is immortal and ever presents his wounds, blood, and the Church's offerings and prayers to the Father, and that one offering accomplished what many could not. Cano adds what Calvin misses. Among the old priests none was the vicar of another, and each offered his own victim in his own name, so they were truly many. Christian priests act in Christ's name and person, so in a sense they share one priesthood, as a bishop and his vicars share one jurisdiction. The old priests offered many different victims, while a priest who offers the same victim performs the same sacred act and is in a way the same priest. Truly, the one priest who reconciles the world by blood is Christ. We are priests as dispensers of his mysteries, applying his blood and offering with him, and our offering has its force from him. As for Calvin's point that our priests are weak sinners like the old, there is a great difference. The old victims could not please God of themselves (Hebrews 10:8), so a sinful priest achieved nothing ('the gifts pleased from the offerer', Gregory on Abel). The weakness of the law was having neither a victim pleasing in itself nor spotless priests. Our priests' weakness does not harm the Church's sacrifice, which has its force from Christ, at once priest and sacrifice (Lateran IV). As in the sacrament an unworthy minister does no harm to the Church, so in the sacrifice a wicked priest does not deprive the Church of its benefit, though he harms himself.",
+    "claims": [
+      "The old priests were many because each offered his own victim in his own name. Christian priests act in Christ's person and offer the same victim, so they share one priesthood with Christ.",
+      "Christ alone is the priest who reconciles by blood. Christian priests are dispensers who apply his blood and offer with him, and their offering's force comes from him.",
+      "The weakness of the old law lay in having neither a victim pleasing in itself nor spotless priests. The new sacrifice has both in Christ.",
+      "A sinful priest does not deprive the Church of the sacrifice's benefit, since its force comes from Christ, though he harms himself."
+    ],
+    "concepts": [
+      "sacerdotium unum Christi",
+      "sacerdos in persona Christi",
+      "vicarii",
+      "infirmitas legis",
+      "ex opere operato",
+      "minister indignus",
+      "Calvinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2886",
+        "Z4Yt34-d1e1201-d1e167"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e3139": {
+    "summary": "Completing the reply to Calvin's first argument, on the calling of priests. Without opening a new controversy on the priesthood, Cano says that those are called by God who are duly called by the apostles and their successors. The priesthood is not popular or elected but comes down from heaven, as the laying on of hands shows (2 Timothy 1:6; 1 Timothy 4:14; Titus 1:5; Acts 14:23). Whom the apostles called, Christ called. The Protestant claim that these texts concern elders who governed, not priests who performed sacred rites, separates priesthood from age and church government. Aristotle thought only kings, magistrates or senior statesmen fit for priesthood, and following this natural pattern the apostles chose true presbyters, that is, elders, to govern the Church, so 'presbyter' came to name the one who performs sacred rites. Cano laments that bishops now ordain men who are very young, exposing the priesthood to the mockery of the Church's enemies, though he will not dispute about episcopal abuses. The decisive proof is 'Do this in memory of me': if what Christ commanded was a sacrifice, he then made the apostles priests, since he would not command without giving the power. Consecrating Christ's body and blood is supernatural and requires divine power. Since the sacrifice is to be done 'until he comes', the apostles must have passed on this power, so Christ's priesthood is eternal according to the order of Melchizedek (Oecumenius). Turning to the second argument, Cano denies that priests offer 'another's blood': Christ's blood, though God's gift, is ours as our universal cause, as the sun is yours for generating, yet not without your own action.",
+    "claims": [
+      "Priests are called by God when they are duly ordained by the apostles and their successors through the laying on of hands. Priesthood is not conferred by popular election.",
+      "The New Testament 'presbyters' were both elders and priests, since the apostles entrusted church government to priests chosen from mature men, as natural reason recommends.",
+      "Ordaining very young men is an abuse that brings the priesthood into contempt.",
+      "In 'Do this in memory of me' Christ made the apostles priests, giving them the power to offer the sacrifice he commanded, and this power was transmitted to their successors.",
+      "Priests do not offer 'another's blood', since Christ's blood is ours as the universal cause of our salvation."
+    ],
+    "concepts": [
+      "vocatio sacerdotis",
+      "impositio manuum",
+      "successio apostolica",
+      "presbyteri",
+      "institutio sacerdotii",
+      "hoc facite",
+      "abusus ordinationis",
+      "sanguis Christi noster"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e2993",
+        "Z4Yt34-d1e1201-d1e167",
+        "Z4Yt34-d1e1201-d1e3305"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e3305": {
+    "summary": "Reply to the rest of Calvin's second argument (Hebrews 9: Christ offered once, and repeated offering would mean repeated suffering). Many rightly take Paul to mean the bloody offering on Calvary, which says nothing against the altar's offering, seen by the mind's eye. Otherwise the argument would also exclude Christ's unbloody offering in heaven. More fundamentally, offering is twofold: universal and particular, the latter applying the former. As God illuminated the world once by creating the sun (universal illumination), yet daily particular illuminations serve it, and the universal is sufficient but not efficacious without them ('he enlightens every man'), so Christ's one offering is the complete universal cause of redemption, to which nothing can be added in its kind, and the many particular offerings apply it to particular effects. Priests are secondary ministers under Christ, not legal priests. To the third part, that sacrifice requires killing, which Calvin and Bucer boast is unanswerable: it is not even clear that sacrifice requires killing (the prophets of Baal cut themselves). But granting it, we do not offer Christ's body as living, or his blood as in the body, but the body as slain and the blood as shed on the cross. Had Christ remained visibly on the cross forever, no image would be needed, since all could offer the same victim as those beside the cross did. Because that offering, though past, remains acceptable and efficacious before God, we truly offer the same victim with Christ, now through an image that does not prevent us from offering the same blood as if it were now shed (Chrysostom, cited in Gratian as Ambrose). The death must match the sacrifice. An unbloody sacrifice requires a mystical death, that is, the effect of the death applied as if present. It suffices for a true sacrifice that the death is applied for remission as if Christ now died. Gregory ('he dies again in this mystery'), Augustine ('immolated once in himself, daily in the sacrament'), Paschasius, Cyril at Ephesus, Athanasius, Theophylact, Damascene and Nazianzen call it an unbloody immolation, since it is made by applying the blood already shed rather than by visible shedding.",
+    "claims": [
+      "Hebrews 9's 'offered once' refers to the bloody offering on Calvary and does not exclude the altar's unbloody offering, any more than Christ's heavenly intercession.",
+      "Offering is either universal or particular. Christ's single offering is the complete universal cause of redemption, and the Mass is a particular offering that applies it, as particular illuminations apply the sun's universal light.",
+      "Universal causes are sufficient but produce effects only through particular secondary causes.",
+      "In the Mass Christ's body is offered as slain and his blood as shed on the cross, not as living.",
+      "Because Christ's offering on the cross remains perpetually efficacious before God, we truly offer the same victim through a sacramental image.",
+      "An unbloody sacrifice requires only a mystical death: the application of Christ's death for remission as if it were present. This is the Fathers' 'unbloody immolation'."
+    ],
+    "concepts": [
+      "oblatio universalis et particularis",
+      "causa universalis et particularis",
+      "applicatio meritorum",
+      "sacrificium incruentum",
+      "mors mystica",
+      "immolatio quotidiana",
+      "Calvinus",
+      "Bucerus",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e3139",
+        "Z4Yt34-d1e1201-d1e245",
+        "Z4Yt34-d1e1201-d1e3587"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e3587": {
+    "summary": "Replies to the third, fourth and fifth arguments. Third (repetition implies imperfection; Hebrews 10). Christ's offering is related to redemption as light to illumination or medicine to healing: a perfect principal cause that does nothing without proximate cooperating causes. If it worked alone, baptism, penance, priesthood and all sacraments would be useless, and since Christ prayed, fasted and wept, we should not. Our religion is active, while the Lutherans' is idle and uproots religion by abolishing sacrifice and priests. 'By one offering he perfected forever' is like 'God illuminated the world forever by one light', yet Paul still bids us cleanse ourselves and perfect sanctification. Christ acts as principal cause, we as cooperating causes. 'Where there is remission there is no offering' holds for universal causes, not for particular applications. Remission is perfect (guilt and all penalty, as in baptism) or imperfect (guilt without all penalty). The Old Testament saints had guilt remitted but not penalty, hence limbo, and David was forgiven yet punished and prayed 'wash me more'. So the sacrifice is offered for those whose remission is imperfect, as is usual after penance. 'For those who sin willfully no sacrifice remains' implies that some remains for those who sin in ignorance (Chrysostom, Theophylact). Paul exaggerates to terrify, as the following verses and chapter 6's softening show (Jerome). In justice no victim remains for malicious sinners, but in mercy one remains even for them. Alternatively, 'victim for sin' can mean for penalty or for guilt. Scripture often calls penalties 'sins' (Romans 7, Luke 7, 2 Maccabees 12, Daniel 4), though Aquinas and Innocent call this improper. So Paul means no victim for guilt remains, while penance, a judgment rather than a sacrifice, remains, along with a victim for penalty. The Fathers called baptism a 'victim' because it applies the cross for full remission and cannot be repeated, while penance applies Christ's death as judgment, not as sacrifice. Fourth argument (the Supper was not a sacrifice). The Eucharistic sacrifice has four parts: consecration, oblation, fraction and consumption, and mixture belongs to its integrity, all from the apostles. The Lutherans see in the fraction only distribution, while the Church signifies the breaking of Christ's body. Consumption belongs to the sacrifice (Council of Toledo XII; Augustine), which is why the priest is said to 'consume' rather than 'eat'. Christ himself consumed at the Supper, by the logic of a shared meal and, as Chrysostom says, so the disciples would not shrink from the flesh and blood, and priests are always required to consume. Against texts of Aquinas that seem to complete the sacrifice before the fraction, Cano cites Aquinas's own definition (something must be done to the thing offered) and explains that the host is named by anticipation, as Cicero calls animals to be sacrificed 'victims' and the unconsecrated bread is called the 'host'. The external sacrifice is not complete by oblation alone. Christ may have offered a sacrifice of thanksgiving rather than for sin at the Supper, since the bloody sacrifice was imminent. The mystical offering's effect is not the remission of all guilt and penalty. The cross's efficacy is universal and is applied through all the sacraments to different effects, while the Supper's offering had a particular efficacy for venial guilt and for penalties due even for mortal guilt. Fifth argument (the cup is a testament). Fisher of Rochester says it is called a testament as confirming the new testament. Cano adds that 'testament', like 'promise', can mean the thing bequeathed (Hebrews 7:22; 6:12; 9:15; Acts 1:4), and the chief thing Christ bequeathed is his blood, which we may return to him ('of your own we have given you'). The cup is improperly called a testament, being neither a promise nor a declaration of will (Innocent, Ulpian), but the thing bequeathed, which may be offered in sacrifice.",
+    "claims": [
+      "Christ's offering on the cross is a perfect principal cause that, like light or medicine, acts only through proximate cooperating causes such as sacraments and the Mass.",
+      "If Christ's offering excluded all human cooperation, baptism, penance and every sacrament would be superfluous. The Lutheran position abolishes active religion.",
+      "'By one offering he perfected forever' describes the universal cause. Scripture still commands believers to cleanse themselves and perfect sanctification as cooperating causes.",
+      "Remission is perfect (guilt and penalty, as in baptism) or imperfect (guilt without all penalty). The Mass is offered for those with imperfect remission, typically after penance.",
+      "Hebrews 10:26 implies that a victim remains for those who sinned in ignorance. Paul exaggerates to terrify, and in God's mercy a victim remains even for willful sinners.",
+      "'Victim for sin' may mean for guilt or for penalty. No victim for guilt remains after baptism, but a victim for penalty does. Penance applies Christ's death as judgment, not as sacrifice.",
+      "The Eucharistic sacrifice has four parts (consecration, oblation, fraction and consumption), all from Christ and the apostles.",
+      "The fraction signifies the breaking of Christ's body, and consumption is required for the sacrifice's completeness. Christ himself consumed at the Supper.",
+      "The external sacrifice is not complete before the fraction. Aquinas's references to the host before fraction use the name by anticipation, and his own definition requires something done to the thing offered.",
+      "The cross has universal efficacy applied through all sacraments. The Mass's offering has a particular efficacy, for venial guilt and for penalties due for sin, not the remission of all guilt and penalty.",
+      "'Testament' can mean the thing bequeathed. Christ's blood, the chief legacy, can be offered back to God in sacrifice."
+    ],
+    "concepts": [
+      "causa principalis et adiuvans",
+      "applicatio",
+      "remissio perfecta et imperfecta",
+      "poena temporalis",
+      "peccatum pro poena",
+      "baptismus et poenitentia",
+      "partes sacrificii",
+      "fractio",
+      "consumptio",
+      "auctoritas Thomae",
+      "efficacia specialis missae",
+      "testamentum",
+      "Roffensis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e3305",
+        "Z4Yt34-d1e1201-d1e301",
+        "Z4Yt34-d1e1201-d1e460",
+        "Z4Yt34-d1e1201-d1e489"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e4387": {
+    "summary": "Reply to the sixth argument, that being an image and exemplar excludes being a true sacrifice, which Cano finds ridiculous: it would make the Old Testament victims not sacrifices. Innocent III mocked those who denied the real presence because Scripture calls the sacrament a figure, since by that logic Christ's death and resurrection, also called likenesses and examples, would not be real. So the external sacrifice can be the form, image and exemplar of the cross, while the body and blood hidden within are its reality. Since on the cross the victim was openly bloody and on the altar it is hidden, Chrysostom and Theophylact rightly warn that we do not immolate Christ as he immolated himself but rather commemorate that victim. But our commemoration is not idle. It effects what it signifies. We do not kill Christ, who dies no more, but we apply his death as if now accomplished, not by faith or words only but by symbols ('do this', not 'believe this' or 'say this'). That is why Paul calls the old law's symbols 'shadows', being empty, not 'images of the things'. The gospel's signs are living images, effective as well as significative. Baptism images the cleansing by Christ's blood, yet the effect is as if Christ now shed his blood for the baptized, so that Christ is in a sense crucified in each. In Hebrews 10:1 Paul's chief point is efficacy rather than the clarity of signs. The law's victims could not perfect, as a shadow of fire does not burn. Our sacraments and sacrifice are images that, in efficacy, are the very things they image. The Fathers affirm both a true sacrifice and a true exemplar, the latter in the external form, the former in the hidden reality. Euthymius calls it an exemplar before consecration and true sacrifice after, as Damascene interprets Basil.",
+    "claims": [
+      "Being an image or exemplar of Christ's sacrifice does not exclude being a true sacrifice, as the Old Testament sacrifices show.",
+      "If figurative language disproved reality, Christ's death and resurrection, also called 'examples', would not be real (Innocent III).",
+      "The external species are the image of the cross, and Christ's body and blood within are its reality.",
+      "We do not immolate Christ as he did himself on the cross. We commemorate it, but the commemoration effects what it signifies by applying his death as if present.",
+      "The old law's rites were 'shadows' because they lacked efficacy. The new law's sacraments and sacrifice are living images with the efficacy of what they represent.",
+      "In efficacy, baptism is as if Christ now shed his blood for each baptized person.",
+      "The Fathers call the Eucharist both a true sacrifice (in its hidden reality) and an exemplar (in its external form). Euthymius applies 'exemplar' to the gifts before consecration."
+    ],
+    "concepts": [
+      "imago et veritas",
+      "umbra et imago",
+      "efficacia sacramentorum",
+      "commemoratio efficax",
+      "sacrificium externum et internum",
+      "Innocentius III",
+      "Chrysostomus",
+      "Theophylactus",
+      "Euthymius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e3587",
+        "Z4Yt34-d1e1201-d1e2616",
+        "Z4Yt34-d1e1201-d1e489"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e4576": {
+    "summary": "Replies to the seventh and eighth arguments (that the Mass would make humans their own redeemers, and that no human work remits sin ex opere operato). Seventh: denying that our acts are causes of sanctification and redemption contradicts many texts (1 John 3:3; 2 Corinthians 7:1; Daniel 4:24; Proverbs 15:27 and 16:6). Such causality adds to God's grace rather than detracting from it. In nature God gives things inner principles by which they move toward their ends, and free humans choose means and move themselves, which shows the first cause's power 'reaching mightily and disposing sweetly'. In grace this is even greater. Man performs supernatural acts through grace and also disposes himself to receive grace, as matter that prepared itself would be a cause of its own form. 'The just shall live by his faith' (Jerome: man is a cause of his own vivification). Acts of faith, hope, charity and penance, moved by grace, dispose the soul but are not efficient causes of grace, as heat prepares wood for fire. So 'purify your souls', 'if anyone cleanses himself' (Damascene). Redemption of sins often means paying the penalties remaining after guilt, which we do by fasting and alms at prices God sets by mercy mixed with justice. How much more by offering Christ's body and blood. Christ is the one redeemer, but he uses our acts, which increases his glory by making us partners in divine operation. Eighth: like the philosophers who denied that secondary causes act and made God produce every effect, the Lutherans deny cooperating causes in grace. Yet Paul calls himself God's co-worker, planter, builder and father in Christ, and the commands to baptize, bind and loose, and remit show (as Constance concluded) that the priest truly absolves and consecrates. So, against Albert Pighius, sacrifice is our work, an act of religion (Aquinas). Our works are of two kinds. Some we perform in our own name, resting on our grace and merit, such as alms and fasting, which benefit others only ex opere operantis. Others have their efficacy wholly from Christ, such as baptism and absolution, where the minister acts in Christ's name, so the minister's worthiness does not matter, as it does not matter whether whoever applies fire is cold or hot. These remit sin ex opere operato. The altar sacrifice belongs to the second kind: the priest offers in Christ's name Christ's merit and blood, so its effect is neither greater from a good minister nor less from a bad one (Innocent III; Gregory, Augustine, Jerome, Chrysostom: 'the offering is the same whether Peter or Paul offers... for Christ sanctifies it'). Philosophically, some instrumental causes act only by a received form (air lit by the sun), while others merely apply the principal cause (one who brings fire to straw), and ministers of sacrament and sacrifice are of this second kind. As for Irenaeus, he speaks also of figurative sacrifices (alms, Abel's gifts) and of the sacrifice's benefit to the offerer, whom even the altar victim does not purify if he is wicked. Moreover the sacrifice is the whole Church's, so it benefits those for whom it is offered by the Church's merit, and since Christ, the Church's head, is both priest and victim, the sacrifice is holy in itself.",
+    "claims": [
+      "Human acts are genuinely causes of our sanctification and of the redemption of penalties, which magnifies rather than diminishes God's grace.",
+      "As God gives natural things inner principles of motion, he gives the justified the power to dispose themselves for grace and to act supernaturally. Such acts dispose to grace without efficiently causing it.",
+      "Christ is the sole redeemer, but he uses our actions as cooperating causes, which increases his glory.",
+      "Denying cooperating causes in grace parallels the philosophical error of denying that secondary causes act in nature.",
+      "Against Pighius, sacrifice is a human work, an act of the virtue of religion.",
+      "Some of our works rest on our own merit and benefit others only ex opere operantis. Others, like baptism, absolution and the Mass, draw their efficacy wholly from Christ and act ex opere operato.",
+      "The Mass's effect does not depend on the priest's worthiness, since he offers Christ's blood and merits in Christ's name. Ministers of sacraments are instrumental causes that merely apply the principal cause.",
+      "Irenaeus's saying that the offerer's conscience sanctifies the sacrifice concerns its benefit to the offerer and figurative sacrifices. The Mass benefits those for whom it is offered by the merit of the Church and of Christ, who is priest and victim."
+    ],
+    "concepts": [
+      "causae secundae",
+      "cooperatio cum gratia",
+      "dispositio ad gratiam",
+      "redemptio poenarum",
+      "satisfactio",
+      "ex opere operato",
+      "ex opere operantis",
+      "causa instrumentalis",
+      "minister indignus",
+      "sacrificium totius ecclesiae",
+      "Pighius",
+      "Irenaeus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e4387",
+        "Z4Yt34-d1e1201-d1e570",
+        "Z4Yt34-d1e1201-d1e586"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5148": {
+    "summary": "Reply to the ninth argument (remission comes only through one's own faith). Remission includes pardon of guilt and release from penalty. Guilt is pardoned through one's own faith and charity or through the sacrament of faith. Penalty can be released through another's faith and charity, since the communion of the faithful makes penalties common through friendship. Much more does a just person share in the release from penalty through Christ's passion, which the altar sacrifice not only commemorates but communicates. So the priest's offering benefits its beneficiary twice: ex opere operantis, as the priest's meritorious work freely given for his neighbour, and ex opere operato, as the sacrifice of the Church and of Christ. A good priest helps in both ways. A wicked one cannot take away the benefit that comes from the Church and Christ, just as a wicked servant does not deprive his master of the fruit of the alms he distributes.",
+    "claims": [
+      "Remission of sin includes pardon of guilt, which requires one's own faith and charity or the sacrament, and release from penalty, which others' faith and charity can obtain.",
+      "The communion of the faithful allows penalties to be shared and remitted through others' merits.",
+      "The Mass communicates the release from penalty won by Christ's passion.",
+      "The Mass benefits its beneficiary ex opere operantis through a good priest's merit and ex opere operato as the sacrifice of Christ and the Church. A wicked priest cannot remove the latter benefit."
+    ],
+    "concepts": [
+      "remissio culpae et poenae",
+      "communio sanctorum",
+      "ex opere operato",
+      "ex opere operantis",
+      "satisfactio vicaria",
+      "fructus missae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e4576",
+        "Z4Yt34-d1e1201-d1e586",
+        "Z4Yt34-d1e1201-d1e5209"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5209": {
+    "summary": "On the corollary of the ninth argument: does the sacrifice remit guilt, penalty, or both? Cano reports three views, none of which he accepts. (1) The sacred offering can remit even mortal guilt and confer grace. (2) The sacrifice remits sin only by impetration, as alms free from sin by acting as prayer (Ecclesiasticus 29). It is still propitiatory, since one who obtains pardon for another appeases God, and in this way it remits penalties and all guilt, venial and mortal. (3) The sacrifice works ex opere operato on penalties only, never on guilt: it is satisfaction, not expiation, since the sacraments are for guilt and the sacrifice for penalty. Defenders of the first view cite Alexander and Julius (all crimes are blotted out), Athanasius, Cyprian and Damascene (all filth expiated) and Chrysostom and Theophylact (remission of sins). If theologians infer from 'whose sins you forgive' that ministers remit all guilt and confer grace ex opere operato, why read the same words differently for the sacrifice, especially since 'sins' properly means guilt and only figuratively penalty, and theologians may resort to tropes only when the proper sense is absurd?",
+    "claims": [
+      "Three views on the Mass's remissive power: it remits even mortal guilt and confers grace; it remits all sins only by impetration; it remits only penalties ex opere operato. Cano rejects all three.",
+      "Defenders of the first view argue from patristic and papal texts that the sacrifice blots out all crimes, and that 'sins' properly means guilt, with tropes allowed only when the proper sense is absurd."
+    ],
+    "concepts": [
+      "effectus sacrificii",
+      "remissio culpae et poenae",
+      "impetratio",
+      "satisfactio et expiatio",
+      "ex opere operato",
+      "sensus proprius et tropicus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5148",
+        "Z4Yt34-d1e1201-d1e5295"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5295": {
+    "summary": "More arguments for the first view. The Fathers say that the sacrifice washes away crimes and wipes off stains, and the stain belongs to guilt, not penalty. The blood is mystically shed 'for the remission of sins', and Christ's blood was shed for guilt too. The same Christ offered on the altar is offered in heaven, where his offering remits mortal guilt. For the second view: the Church prays that 'this sacrifice be a saving intercession for pardon... the remission of all sins', and Aquinas (Sentences IV d.12 q.2 a.2 qc.2) calls such phrases improper. The sacrament 'washes away crimes' by strengthening against them, and as a sacrifice it obtains for the disposed the grace of contrition, and so deletes mortal sins not as proximate cause but by impetration. The third view, unable to separate mortal from venial in the sacrifice's efficacy, retreats to penalties of both. Cano rejects all three. The first contradicts all theologians. If the sacrifice remitted mortal guilt, penance would not be necessary, God would have instituted two signs for the same effect, priests could remit mortal sins without confession by offering Mass, and a victim for sin would remain after baptism, against all the ancient interpreters. Ambrogio Catarino's notion that sins before baptism are remitted by the cross and those after by the altar is ravings, since the cross is the general cause of all remission (Romans, Hebrews). The patristic texts are answered in three ways. Crimes are said to be blotted out when their penalties are (as with plenary indulgences), properly or figuratively, since guilt is not fully remitted while penalty is owed. Consumption belongs to the sacrifice's perfection, so the body and blood, conferring grace when received, remit guilt as a consequence ('may the sacraments received wipe away all our crimes'). And, with Aquinas, such phrases attribute to the sacrifice what it obtains by prayer, as Moses says after each sin offering, 'the priest shall pray for him and it shall be forgiven'.",
+    "claims": [
+      "Arguments for the Mass remitting guilt: the Fathers speak of washing stains, the blood is shed 'for the remission of sins', and Christ's heavenly offering remits mortal guilt.",
+      "Aquinas holds that the Mass remits mortal sins only by impetrating the grace of contrition, not as proximate cause.",
+      "The view that the Mass remits mortal guilt is false. It would make penance and confession unnecessary, duplicate signs for one effect, and leave a sacrifice for sin after baptism against all ancient interpreters.",
+      "Catarino's view that the cross remits pre-baptismal sins and the altar post-baptismal ones is baseless. The cross is the general cause of all remission.",
+      "Patristic statements that the sacrifice blots out crimes refer to the remission of penalties, or to the grace conferred when the sacrifice is consumed, or to what it obtains by prayer."
+    ],
+    "concepts": [
+      "effectus sacrificii",
+      "remissio culpae mortalis",
+      "sacramentum poenitentiae",
+      "confessio",
+      "impetratio",
+      "consumptio",
+      "indulgentiae",
+      "Catharinus",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5209",
+        "Z4Yt34-d1e1201-d1e5532"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5532": {
+    "summary": "Against the first view's argument from 'whose sins you forgive', Cano says it is absurd to interpret every similar phrase in the same way. Appointing judges with power to bind and loose and to impose heavier or lighter penalties is one thing. Partaking of the altar after grace and the sacrament of reconciliation is another. If no penalty remained after guilt was remitted, and no venial sins followed the pardon of mortal ones, there would be no need for a propitiatory victim after penance. But Christ gave both penance to repair lost grace and the Eucharist and sacrifice to keep grace intact. By the sacrifice we repay friendship like for like, appease the judge still somewhat angry and threatening temporal penalty, wash our feet as the apostles' feet were washed, and prepare to approach the Lord's table purely. So the order of things and the nature of the sacraments require that remission of sins be understood differently in penance and in the altar sacrifice.",
+    "claims": [
+      "'Whose sins you forgive' concerns judicial power in penance and does not imply that every scriptural reference to remission means remission of guilt.",
+      "Penance repairs lost grace, while the Eucharistic sacrifice preserves grace, remits temporal penalties and venial faults, and prepares for communion.",
+      "Remission of sins is to be understood differently in the sacrament of penance and in the sacrifice of the altar."
+    ],
+    "concepts": [
+      "potestas clavium",
+      "sacramentum poenitentiae",
+      "sacrificium propitiatorium",
+      "poena temporalis",
+      "peccata venialia",
+      "praeparatio ad communionem"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5295",
+        "Z4Yt34-d1e1201-d1e5606"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5606": {
+    "summary": "Cano denies that he is fleeing to tropes: release from penalty belongs to the full remission of sin, and guilt is not fully remitted while penalty remains to be paid.",
+    "claims": [
+      "Remitting penalty belongs to the full remission of sin, so speaking of it as remission of sin is not merely figurative."
+    ],
+    "concepts": [
+      "remissio plena",
+      "poena temporalis",
+      "sensus proprius et tropicus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5532",
+        "Z4Yt34-d1e1201-d1e5617"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5617": {
+    "summary": "Even if the Fathers' words were taken figuratively here, it would be for a necessary reason and in line with common usage. To the objection that washing requires the water of grace and implies a stain, Cano declines to press the metaphors of washing and stain too far, since Scripture and the Fathers measured by that rule would sometimes seem false. David's guilt was remitted at his confession (Psalm 32), yet he prays 'wash me yet more... cleanse me... sprinkle me' (Psalm 51), so some stain remained after his first washing. In this sense the Fathers said that the sacrifice washes crime and purges filth, though they knew that guilt had been remitted and justifying grace received through penance. They called the release of penalty a washing, since all penalty is a purification and medicine of the soul, or they recognized that imperfect grace does not fully heal the heart, since vicious habits and inclinations contracted by sin remain as the soul's filth and diseases. The Lord accepts, after the sacrifice of a contrite heart that deletes guilt, a further sacrifice of justice that releases penalty. Both purify, but differently, and no washing of grace removes every trace of sin.",
+    "claims": [
+      "The metaphors of washing and stain should not be pressed too literally, since Scripture uses them loosely.",
+      "David's guilt was remitted at confession, yet he prayed for further washing, which shows that something remained after guilt was forgiven.",
+      "The Fathers called the Mass a washing because it releases penalty, which purifies the soul, or because it heals the vicious habits and inclinations that remain after forgiveness.",
+      "Contrition deletes guilt and the sacrifice releases penalty. Both purify, but in different ways."
+    ],
+    "concepts": [
+      "ablutio et macula",
+      "metaphora",
+      "reliquiae peccati",
+      "habitus vitiosi",
+      "poena ut medicina",
+      "sacrificium cordis contriti",
+      "David"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5606",
+        "Z4Yt34-d1e1201-d1e5728"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5728": {
+    "summary": "Reply to the argument that Christ's blood is offered and mystically shed 'for the remission of all sins'. Christ's blood works in all the sacraments, but in each produces its own proper effect according to the sacrament's signification and nature, as a universal first cause adapts to the perfection or imperfection of cooperating causes. In baptism, a regeneration, it remits all guilt and penalty. In penance, a judgment with satisfaction attached, it remits guilt but not all penalty until satisfaction is complete. In the other sacraments remission is in a way accidental: grace, if it finds sin, expels it. The altar sacrifice is propitiatory of itself and instituted for remission. But because it has the species of bread and wine and the altar is also a table, its effect is for those who can share the table, those reconciled by the sacrament, in whom mortal guilt is already remitted. So the blood under the species of itself remits penalty and venial guilt, and only accidentally mortal guilt, not because it is offered but because it is consumed, when it may find and justify someone in unknown mortal sin (Aquinas). The signification of the species thus limits the remission to those who approach worthily. This concerns the effect ex opere operato. As a prayer to impetrate grace it may be offered even for mortal sinners, though without guaranteed effect. To the objection that the Son is always heard and always offers this sacrifice: the Father always hears the prayers Christ offers by himself, but not always those he offers through men, as the first cause never acts in vain alone but may through secondary causes, where the failure lies with the cooperating cause.",
+    "claims": [
+      "Christ's blood works in every sacrament but produces in each its proper effect according to its signification: full remission in baptism, remission of guilt with partial penalty in penance, and remission only accidentally in the others.",
+      "The Mass is of itself propitiatory, but because its signs are bread and wine for a table, its proper effect is for those already reconciled. It remits penalty and venial guilt ex opere operato.",
+      "The Mass remits mortal guilt only accidentally, when consumed by someone in unknown mortal sin, not by being offered.",
+      "As prayer, the Mass may be offered to impetrate grace for mortal sinners, but without guaranteed effect.",
+      "Christ's own prayers are always heard. Those he offers through human ministers may fail through the cooperating causes, as the first cause may 'act in vain' through secondary causes."
+    ],
+    "concepts": [
+      "effectus proprius sacramentorum",
+      "causa universalis et particularis",
+      "significatio specierum",
+      "sacrificium propitiatorium",
+      "peccata venialia",
+      "poena temporalis",
+      "remissio per accidens",
+      "impetratio",
+      "oratio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5617",
+        "Z4Yt34-d1e1201-d1e5878",
+        "Z4Yt34-d1e1201-d1e3587"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5878": {
+    "summary": "Likewise, when Christ offers this sacrifice in heaven, he intends it not for every effect of his blood but for the effect defined under these species. So the first view is refuted. Against the second view, which grants the sacrifice only impetratory force, Cano argues first about penalties. If alms redeem penalties, why not Christ's blood offered on the altar? If the old law's sacrifices released penalties, why not the new law's sacrifice? Is Christ's blood worth less to God than a goat's? As in the sacraments, where our meritorious action has satisfaction attached and, beyond that, the application of Christ's blood confers more grace and remits more penalty by its own force, so in the Mass, beyond the merit of our offering, the external sign that commemorates and applies Christ's passion brings ex opere operato a fuller remission of penalty to the offerer and to those for whom it is offered. This holds for the living. For the dead, as indulgences reach them only by way of suffrage, perhaps the sacrifice's force reaches them only by way of prayer and suffrage. For the living it works by way of redemption and price, to be accepted by justice as payment of a debt.",
+    "claims": [
+      "Christ's heavenly offering of the Mass is directed to the effect defined by the sacramental species, not to every effect of his blood.",
+      "If alms and the old sacrifices could remit penalties, the offering of Christ's blood must be able to do so.",
+      "Beyond the merit of the offerers, the Mass remits penalty ex opere operato by applying Christ's passion through its sign, both for the offerer and for those for whom it is offered.",
+      "For the living the Mass remits penalty by way of payment. For the dead it may work only by way of suffrage, as indulgences do."
+    ],
+    "concepts": [
+      "sacrificium propitiatorium",
+      "remissio poenae",
+      "ex opere operato",
+      "pretium",
+      "suffragium",
+      "missa pro defunctis",
+      "indulgentiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5728",
+        "Z4Yt34-d1e1201-d1e5953"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e5953": {
+    "summary": "The second and third views also err about venial faults, which scholastics and Fathers agree are remitted by the altar sacrifice, no less than by holy water or the Lord's Prayer. The form of consecration and the species show that the sacrifice remits the sins of 'friends' who approach worthily, and such sins are venial. Christ applies the harsher remedy of penance to graver diseases and the easier medicine of sacrifice to lighter ones. Reply to the tenth argument, on the value of the Mass, where some reputed theologians hold strange views. The Mass's value is in a sense infinite in sufficiency, not in efficiency. As God's infinite power always produces finite effects because creatures cannot receive infinity, Christ's blood, on the cross or the altar, is of infinite price, sufficient for infinitely many people, but its effects are always finite. Two arguments show the altar victim's infinite value: the objection itself (it offers blood of infinite price), and the absurdity that if the value were finite, ten people sharing a Mass would each gain less than two, more ministers would get smaller shares, and a later attendant would rob earlier ones. So a second benefactor does not diminish the first's benefit, as offering with Christ at the cross would not have yielded less if infinitely many joined in. A priest may not take any fee from many for one Mass beyond what suffices for sober sustenance. He sells not Christ's blood but his labour, and he may seek his living from several if one does not provide it. As Cajetan notes, the undiminished benefit applies only to those who offer. If a priest offers unasked for absent friends, the satisfactory value is shared, though the impetratory value is not diminished, as with all prayer. Attendants, servers and those who support the priest truly offer and share according to devotion, and those closer to the principal cause satisfy more: priest, deacon, subdeacon, acolyte, hearer, with the benefactor who supports the priest above the hearer. Devotion can be so great that one offering remits the whole penalty. Infinite value does not mean that the whole penalty is always remitted, since the universal cause is determined to finite effects by the cooperating causes. The priest limits the sacrifice not by his holiness but by his intention and application. As baptism confers on infants a degree of grace fixed by Christ, so the sacrifice remits a degree of penalty fixed by Christ for those who do not offer, while those who offer more devoutly receive more, as adults receive more grace from baptism according to their disposition.",
+    "claims": [
+      "The Mass remits venial faults, as scholastics and Fathers agree, as holy water and the Lord's Prayer do. Christ assigned penance to grave sins and the sacrifice to light ones.",
+      "The Mass's value is infinite in sufficiency but finite in efficiency, as God's infinite power always produces finite effects.",
+      "If the Mass's value were finite, sharing it among many would diminish each one's portion, which is absurd. So those who offer together do not diminish each other's benefit.",
+      "A priest sells not Christ's blood but his labour, and may take from many for one Mass only what suffices for sober sustenance.",
+      "Following Cajetan, the satisfactory value of a Mass offered unasked for several absent people is divided among them, though its impetratory value is not.",
+      "Those who participate in offering the Mass benefit according to their devotion and their closeness to the principal cause: priest, deacon, subdeacon, acolyte, hearer.",
+      "The priest determines the Mass's application by his intention, not by his holiness. Christ fixes the degree of penalty remitted to non-offering beneficiaries, and offerers receive more according to devotion."
+    ],
+    "concepts": [
+      "peccata venialia",
+      "valor missae",
+      "sufficientia et efficientia",
+      "valor infinitus",
+      "stipendium missae",
+      "satisfactio et impetratio",
+      "gradus participationis",
+      "intentio et applicatio",
+      "devotio",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5878",
+        "Z4Yt34-d1e1201-d1e684",
+        "Z4Yt34-d1e1201-d1e6287"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201-d1e6287": {
+    "summary": "If Christ's blood were ours as properly as our own blood, offering it would release all penalty, however great. But it is ours as the sun's light is ours: as a universal cause whose force is received more or less according to the subject's disposition and the cooperating causes. That disposes of the tenth argument. The eleventh (Calvin's opposition of sacrament and sacrifice) deserves laughter more than refutation, though the blindness of the times leaves no room for laughter. There is no conflict in offering to an angry God what we offer in thanks to a benefactor. The patriarchs used the same ox, sheep and lamb for both. We return Christ's body and blood both propitiatorily and eucharistically. The species of sacrifice are not confused, any more than the vegetative, sensitive and intellectual powers are confused in one rational soul. The new law's one sacrifice contains and surpasses all the old ones. In morals one act can be both theft and sacrilege, or both mercy and religion, by having different ends. God remits sin both freely and for a price ('justified freely through the redemption', 'bought with a great price'). Christ gave us the price freely so that we might pay our debts, so we thank him and, having received it as ours, truly redeem our sins and appease God with his own gifts (Irenaeus; Celestine I: 'you will our merits to be your gifts'). That is why Christ gave thanks at the Supper while receiving the bread and wine he gave. The Eucharist is a sacrifice and the other sacraments are not because in the Eucharist Christ's body and blood truly remain, so we can and must offer them, and there Christ is mystically and unbloodily immolated, so there is a victim. Baptism is called a victim only figuratively. Cano dismisses the Lutherans as ignorant of theology, philosophy, dialectic and grammar, ignorant even of what the word 'sacrifice' means.",
+    "claims": [
+      "Christ's blood is ours as a universal cause, like sunlight, whose effect depends on the recipient's disposition and on cooperating causes. So one Mass does not remit all penalty.",
+      "The same offering can be both eucharistic and propitiatory, as the patriarchs offered the same animals for thanksgiving and appeasement.",
+      "Uniting several species of sacrifice in one does not confuse them, just as one rational soul has vegetative, sensitive and intellectual powers. The one Christian sacrifice surpasses and contains all the old ones.",
+      "God remits sin both freely and for a price. Christ freely gave us the price, which we offer back to redeem our sins.",
+      "The Eucharist alone among the sacraments is a sacrifice because Christ's body and blood truly remain in it to be offered, and because he is mystically immolated there.",
+      "The Lutherans are ignorant even of the meaning of the word 'sacrifice'."
+    ],
+    "concepts": [
+      "causa universalis",
+      "dispositio subiecti",
+      "sacrificium propitiatorium et eucharisticum",
+      "unitas sacrificii novae legis",
+      "gratia et pretium",
+      "praesentia realis",
+      "immolatio mystica",
+      "sacramentum et sacrificium",
+      "Calvinus",
+      "Irenaeus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1201-d1e5953",
+        "Z4Yt34-d1e1201-d1e684"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1201": {
+    "summary": "Chapter 11 of Book XII is Cano's first worked example of theological disputation, 'where a principle of theology is called into question': the sacrifice of the Mass against Wycliffites, Lutherans, Calvin, Oecolampadius and Bucer. He sets out their objections at length: Hebrews 7, 9 and 10 on Christ's single, perfect, unrepeatable offering and unique priesthood; the Supper as a meal, not an offering; the cup as testament; Patristic language of image and memory; the charge that we become our own redeemers; the denial of remission ex opere operato; the infinite value of Christ's blood; and Calvin's opposition of sacrament and sacrifice. He then defines sacrifice: an act of religion, a species of sacred work, requiring an oblation and something done to the thing offered, which corrects the Augsburg Apology's broad definition and explains figurative uses such as the 'sacrifice of praise'. He classifies sacrifices more fully than the Lutherans and distinguishes the external sacrifice of the species from the interior sacrifice of Christ's body and blood. First conclusion: the new law has a true and proper sacrifice. This is proved from Malachi 1 and 3, from Christ's offering and command at the Supper ('do this', not 'say this'), from the rites of offering, breaking, mingling and consuming even apart from the real presence, from Melchizedek, from the link of law, religion, priesthood and sacrifice, from Daniel's continual sacrifice, and from the altar of 1 Corinthians 10. He then runs through the loci of apostolic tradition, Church, councils, popes and Fathers. Second conclusion: the Mass is propitiatory as well as eucharistic, proved from 'given/shed for you... for remission of sins', from Hebrews 5:1, from remaining temporal penalty, and from tradition and authority. He then refutes each objection with scholastic distinctions: universal versus particular offering and cause (the sun and particular illuminations); principal versus cooperating causes; perfect versus imperfect remission; guilt versus penalty; mystical versus bloody death; works ex opere operantis versus ex opere operato; and value infinite in sufficiency but finite in efficiency. He fixes the Mass's proper effect ex opere operato as the remission of temporal penalty and venial sin for the reconciled, mortal sin only accidentally through consumption or by impetration, against three rival views (including Catarino's) and with a doctrine of Mass stipends and grades of participation. The chapter exemplifies the method of Book XII: identify the question's kind, run it through all the loci, then refute objections by scholastic reasoning.",
+    "claims": [
+      "The new law has a true and proper sacrifice, proved from Malachi, from the Last Supper, from the rites of the Mass, from Melchizedek, from the inseparability of priesthood and sacrifice, and from tradition, councils, popes and Fathers.",
+      "Sacrifice properly requires an act of religion offering something to God, with something done to the thing offered. Scriptural uses for praise, contrition or alms are figurative.",
+      "The Mass is both eucharistic and propitiatory.",
+      "Christ's offering on the cross is the universal and complete cause of redemption. The Mass is a particular offering that applies it, as cooperating causes apply a universal cause.",
+      "The Mass is offered in Christ's person and draws its efficacy from him, so it works ex opere operato regardless of the priest's worthiness.",
+      "The Mass's proper effect ex opere operato is the remission of temporal penalty and venial sin in the reconciled. It remits mortal sin only accidentally or by impetration.",
+      "The Mass's value is infinite in sufficiency but finite in efficiency, determined by the offerers' devotion and the priest's application."
+    ],
+    "concepts": [
+      "sacrificium missae",
+      "definitio sacrificii",
+      "sacrificium propitiatorium et eucharisticum",
+      "oblatio universalis et particularis",
+      "causa principalis et adiuvans",
+      "ex opere operato",
+      "remissio culpae et poenae",
+      "valor missae",
+      "exemplum disputationis",
+      "usus locorum",
+      "Lutherani",
+      "Calvinus"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1201-d1e109",
+        "Z4Yt34-d1e1201-d1e119",
+        "Z4Yt34-d1e1201-d1e167",
+        "Z4Yt34-d1e1201-d1e245",
+        "Z4Yt34-d1e1201-d1e301",
+        "Z4Yt34-d1e1201-d1e460",
+        "Z4Yt34-d1e1201-d1e489",
+        "Z4Yt34-d1e1201-d1e570",
+        "Z4Yt34-d1e1201-d1e586",
+        "Z4Yt34-d1e1201-d1e684",
+        "Z4Yt34-d1e1201-d1e839",
+        "Z4Yt34-d1e1201-d1e876",
+        "Z4Yt34-d1e1201-d1e954",
+        "Z4Yt34-d1e1201-d1e1078",
+        "Z4Yt34-d1e1201-d1e1098",
+        "Z4Yt34-d1e1201-d1e1116",
+        "Z4Yt34-d1e1201-d1e1185",
+        "Z4Yt34-d1e1201-d1e1222",
+        "Z4Yt34-d1e1201-d1e1257",
+        "Z4Yt34-d1e1201-d1e1500",
+        "Z4Yt34-d1e1201-d1e1535",
+        "Z4Yt34-d1e1201-d1e1702",
+        "Z4Yt34-d1e1201-d1e1914",
+        "Z4Yt34-d1e1201-d1e1992",
+        "Z4Yt34-d1e1201-d1e2075",
+        "Z4Yt34-d1e1201-d1e2192",
+        "Z4Yt34-d1e1201-d1e2454",
+        "Z4Yt34-d1e1201-d1e2498",
+        "Z4Yt34-d1e1201-d1e2512",
+        "Z4Yt34-d1e1201-d1e2564",
+        "Z4Yt34-d1e1201-d1e2616",
+        "Z4Yt34-d1e1201-d1e2727",
+        "Z4Yt34-d1e1201-d1e2795",
+        "Z4Yt34-d1e1201-d1e2811",
+        "Z4Yt34-d1e1201-d1e2830",
+        "Z4Yt34-d1e1201-d1e2859",
+        "Z4Yt34-d1e1201-d1e2877",
+        "Z4Yt34-d1e1201-d1e2886",
+        "Z4Yt34-d1e1201-d1e2993",
+        "Z4Yt34-d1e1201-d1e3139",
+        "Z4Yt34-d1e1201-d1e3305",
+        "Z4Yt34-d1e1201-d1e3587",
+        "Z4Yt34-d1e1201-d1e4387",
+        "Z4Yt34-d1e1201-d1e4576",
+        "Z4Yt34-d1e1201-d1e5148",
+        "Z4Yt34-d1e1201-d1e5209",
+        "Z4Yt34-d1e1201-d1e5295",
+        "Z4Yt34-d1e1201-d1e5532",
+        "Z4Yt34-d1e1201-d1e5606",
+        "Z4Yt34-d1e1201-d1e5617",
+        "Z4Yt34-d1e1201-d1e5728",
+        "Z4Yt34-d1e1201-d1e5878",
+        "Z4Yt34-d1e1201-d1e5953",
+        "Z4Yt34-d1e1201-d1e6287"
+      ]
+    }
+  }
+}

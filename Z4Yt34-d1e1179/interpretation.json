@@ -1,0 +1,188 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1179-d1e109": {
+    "summary": "The chapter rubric: \"On the erroneous proposition, the proposition savouring of heresy, offensive to pious ears, rash, and scandalous\" (\"Caput undecimum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "censurae theologicae",
+      "propositio erronea",
+      "sapiens haeresim",
+      "piarum aurium offensiva",
+      "temeraria",
+      "scandalosa"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1179-d1e121"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1179-d1e121": {
+    "summary": "On the erroneous proposition. Against those who take 'erroneous' at Constance as the genus of all censured errors, Cano argues from the council's wording ('some notoriously heretical, others not catholic but erroneous, others scandalous...') that it is a distinct species, just as one would not list 'some syllogisms, some inductions, some arguments'. He then distinguishes two kinds of catholic truth. Truths of faith are those whose removal removes faith itself. Other catholic truths, held by the universal Church but not of faith, shake faith without destroying it if denied, for example that special prayers applied by prelates or religious benefit a person more than general ones, or that friars may beg rather than live by manual labour. Propositions contradicting this second kind are 'erroneous': errors close to heresy but not heresy. Giving the genus name to the least perfect species is common usage, as with Aristotle's separating 'disposition' from 'habit', or the use of 'animal' for brutes, or Paul's 'animal man'. Modest theologians call 'erroneous' what they dare not call heretical. A second grade of erroneous proposition: contradicting a truth that the wise strongly hold to be of faith but that the Church has not plainly defined nor certain argument demonstrated. This is not heresy, since heresy depends also on the will, but it is a grave and dangerous error, since error, like falsity, is judged from the thing signified, regardless of who asserts it. A third grade: contradicting certain catholic truth not manifestly, but according to the highly probable and nearly necessary judgment of all the wise. Whoever overturns doctrine that is an appendix of faith, or endangers faith itself, errs gravely, and his statements are rightly called erroneous.",
+    "claims": [
+      "At the Council of Constance, 'erroneous' names a distinct species of censured proposition below heretical, not the genus of all errors.",
+      "Some catholic truths are truths of faith, whose denial destroys faith. Others are universally held truths whose denial shakes faith without destroying it.",
+      "A proposition contradicting a universally held catholic truth that is not of faith is 'erroneous': an error near to heresy but not heresy.",
+      "Contradicting a truth that the wise strongly hold to be of faith, but which is neither defined nor demonstrated, is erroneous rather than heretical.",
+      "Error, unlike heresy, is judged from the content asserted, regardless of the asserter's will.",
+      "Contradicting certain catholic truth by an inference that is not manifest but is nearly necessary in the judgment of all the wise is erroneous."
+    ],
+    "concepts": [
+      "propositio erronea",
+      "veritates catholicae",
+      "veritates fidei",
+      "concilium Constantiense",
+      "gradus errorum",
+      "appendices fidei",
+      "haeresis et error"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1179-d1e109",
+        "Z4Yt34-d1e1134-d1e1130",
+        "Z4Yt34-d1e1123-d1e813"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1179-d1e351": {
+    "summary": "On the proposition 'savouring of heresy' and the 'ill-sounding' one 'offensive to pious ears'. Cano rejects the definition of the former as a proposition heretical at first sight but true in a pious sense. It fits neither the word nor the thing. 'It is ridiculous to carry the Eucharist through the streets in procession' savours of the Lutheran denial of the real presence yet has no true sense. Such propositions abound in Erasmus, Johann Carion and other modern writers. He rejects the standard examples. 'The Father is greater than I' is Christ's own word. 'Christ is a creature' is, Cano holds against Aquinas, Sophronius, Damascene and Jerome, simply false and heretical, since 'creature' implies being made from nothing and so denies the Son's generation from the Father's substance, as 'Christ began to be' does. 'Three gods' is plainly heretical, and its supposed pious sense is impious. 'The deity was crucified' (condemned by the Fifth Council) and 'essence begets essence' (Lateran) are heresies, not merely savouring of heresy. Almost any absurdity is true in some invented sense, but such senses are not 'pious'. A heretical proposition cannot merely 'savour' of heresy, just as one would not say wine tastes of wine. Since these terms are metaphors, judging what savours of heresy belongs not to speculative science but to a kind of taste of prudence. An expert in Lutheran doctrine sniffs out heresy in a book like a hunting dog, while a dull reader notices nothing. Many today read Battista da Crema, Herp and Tauler without detecting their errors. Cano laments that the Church's watchdogs are mute and its shepherds blind, letting wolves spread poison. The same sentence tastes differently from different sources. 'The Father is greater than I' tastes of modesty in the Gospel and of heresy in Arius's books, as Athanasius sensed, just as wine takes the taste of its cask and water of its channels. So only prudent, experienced theologians can judge. The same holds for the ill-sounding proposition. Taken generally, any proposition against faith offends pious ears. Taken specifically, it is a grade with no manifest error against faith, only something discordant and unworthy of pious ears. The common people's hearing should not decide, being both dull and over-sensitive. If it did, 'the Blessed Virgin contracted original sin' would count as offensive, though the Church has not condemned it, and some of Christ's own words would count as offensive. Pharisaic hearers today would call criticism of abuses in images, chapels and tombs 'Lutheran'. Ill-sounding propositions have two grades: those that also savour of heresy, and those that merely sound strange and discordant with the Church's sound speech. Examples from Constance: that university degrees are pagan vanity, that the Donation of Constantine was an error, that the Roman Church is the synagogue of Satan, that papal election by cardinals was introduced by the devil, that more married people than clerics are saved at Rome, that monasticism is not piety, that Roman primacy arose after Jerome or by Phocas. Neither taste nor hearing is governed by rules without prudence and a spirit of discernment.",
+    "claims": [
+      "The definition of a proposition 'savouring of heresy' as heretical at first sight but true in a pious sense is wrong. Some such propositions have no true sense at all.",
+      "'Christ is a creature' is simply false and heretical, not merely savouring of heresy, because 'creature' implies being made from nothing and so denies the Son's eternal generation.",
+      "Propositions like 'three gods', 'the deity was crucified' and 'essence begets essence' are heretical, not merely savouring of heresy. Invented senses in which they are true are not pious senses.",
+      "Whether a proposition savours of heresy is judged by a prudential sense or 'taste', not by speculative definition, and only prudent and experienced theologians can judge it.",
+      "The same sentence can savour of heresy or not depending on its author and context, as 'The Father is greater than I' does in the Gospel and in Arius.",
+      "Many readers of Battista da Crema, Herp and Tauler fail to detect their errors. The Church's guardians have failed to detect and stop the spread of hidden heresy.",
+      "An 'ill-sounding' proposition, in the specific sense, contains no manifest error against faith but sounds discordant with the Church's sound speech.",
+      "The common people's hearing is not the standard of what offends pious ears. Otherwise denying the Virgin's immaculate conception, or some of Christ's words, would be offensive.",
+      "Ill-sounding propositions have two grades: those also savouring of heresy, and those merely discordant, such as several of Wyclif's propositions condemned at Constance."
+    ],
+    "concepts": [
+      "sapiens haeresim",
+      "male sonans",
+      "piarum aurium offensiva",
+      "Christus creatura",
+      "sensus pius",
+      "prudentia et gustus",
+      "auctoritas iudicii theologorum",
+      "critica Erasmi",
+      "mystici",
+      "immaculata conceptio",
+      "abusus ecclesiae",
+      "concilium Constantiense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1179-d1e121",
+        "Z4Yt34-d1e1179-d1e971"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1179-d1e971": {
+    "summary": "On the rash proposition, used commonly (any proposition against faith is rash, since contradicting the Church is the height of rashness) or properly, for an assertion that is rash but not heretical, erroneous or savouring of heresy, the lowest grade. Rashness has two senses. (1) Speaking at random, without reason or authority, which is opposed to wisdom even when what is said happens to be true. For example, some pious writers invent rather than contemplate details of Christ's life, writing devoutly but credulously. Judges of faith should not punish such imprudence, since they are charged with faith, not prudence, and such meditations are often joined with piety and holiness. Dovelike simplicity should not be harassed by the severe tribunal. (2) Asserting insolently and overboldly against the rule of ecclesiastical modesty, though not against faith. This shows proud contempt for the Church's rule and must be restrained by the judges, since such propositions are appendices of heresy. Examples: that the Virgin was not assumed bodily (against the Church's common consent); that infants do not receive informing grace and virtues in baptism (against the opinion chosen at Vienne); that angels were not created with the corporeal world, or are not incorporeal (against Lateran IV); fixing a date for the judgment (forbidden by Lateran V under Leo X); that John the Evangelist was sanctified in the womb. In general, any proposition that exempts someone from a universal law of faith or Scripture without adequate testimony or probable reason is rash. Also rash is a proposition that contradicts the settled decree of a famous university on faith. The Paris articles are not all articles of faith, but the Church has always respected that university's decrees, and those who despised them have come to grief, whether they openly left the Church, were suspected, or are still hidden.",
+    "claims": [
+      "In the proper sense, a 'rash' proposition is the lowest grade of censure: rash, but not heretical, erroneous or savouring of heresy.",
+      "Speaking at random, without reason or authority, is rash even when what is said happens to be true.",
+      "Pious writers who credulously invent details of Christ's life are rash in this first sense, but judges of faith should not punish them, since their charge is faith, not prudence.",
+      "Asserting insolently against the Church's common consent or the rule of ecclesiastical modesty is rashness that judges of faith must restrain.",
+      "Rash propositions include denying the bodily Assumption, denying infused grace in infant baptism, denying the angels' creation with the world or their incorporeality, fixing the date of judgment, and claiming John the Evangelist was sanctified in the womb.",
+      "Any proposition exempting someone from a universal law of faith or Scripture without adequate testimony or probable reason is rash.",
+      "Contradicting the settled doctrinal decree of a famous university, such as Paris, is rash."
+    ],
+    "concepts": [
+      "propositio temeraria",
+      "temeritas",
+      "modestia ecclesiastica",
+      "consensus ecclesiae",
+      "assumptio Virginis",
+      "gratia infusa in baptismo",
+      "creatio angelorum",
+      "dies iudicii",
+      "auctoritas universitatis Parisiensis",
+      "iudices fidei",
+      "devotio et prudentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1179-d1e351",
+        "Z4Yt34-d1e1179-d1e1170"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1179-d1e1170": {
+    "summary": "On the scandalous proposition. Some confuse it with the proposition offensive to pious ears and give as examples tyrannicide, that fasting is irrelevant to Christian perfection, and that there is no precept to receive baptism. This confuses the grades. 'Scandalous' is used commonly, for any statement that occasions a fall, even if plainly heretical (as Constance, session 15, condemned the tyrannicide proposition as heretical and scandalous), or properly, for a statement in which scandal can be noted but not heresy. Examples: Erasmus's list of the disadvantages of auricular confession, so scandalous in Germany, and stories, invented or true, exposing monks' hidden vices. Scandal here means not what offends ears but what causes the weak to stumble. So it is scandalous to publicize the Roman Church's abuses to the uneducated, as with the propositions condemned at Constance: that a bad prelate is a thief, that clergy use censures for avarice, that sinful priests pollute priestly power, that students of decretals are fools, that alms to mendicants incur excommunication, that confirmation and ordination are reserved to bishops for profit, that universities are human vanity, and a coarse jibe about friars' diet. Some of these savour of heresy, but even their truth, if any, scandalizes the simple, since truth as well as falsehood can cause scandal. Schismatic, seditious, slanderous and insulting propositions need no definition. Cano omits easy matters in the interest of brevity.",
+    "claims": [
+      "The scandalous proposition must not be confused with the proposition offensive to pious ears.",
+      "In the common sense, any proposition that occasions a fall, even a heretical one, is scandalous. In the proper sense, a scandalous proposition is one in which scandal can be noted but not heresy.",
+      "Scandal means causing the weak to stumble, not merely offending the ear.",
+      "Erasmus's catalogue of the disadvantages of auricular confession and tales exposing monks' vices are scandalous.",
+      "Publicizing the Roman Church's abuses to the uneducated is scandalous, even when what is said is true. Truth as well as falsehood can cause scandal."
+    ],
+    "concepts": [
+      "propositio scandalosa",
+      "scandalum",
+      "infirmi",
+      "abusus ecclesiae",
+      "confessio auricularis",
+      "critica Erasmi",
+      "tyrannicidium",
+      "concilium Constantiense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1179-d1e971",
+        "Z4Yt34-d1e1179-d1e351"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1179": {
+    "summary": "Chapter 9 of Book XII defines the grades of theological censure below heresy, taken from the Council of Constance. 'Erroneous' is a distinct species, not the genus of all errors. It applies to propositions contradicting universally held catholic truths that are not of faith, or truths that the wise strongly hold to be of faith but that are not defined, or certain truths by a nearly necessary but not manifest inference. Savouring of heresy is not 'heretical but true in a pious sense', a definition Cano rejects along with its stock examples, holding 'Christ is a creature' to be outright heresy. It is a metaphorical quality judged by the prudential 'taste' of experienced theologians and dependent on context and author ('The Father is greater than I' in the Gospel versus in Arius). Cano laments that heresy in Erasmus and the mystics goes undetected. 'Ill-sounding' or 'offensive to pious ears' likewise depends on trained, prudent hearing, not that of the crowd, and has two grades. 'Rash' properly applies to insolent assertions against the Church's common consent, conciliar preferences or a famous university's decrees (denying the Assumption, dating the judgment, and the like), not to devout but credulous writing, which inquisitors should leave alone. 'Scandalous' properly applies to statements that cause the weak to stumble without being heretical, such as Erasmus on confession or exposés of clerical abuses, since even truth can scandalize. Throughout, Cano insists that judges must rely on prudent and experienced theologians.",
+    "claims": [
+      "'Erroneous' names a distinct grade below heresy: contradicting universally held but not de fide truths, undefined truths strongly held to be of faith, or truths by nearly necessary but not manifest inference.",
+      "Savouring of heresy and ill-sounding are judged by the prudential sense of experienced theologians, not by rules, and depend on context.",
+      "Rash propositions are insolent assertions against the Church's common consent or established doctrinal authority. Devout credulity is not to be prosecuted.",
+      "Scandalous propositions cause the weak to stumble without being heretical, and even true statements can be scandalous.",
+      "Judges of faith must consult prudent and experienced theologians to apply these censures."
+    ],
+    "concepts": [
+      "censurae theologicae",
+      "propositio erronea",
+      "sapiens haeresim",
+      "male sonans",
+      "piarum aurium offensiva",
+      "propositio temeraria",
+      "propositio scandalosa",
+      "prudentia theologica",
+      "concilium Constantiense",
+      "critica Erasmi"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1179-d1e109",
+        "Z4Yt34-d1e1179-d1e121",
+        "Z4Yt34-d1e1179-d1e351",
+        "Z4Yt34-d1e1179-d1e971",
+        "Z4Yt34-d1e1179-d1e1170"
+      ]
+    }
+  }
+}

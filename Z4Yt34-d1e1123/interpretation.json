@@ -1,0 +1,188 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1123-d1e109": {
+    "summary": "The chapter rubric: \"What the questions or conclusions of theology are\" (\"Caput quintum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "quaestio theologica",
+      "conclusio theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1123-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1123-d1e119": {
+    "summary": "Having treated theology's causes (its principles), Cano turns to its effects. The same thing is a question when it is put in doubt and a conclusion when it is drawn by reasoning. He first excludes a loose sense of 'theological question', anything some theologian happens to doubt, which would admit absurdities such as whether baptism could be performed with the form of water separated from its matter, or whether an ass could drink baptism. A theological question proper is one whose answer can be derived from theology's principles as an effect from its causes. There are also 'appendix' questions, called theological by similarity, proximity or order because they help explain the proper ones. Cano explains why theologians nonetheless question their own principles (e.g. 'whether God exists'). Human minds invert the natural order, as with Aristotle's four questions (whether, what, of what kind, why). Theology's principles are interconnected, so one admitted by an adversary can prove another he denies, as the Old Testament proves the New and vice versa, and Scripture and Church prove each other. And questions are also posed to explain, not only to prove. He mocks Thomists who defend Aquinas's congruence arguments as demonstrations, and opponents who attack him for them. Cano then gives a set of divisions. (1) Questions of knowledge (aimed at science, e.g. whether Father and Son are one principle of the Spirit) and questions of action (e.g. whether penance is necessary as a means or as a precept). Questions of knowledge ask whether, what, of what kind, why. Questions of action concern either what is necessary for salvation or what is useful, such as whether holy water remits venial sins ex opere operato. (2) Supernatural questions (decided only from revealed principles, e.g. whether all will rise), natural questions (e.g. God's omnipresence or immutability, the soul's immortality, which are of faith only accidentally), and mixed ones (e.g. whether Christ has two wills, from revelation plus a natural premise). (3) Questions of faith, for whose truth a theologian must risk his life (e.g. whether Christ's soul saw God from the moment of union, whether there is a purgatory), and questions that can be unknown or denied without loss of faith. For the latter he quotes Augustine's long list (where paradise is, where Elijah and Enoch are, the number of heavens, eclipses, Methuselah's age) and adds Aquinas's example of whether the heavens are animated.",
+    "claims": [
+      "The same proposition is a question when it is put in doubt and a conclusion when it is inferred by reasoning.",
+      "A theological question in the proper sense is one that can be settled from theology's principles, as an effect from its causes. Silly questions that cannot be so settled are not theological.",
+      "Some 'appendix' questions are called theological because they help explain the proper ones.",
+      "Theologians legitimately question their own principles, because adversaries may grant some principles and deny others, and the principles are mutually connected: the two Testaments prove each other, as do Scripture and the Church.",
+      "Some theological questions are posed for explanation rather than demonstration. Aquinas's congruence arguments for the faith should be defended as explanations, not as demonstrations.",
+      "Theological questions are either of knowledge or of action. Questions of action concern either what is necessary for salvation or what is merely useful.",
+      "Theological questions are supernatural (decided only from revealed principles), natural (evident by natural reason and of faith only accidentally), or mixed (decided from a revealed and a natural premise together).",
+      "Some questions are of faith, so that a theologian must defend them even at the cost of his life. Others can be unknown or denied without loss of faith (Augustine)."
+    ],
+    "concepts": [
+      "quaestio theologica",
+      "conclusio theologica",
+      "quaestiones stultae",
+      "quaestiones appendices",
+      "ordo naturae et ordo cognitionis",
+      "quaestio cognitionis et actionis",
+      "quaestio naturalis supernaturalis mixta",
+      "quaestio fidei",
+      "connexio principiorum",
+      "rationes congruentiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1123-d1e109",
+        "Z4Yt34-d1e1100-d1e914"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1123-d1e648": {
+    "summary": "Cano holds that firm rules for theological questions can come only from those long practised in the schools, so this teaching belongs to the scholastics. Those who disdain the schools have produced no excellent disputation. He is tempted to lament the decline, or even death, of scholastic theology elsewhere, but will not praise Spain immoderately, where it flourishes, though even there few able theologians remain. He praises his teacher Vitoria, whose skill drew crowds to the Spanish universities, and suggests that if Vitoria had written for the French, Germans and Italians, scholastic studies would not lie neglected there. People turn away from the schools because they meet badly treated bad questions. Cano says that rules are not needed for what is easy or for what plainly conflicts with reason, only for what is difficult.",
+    "claims": [
+      "Firm rules for handling theological questions can be given only by those long trained in scholastic disputation.",
+      "Scholastic theology has declined outside Spain, where it still flourishes, though able theologians are few even there.",
+      "Vitoria's clarity and elegance revived scholastic theology in Spain. Aversion to the schools elsewhere comes from encountering bad questions badly handled.",
+      "Rules are needed only for difficult questions, not for easy ones or for plainly irrational ones."
+    ],
+    "concepts": [
+      "theologia scholastica",
+      "decline of scholasticism",
+      "Vitoria",
+      "praecepta disputandi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1123-d1e119",
+        "Z4Yt34-d1e1123-d1e726"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1123-d1e726": {
+    "summary": "Cano gives the first duty of the disputing theologian: look repeatedly at the question he is handling and ask what kind it is. Questions that arise from the order of the discipline must be settled differently from those raised by human weakness or malice, questions posed for explanation differently from those posed for demonstration, and natural differently from supernatural questions, each with different loci suited to it. Questions of knowledge and of action, however, are handled in nearly the same way and from the same loci.",
+    "claims": [
+      "The theologian's first duty in disputation is to identify the kind of question he is handling.",
+      "Questions arising from the order of the discipline, questions raised by human weakness or malice, questions posed for explanation, questions posed for demonstration, and natural and supernatural questions each require a different method and different loci.",
+      "Questions of knowledge and questions of action are treated in nearly the same way and from the same loci."
+    ],
+    "concepts": [
+      "officium theologi",
+      "genus quaestionis",
+      "expositio et demonstratio",
+      "accommodatio locorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1123-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1123-d1e758": {
+    "summary": "Above all, the theologian must determine whether a question lies outside the faith or belongs to faith and religion. Against those who err in questions of faith one must fight with every resource. In questions where people can be mistaken without harm to faith, theologians may and sometimes should argue, but must not fight bitterly. It is ridiculous to strain every nerve over a question where ignorance carries no danger and error no guilt. Cano refers to Books VIII and IX on the moderation required, and warns the theologian to avoid not only foolish questions, genealogies and quarrels (as Paul says), but any question useless for knowledge or action.",
+    "claims": [
+      "The most important thing in classifying a question is whether it belongs to faith or lies outside it.",
+      "Errors in matters of faith must be opposed with full force. Disputes in matters where error is compatible with faith require moderation and forbid bitter contention.",
+      "The theologian should avoid not only foolish and harmful questions but any question of no use for knowledge or action."
+    ],
+    "concepts": [
+      "quaestio fidei",
+      "praeter fidem",
+      "moderatio in disputando",
+      "quaestiones inutiles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1123-d1e726",
+        "Z4Yt34-d1e1123-d1e813"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1123-d1e813": {
+    "summary": "Cano illustrates useless questions with Jerome, who dismisses questions about Methuselah's age or the year of Solomon's marriage and says that to 'cling' to them is idle. Cano notes that Jerome said 'cling', not 'touch', so briefly explaining such questions is allowed, as Augustine, Jerome and Cano himself did in the previous book. Augustine thought it superfluous to ask where and how Christ's body is in heaven, but he was instructing novices, and Cajetan, the most gifted and most modest of Cano's order, did not hesitate to treat it. Augustine rejects questions born of a sick mind, such as what God was doing before creation, and a penitent should not be burdened even with necessary questions. So the rule differs between the lecture hall and the oratory. Cano's rule: the theologian disputing a supernatural matter should keep his title in mind and admit only questions that bear on the supernatural philosophy of Christ, the apostles and the prophets. Some have been tediously long-winded on dialectical, physical and metaphysical questions. Yet such questions should not be expelled. They sharpen the mind and are very useful to scholastic theology. Augustine himself answered such questions in passing, explained Cicero, and said that one who does not know what nothing, matter, place, time, motion and eternity are cannot rightly inquire about God or the soul. So physical and metaphysical questions, even those Erasmus thought sophistical, belong in the school. Cano returns to the question of faith, which is the hardest and most proper task of the theologian: determining degrees of truth and falsity in theology, which requires marks or 'indices' of questions of faith, to be given later. A question of faith is either immediately of faith (what God revealed to the Church in writing or by word) or mediately of faith (conclusions drawn from revealed principles, whose denial is a denial of faith). There are also 'appendix' questions closely tied to the Church's doctrine. Errors about them do not destroy faith but weaken it, as a disease harms health without killing. Cano classes these as outside the faith, not in it.",
+    "claims": [
+      "Theologians should not linger on unnecessary questions, such as those of biblical chronology, but briefly explaining them is permissible (Jerome, Augustine).",
+      "The rules of disputation differ between the lecture hall and the oratory. A penitent should not be troubled with questions.",
+      "A theologian disputing supernatural matters should admit only questions that bear on the supernatural philosophy of Christ, the apostles and the prophets.",
+      "Dialectical, physical and metaphysical questions should not be expelled from scholastic theology, because they train the mind and are useful to it. Augustine held that knowing what matter, place, time and motion are is necessary to inquire rightly about God and the soul.",
+      "Determining the degrees of theological truth and falsity, especially which questions are of faith, is the most proper and most difficult task of theology and requires a perfect theologian.",
+      "A question is immediately of faith when it concerns what God revealed to the Church in writing or by word, and mediately of faith when it concerns conclusions derived from revealed principles. Denying either is denying the faith.",
+      "Errors about matters closely tied to the Church's sound doctrine weaken faith without destroying it. Cano classes such controversies as outside faith rather than in it."
+    ],
+    "concepts": [
+      "quaestiones inutiles",
+      "quaestiones physicae et metaphysicae",
+      "theologia scholastica",
+      "critica Erasmi",
+      "quaestio fidei",
+      "immediate et mediate de fide",
+      "conclusio theologica",
+      "sana doctrina",
+      "gradus veritatis theologicae",
+      "notae quaestionum fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1123-d1e758",
+        "Z4Yt34-d1e1123-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1123": {
+    "summary": "Chapter 4 of Book XII defines the theological question or conclusion. The two are the same thing, a question when it is doubted and a conclusion when it is inferred, and the chapter classifies such questions as the basis for using the loci in disputation. A proper theological question is one settled from theology's principles as an effect from its causes. Silly questions are excluded, 'appendix' questions are admitted by extension, and theologians may question even their principles, because those principles are interconnected and because questions serve explanation as well as proof. Cano gives three divisions: questions of knowledge or of action (necessary or merely useful); natural, supernatural or mixed questions; and questions of faith or outside faith. He laments the decline of scholasticism outside Spain and praises Vitoria. The theologian's first duty is to identify the kind of question. Above all he must tell whether it touches faith, fighting hard for faith and arguing with moderation elsewhere, and avoiding useless questions. Physical and metaphysical questions remain legitimate and useful in the school, against Erasmus. The chapter ends by distinguishing questions immediately of faith (revealed to the Church), mediately of faith (conclusions from revealed principles), and questions that touch the Church's sound doctrine without belonging to faith.",
+    "claims": [
+      "A theological question in the proper sense is one that can be settled from theology's principles. Question and conclusion are the same proposition seen in different ways.",
+      "Theological questions divide into questions of knowledge and of action; natural, supernatural and mixed; and of faith or outside faith.",
+      "The theologian must first identify a question's kind, above all whether it belongs to faith, and adjust both method and intensity of dispute accordingly.",
+      "Physical and metaphysical questions are useful to scholastic theology and should not be expelled.",
+      "Questions are immediately of faith (revealed to the Church), mediately of faith (conclusions from revealed principles), or related to sound doctrine without belonging to faith."
+    ],
+    "concepts": [
+      "quaestio theologica",
+      "conclusio theologica",
+      "quaestio cognitionis et actionis",
+      "quaestio naturalis supernaturalis mixta",
+      "quaestio fidei",
+      "immediate et mediate de fide",
+      "theologia scholastica",
+      "moderatio in disputando"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1123-d1e109",
+        "Z4Yt34-d1e1123-d1e119",
+        "Z4Yt34-d1e1123-d1e648",
+        "Z4Yt34-d1e1123-d1e726",
+        "Z4Yt34-d1e1123-d1e758",
+        "Z4Yt34-d1e1123-d1e813"
+      ]
+    }
+  }
+}

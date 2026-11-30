@@ -1,0 +1,144 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1089-d1e109": {
+    "summary": "The chapter rubric: \"What theology is, what its object is, and what its end is.\" The printed text labels the chapter \"Caput secundum\", although the EDF places it first in Book XII.",
+    "claims": [],
+    "concepts": [
+      "definitio theologiae",
+      "subiectum theologiae",
+      "finis theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1089-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1089-d1e119": {
+    "summary": "Cano opens Book XII by saying that, before treating the use of the loci in disputation, he must define theology, its subject matter and its goal. From the etymology (ratio sermoque de Deo) and from the rule that every discipline studies the essence, powers and proper attributes of its object, he concludes that theology studies God's nature, power and properties. It has two parts: God in himself, and God as principle and end of creatures. Since God cannot be seen directly, theology knows him through his effects, above all through man as God's image. That is why it deals so much with human matters: the end, and the means to it such as virtues, laws, grace, the incarnation and the sacraments. Treating these is not foreign to theology. Aquinas says it is needed because theology is practical as well as speculative, and Cano adds a stronger reason: these matters reveal God's own goodness, justice and mercy. Ignorance of this, Cano says, led some to hold that theology is practical rather than speculative. He then lays out their first arguments. The practical part of Aquinas's Summa (II and III) is far larger than the speculative part (I). Treating ends and means belongs to a practical faculty, since these concern the affections rather than the intellect. And theology has the same end as Scripture, which according to Augustine and Gregory is charity.",
+    "claims": [
+      "Theology, as ratio sermoque de Deo, investigates God's nature, power and properties, both God in himself and God as principle and end of creatures.",
+      "Because God is invisible in himself, theology must know him through his effects, chiefly through man as the image of God.",
+      "Theology's treatment of the end, virtues, laws, grace, incarnation and sacraments belongs to it chiefly because these reveal God's own attributes, such as goodness, justice and mercy, and not only because theology is partly practical.",
+      "Opponents argue that theology is principally practical: most of the Summa is moral, ends and means concern the affections, and Scripture's end is charity."
+    ],
+    "concepts": [
+      "theologia",
+      "subiectum theologiae",
+      "Deus ut principium et finis",
+      "cognitio Dei per effectus",
+      "imago Dei",
+      "theologia speculativa vel practica",
+      "caritas ut finis Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1089-d1e109",
+        "Z4Yt34-d1e1089-d1e280"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1089-d1e280": {
+    "summary": "The core of the chapter. Cano completes the case for a practical theology. Scripture demands works and rebukes idleness. Faith is ordered to charity, not charity to faith. Faith without works is dead. And many texts speak of a 'knowledge of salvation' aimed at good works. He notes that some eminent scholastics, perhaps following Lombard's division into use and enjoyment, held this view. His reply distinguishes the primary end of a doctrine from its secondary end, or the end of the doctrine from the end of the teacher, as wine serves for drinking and for healing. Charity is theology's secondary end. Its primary end is contemplation, since the ultimate end is the clear vision of God, of which faith is the seed. Supporting arguments follow. God is theology's object. Augustine calls wisdom contemplation of eternal things. The very name 'theology' implies contemplation. And theology covers all knowledge of God, so if it were not speculative, no knowledge of God would be. With Aquinas he holds that theology is an impression of divine wisdom and is both speculative and practical, but more speculative, as the rational soul acts chiefly by understanding. He then gives his definition. Theology is the science that teaches what the divine nature is, with its powers and properties. God is its subject. Its primary end is contemplating God, and its final end is the action needed for living well. Book XII deals only with the use of the loci in scholastic disputation, where questions of faith and of morals are handled by the same method. Finally, Cano defends calling theology a 'science' even though its principles are not evident in Aristotle's sense. The Fathers and Scripture call it scientia. What Aristotle wanted from evidence and necessity was certainty and immutability, which theology has through faith, even about contingent things. Disciplines like music and astronomy are called sciences while relying on earlier observations. And a conclusion drawn by reasoning from a premise of faith cannot be faith itself.",
+    "claims": [
+      "Theology's primary end is contemplation, the knowledge of God ordered to the clear vision of God. Charity and right action are its secondary end.",
+      "The end of a doctrine must be distinguished from the end of its teacher, or the primary end from the final end. That a doctrine is ordered to action does not make it practical in kind.",
+      "Theology is both speculative and practical, as an impression of divine wisdom, but more speculative than practical, and it acts only as a way of tending toward perfect knowledge of God.",
+      "Definition: theology is the science that teaches what the divine nature is and what its powers and properties are. God is its subject.",
+      "Questions of faith and questions of morals are handled from the same loci and in much the same form in theological disputation.",
+      "Theology may properly be called a science without evidence of its principles, because Aristotle required evidence and necessity only to secure a firm, unchanging and infallible cognition, which theology has through faith.",
+      "Theology can treat contingent things without losing the status of a science, because as they fall under faith they are known with unchanging certainty.",
+      "A conclusion inferred by reasoning from a premise of faith is not itself an act of faith, which rests directly on authority."
+    ],
+    "concepts": [
+      "finis primarius et secundarius",
+      "finis doctrinae et finis doctoris",
+      "visio Dei",
+      "theologia speculativa",
+      "theologia practica",
+      "scientia",
+      "evidentia",
+      "certitudo",
+      "infallibilitas",
+      "res contingentes",
+      "sapientia",
+      "usus et fruitio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1089-d1e119",
+        "Z4Yt34-d1e1089-d1e772"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1089-d1e772": {
+    "summary": "Cano concludes that theology may be called a science: a firm grasp of what is connected by evident inference to certain and stable principles. He rejects the 'dull' argument that theology's inferences must be merely probable, since otherwise its conclusions would belong to faith. The difference is easy to see. Faith rests immediately on authority, and theology rests immediately on reasoning. Faith and theology are related as the habit of first principles is related to the science of conclusions. So evident inference does not destroy theology but makes it. As in physics, theology mixes certain knowledge with probable opinion, and the theologian must not claim to know what he does not, lest he lose credit even for what is certain. Cano then states a precise rule. If the inference is uncertain, or the non-faith premise is uncertain, the conclusion is opinion, not theology properly speaking. If both premises are of faith, or one is of faith and the other naturally evident, and the inference is known by natural light or by faith, the conclusion belongs to theology. Such a science is related to faith as natural disciplines are related to the habit of first principles.",
+    "claims": [
+      "Faith rests immediately on divine authority, and theology rests immediately on reasoning. They are related as the habit of first principles is to the science of conclusions.",
+      "The evidence and firmness of theological inference do not destroy theology but constitute it.",
+      "Like physics, theology contains probable opinions alongside certain conclusions, and the theologian must distinguish the two so as not to discredit what is certain.",
+      "A conclusion drawn with an uncertain inference, or with an uncertain second premise alongside a premise of faith, is opinion, not theology in the proper sense.",
+      "A conclusion drawn from two premises of faith, or from one premise of faith and one naturally evident premise, through an inference known by natural light or by faith, belongs properly to theology."
+    ],
+    "concepts": [
+      "theologia ut scientia",
+      "fides et theologia",
+      "habitus principiorum",
+      "scientia conclusionum",
+      "conclusio theologica",
+      "opinio",
+      "probabilitas",
+      "consecutio evidens"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1089-d1e280"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1089": {
+    "summary": "Chapter 1 of Book XII lays the foundation for Cano's account of how the theological loci are used in scholastic disputation by defining theology, its subject and its end. Theology, 'reasoning and discourse about God', studies the divine nature, powers and properties, both in themselves and as God is principle and end of creatures. Because God is known through his effects, chiefly through man as his image, theology rightly treats virtues, law, grace, the incarnation and the sacraments, above all because these reveal God's attributes. Cano reports the case for a principally practical theology: the bulk of the Summa, the role of ends and means, Scripture's demand for charity and works. He answers it by distinguishing primary and secondary ends. With Aquinas he holds that theology is both speculative and practical but chiefly speculative, ordered to the vision of God. He then defends calling theology a science in the proper sense despite the obscurity of its principles. What Aristotle's demand for evidence and necessity was meant to secure, namely firm, unchanging and infallible cognition, theology has through faith, even about contingent things. Faith and theology are related as the habit of principles to the science of conclusions. Faith rests on authority, theology on reasoning. A conclusion is properly theological when it follows evidently from two premises of faith, or from one premise of faith and one naturally evident premise. Otherwise it is opinion. The chapter thus sets out the conditions under which arguments from the loci yield theological knowledge.",
+    "claims": [
+      "Theology is the science of the divine nature, its powers and properties, with God as its subject.",
+      "Theology is both speculative and practical but chiefly speculative. Its primary end is contemplating God, and charity and action are its secondary end.",
+      "Theology is properly a science because faith gives it the certainty and immutability that Aristotle's requirement of evidence was meant to secure.",
+      "Faith rests immediately on authority and theology on reasoning, as the habit of principles is related to the science of conclusions.",
+      "A conclusion is properly theological when inferred from premises of faith, or from faith plus natural evidence, through a known inference. Otherwise it is opinion."
+    ],
+    "concepts": [
+      "definitio theologiae",
+      "subiectum theologiae",
+      "finis theologiae",
+      "theologia speculativa vel practica",
+      "theologia ut scientia",
+      "fides et theologia",
+      "conclusio theologica",
+      "certitudo"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1089-d1e109",
+        "Z4Yt34-d1e1089-d1e119",
+        "Z4Yt34-d1e1089-d1e280",
+        "Z4Yt34-d1e1089-d1e772"
+      ]
+    }
+  }
+}

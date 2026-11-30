@@ -1,0 +1,813 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1223-d1e110": {
+    "summary": "The chapter rubric (\"Caput quintum decimum\" in the print): a chapter in which a question is disputed that is natural and also belongs to the faith.",
+    "claims": [],
+    "concepts": [
+      "exemplum disputationis",
+      "quaestio mixta"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e122": {
+    "summary": "Having treated arguments for explaining principles of faith (chapter 11) and confirming theological conclusions (chapter 12), Cano turns to arguments proving natural matters. Natural questions are of two kinds: some provable only by natural arguments, others also confirmed by the authority of faith. In natural reasoning the two do not differ, since arguments for both come from the human disciplines, the last three loci. But the latter, being also of faith, extend further and can be proved from every locus. The question of this chapter is of that kind.",
+    "claims": [
+      "Natural questions are either provable only by natural reason or also confirmed by faith.",
+      "Arguments from natural reason for both kinds come from the human disciplines, the last three loci.",
+      "Natural questions that also belong to faith can be argued from every locus."
+    ],
+    "concepts": [
+      "quaestio naturalis",
+      "quaestio mixta",
+      "loci ratione constantes",
+      "decem loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e110",
+        "Z4Yt34-d1e1123-d1e119",
+        "Z4Yt34-d1e1100-d1e914"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e161": {
+    "summary": "The question: is the human soul immortal, as Pythagoras, Socrates, Plato, Theophrastus, Themistius, Seneca, Cicero and the better philosophers held, or mortal, as Lucretius, Galen, Pliny and Alexander held? Cano defends treating a much-disputed question. Aquinas's arguments on both sides seem complete, but he offered almost no arguments from faith. Henry of Ghent and Scotus say the natural reasons persuade probably but do not demonstrate. Cajetan, unlike himself, wrote that he believes the rational soul incorruptible but does not know it, agreeing in part with Henry and Scotus, whom he had once exploded: in part, because he denied that he himself knew, not that others did. So the question is useful, even necessary.",
+    "claims": [
+      "Philosophers divide on the soul's immortality: Pythagoras, Plato, Cicero and others affirm it, Lucretius, Galen, Pliny and Alexander deny it.",
+      "Aquinas gave abundant natural arguments but almost none from faith.",
+      "Henry of Ghent and Scotus hold that natural arguments for immortality are probable, not demonstrative.",
+      "Cajetan claimed to believe but not to know the soul's incorruptibility, in partial agreement with Henry and Scotus."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "demonstrabilitas",
+      "Henricus Gandavensis",
+      "Scotus",
+      "Caietanus",
+      "Alexander Aphrodisiensis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e122",
+        "Z4Yt34-d1e1223-d1e210"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e210": {
+    "summary": "To set up the controversy precisely, Cano will argue first that the question does not belong to faith at all, and then that it cannot be demonstrated by natural reason.",
+    "claims": [
+      "The opposing case will argue that the soul's immortality is neither of faith nor demonstrable by reason."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "quaestio fidei",
+      "demonstratio naturalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e161",
+        "Z4Yt34-d1e1223-d1e221"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e221": {
+    "summary": "First argument that the question is not of faith: Augustine teaches repeatedly that whether rational souls come by traducianism or are created individually from nothing is not a question of faith. But if the soul were propagated by the power of the seed, it would be generable and so corruptible.",
+    "claims": [
+      "Augustine held that traducianism versus creationism is not a question of faith, and a soul propagated by seed would be corruptible. So immortality would not be of faith."
+    ],
+    "concepts": [
+      "traducianismus",
+      "creatio animarum",
+      "immortalitas animae",
+      "Augustinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e210",
+        "Z4Yt34-d1e1223-d1e1675"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e234": {
+    "summary": "Second argument: the Sadducees thought the soul mortal, yet were not counted heretics, and the faithful people honoured them as religious.",
+    "claims": [
+      "Objection: the Sadducees denied the soul's immortality without being treated as heretics."
+    ],
+    "concepts": [
+      "Sadducaei",
+      "immortalitas animae",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e221",
+        "Z4Yt34-d1e1223-d1e1722"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e243": {
+    "summary": "Third argument: the four scriptural texts most used for immortality can be evaded. (Cano finds even Augustine's claim that the law of Moses is clearer not even probable.) Ecclesiastes 12:7 ('the spirit returns to God who gave it'), as Augustine admits, is weak against traducianists, and so against those who say souls perish with bodies, since Scripture also says 'a spirit that goes and returns not'. Wisdom 2:23 ('God created man incorruptible') may concern man made immortal by grace at the beginning, since 'by the envy of the devil death entered' follows. Matthew 10:28 ('they cannot kill the soul') may concern the soul's spiritual, eternal death ('fear him who can cast into hell'), which is why Aquinas did not use it. Matthew 22:32 ('God of the living') concerns resurrection, not immortality, and the soul could perish with the body and rise with it. So immortality is not a decree of faith.",
+    "claims": [
+      "Objection: Ecclesiastes 12:7, Wisdom 2:23, Matthew 10:28 and Matthew 22:32 can each be read without implying the soul's natural immortality.",
+      "Objection: Matthew 22:32 concerns resurrection, and the soul might perish and rise with the body.",
+      "Aquinas did not use Matthew 10:28 for immortality in the Summa, the Contra gentiles or De anima."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "testimonia Scripturae",
+      "resurrectio",
+      "mors spiritualis",
+      "sensus Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e234",
+        "Z4Yt34-d1e1223-d1e1770"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e328": {
+    "summary": "Arguments that immortality cannot be shown by natural reason. Ambrose and Augustine strained every nerve to prove it and achieved nothing, and we are not greater than they. Scotus, Jandun and Cajetan, men of great talent and learning, examined Aquinas's reasons and pronounced the matter believed, not demonstrated, which is unlikely if the reasons were evident. Aristotle was inconsistent. For incorruption, besides texts cited by Aquinas (Contra gentiles II.79) and Ferrariensis, De generatione animalium II.3 plainly says the human mind comes from outside, not from the seed's power, so it subsists independently of matter. Against it, as Cajetan argues: on his principles Aristotle could not avoid an infinity of souls without falling into Averroes' error or Pythagoras's ravings; De caelo I says whatever is incorruptible was always; Ethics I faults Solon for placing true happiness after death, laments man's brief happiness, requires wealth, and says nothing of the soul after death, which is incredible if he thought it immortal; De anima I posits that if understanding is phantasy or not without phantasy the soul cannot be separated, and III says understanding is not without phantasy; and Gregory of Nyssa, Justin and Theodoret report that Aristotle denied immortality, as did Alexander of Aphrodisias.",
+    "claims": [
+      "Objection: Ambrose and Augustine failed to prove the soul's immortality by reason.",
+      "Objection: Scotus, Jandun and Cajetan judged Aquinas's arguments probable, not demonstrative.",
+      "Aristotle wavered. De generatione animalium II.3 says the mind comes from outside, implying subsistence, but other texts suggest mortality (Cajetan).",
+      "Arguments that Aristotle denied immortality: his principles would imply infinitely many souls, his view that the incorruptible is eternal, his silence on the soul after death in the Ethics, his dependence of understanding on phantasms, and the testimony of Gregory of Nyssa, Justin, Theodoret and Alexander."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "demonstrabilitas",
+      "Aristoteles",
+      "intellectus ab extrinseco",
+      "phantasma",
+      "Scotus",
+      "Iandunus",
+      "Caietanus",
+      "Alexander Aphrodisiensis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e210",
+        "Z4Yt34-d1e1223-d1e445"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e445": {
+    "summary": "Further: immortality is so bound up with God's providence over humans that whoever denies one denies the other, and whoever grants one must grant the other (as chapter 3 said). But providence over human affairs cannot be made evident by human reasons, only by divine oracles ('I thought to know this, it was labour before me, until I entered the sanctuary of God', Psalm 73; 'Blessed is the man whom you instruct, O Lord', Psalm 94).",
+    "claims": [
+      "Objection: immortality stands or falls with God's providence over humans, and providence is known only by revelation, so immortality cannot be demonstrated."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "providentia",
+      "revelatio",
+      "demonstrabilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e328",
+        "Z4Yt34-d1e1112-d1e119",
+        "Z4Yt34-d1e1223-d1e1277"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e475": {
+    "summary": "Further: the right path to immortality is Aristotle's, from the soul's proper operation, since a thing is related to being as to operation. Daily experience shows that our soul understands nothing without a phantasm, so it depends on the body not only to receive intelligible species but to use them and understand. The reply that it depends on the body as object, not as subject, fails. If, as reason and the senses teach, none of our understanding is without the body, the mode does not matter, since either way it follows most probably that a soul outside the body would lie torpid like a dormouse, idle of all work. Intelligible species depend on phantasms in their becoming and their operation. That is why Aristotle wavered and concluded, if anything, that souls perish with bodies, lest they remain idle and useless.",
+    "claims": [
+      "Objection: since the soul understands nothing without phantasms, it depends on the body for its proper operation, so a separated soul would be idle.",
+      "Objection: the reply that the soul depends on the body only as object, not subject, does not remove this dependence."
+    ],
+    "concepts": [
+      "operatio propria",
+      "phantasma",
+      "species intelligibiles",
+      "anima separata",
+      "dependentia ab obiecto et subiecto",
+      "Aristoteles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e445",
+        "Z4Yt34-d1e1223-d1e519",
+        "Z4Yt34-d1e1223-d1e1616"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e519": {
+    "summary": "Confirmation: if the soul subsisted by itself and were immortal, it would need the body not for being, like other forms, but only for operation, since it must beg intelligible species from bodies through the senses. Otherwise an intellect subsisting by itself and free of matter's weight would never bind itself to a body, if it had innate species with which to understand without the body. But species received from the body depend on the body in operating, which is why one who understands must look to phantasms. So the separated soul will not understand through them, and it has no other species, so separated from the body it would lie in sleep and idleness, which is absurd.",
+    "claims": [
+      "Objection: a subsisting soul would need the body only for acquiring species, and since its species depend on phantasms in operating, a separated soul could not understand and would be idle, which is absurd."
+    ],
+    "concepts": [
+      "anima subsistens",
+      "species intelligibiles",
+      "phantasma",
+      "anima separata",
+      "unio animae et corporis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e475",
+        "Z4Yt34-d1e1223-d1e558"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e558": {
+    "summary": "Further: the Sixth Synod (act. 11) teaches that the human soul is immortal not by nature but by grace that restrains it from death, and that souls do not have a properly immortal nature but obtained it by grace. So no natural reason can show immortality, since the soul is mortal by nature. Cano adds Aquinas's twenty-one probable arguments for the soul's corruptibility, which he will not repeat, and declines to imitate Jandun and his like, who offer as arguments for mortality reasons against the soul being essentially the form of the body. Cajetan reported these in De anima III, and would have done better to ignore them.",
+    "claims": [
+      "Objection: the Sixth Synod says that souls are immortal by grace, not by nature, so immortality cannot be shown by natural reason.",
+      "Aquinas listed twenty-one probable arguments for the soul's corruptibility.",
+      "Jandun's arguments against the soul as form of the body are not worth repeating, and Cajetan should have ignored them."
+    ],
+    "concepts": [
+      "immortalitas per gratiam",
+      "concilium sextum",
+      "anima forma corporis",
+      "Iandunus",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e519",
+        "Z4Yt34-d1e1223-d1e758"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e595": {
+    "summary": "Scotus also answers the arguments for immortality acutely. If earlier reasons do not demonstrate and we cannot devise new ones, we must admit that immortality is evident by no certain natural argument. These are the arguments opponents could use. Yet both catholic faith and certain natural reason teach immortality, as the following propositions show. First proposition: that the soul is mortal plainly contradicts catholic faith. Proof texts: Genesis 37, Job 21, Wisdom 2–5, Ecclesiastes 12, 2 Maccabees 12, Matthew 10, John 12, Philippians 1, 1 Corinthians 15 ('if in this life only we hope in Christ we are most miserable'; 'let us eat and drink... be not deceived'), and 2 Corinthians 5. Cano fears criticism for citing unnecessary witnesses in an undoubted matter, especially since those who deny immortality believe neither Christ nor the gospel and despise the Church and the saints. Nor is this conclusion properly theological, to be confirmed by theological arguments. Rather, theology as practical has two primary foundations: that God is man's principle, end and provider, and that souls have perpetual life in which God rewards those who seek him. Unless the faithful hold these fixed, they cannot even approach God to seek means and end. Since a discipline's first principles are presupposed as best-known preconceptions, citing texts was unnecessary, except for the curious who wish Paul had spoken more plainly, like a philosopher wanting Aristotle to restate 'everything is or is not'. Second proposition: the soul is immortal by nature, not by a free gift. Some Arabs said it is mortal by nature but raised immortal with the body at the end, and one might likewise say it would perish with the body if left to nature but is preserved by divine power for reward or punishment.",
+    "claims": [
+      "Scotus answers the arguments for immortality acutely, so the opponents conclude that no certain natural argument shows it.",
+      "First proposition: that the soul is mortal plainly contradicts catholic faith, as many scriptural texts show.",
+      "The soul's immortality and God's providence are the two primary foundations of theology as practical, presupposed like first principles rather than proved theologically.",
+      "Second proposition: the soul is immortal by nature, not by a free gift of grace.",
+      "Some Arabs held the soul naturally mortal but raised immortal, and one might hold it naturally mortal but preserved by divine power. Both views are errors."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "quaestio fidei",
+      "fundamenta theologiae practicae",
+      "Deum esse remuneratorem",
+      "principia prima",
+      "immortalitas naturalis",
+      "Arabes",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e558",
+        "Z4Yt34-d1e1112-d1e119",
+        "Z4Yt34-d1e1089-d1e280"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e758": {
+    "summary": "One holding that view could easily twist Scripture, which says only that the soul remains after death, not that it is immortal by nature, as the body after resurrection will live forever by divine power, not by nature. The Sixth Synod's words seem to say this. Augustine (De Genesi ad litteram X.23) inclines to traducianism, on which the soul is not immortal by nature. Cano used to condemn this view as erroneous rather than heretical, preferring to stop short of the line rather than cross it, and to be thought foolishly ignorant rather than rashly insolent. But on closer examination he would brand it heretical if it were referred to the Apostolic See. First, some philosophers investigated and found the soul's immortality by natural reason, so it is not supernatural or a free gift, since no one can know God's free counsel unless God gives wisdom and sends his Spirit (Wisdom 9:13–17).",
+    "claims": [
+      "The view that the soul is immortal only by divine power could twist Scripture, the Sixth Synod and Augustine's traducianist leanings.",
+      "Cano formerly judged the view erroneous rather than heretical, preferring caution to rashness.",
+      "On reflection, the view that the soul is immortal only by grace deserves the censure of heresy.",
+      "Since philosophers discovered immortality by natural reason, it cannot be a supernatural gift, which could be known only by revelation."
+    ],
+    "concepts": [
+      "immortalitas naturalis",
+      "immortalitas per gratiam",
+      "censura theologica",
+      "haeresis et error",
+      "philosophi",
+      "consilium Dei liberum",
+      "traducianismus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e595",
+        "Z4Yt34-d1e1179-d1e121",
+        "Z4Yt34-d1e1223-d1e815"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e815": {
+    "summary": "Second, the Fifth Lateran Council under Leo X (session 8) defined it heretical to say that the soul is mortal according to the principles of philosophy. Yet if the soul were naturally corruptible, there would be some natural cause of its corruption. The council condemns all who assert that the rational soul is mortal, including those who philosophize rashly that this is true at least according to philosophy, since it is not only per se and essentially the form of the human body but also immortal.",
+    "claims": [
+      "Lateran V (session 8) condemned as heretical the claim that the soul is mortal, even 'according to philosophy'.",
+      "Lateran V defined the rational soul as both essentially the form of the body and immortal, which implies natural immortality."
+    ],
+    "concepts": [
+      "concilium Lateranense V",
+      "immortalitas animae",
+      "duplex veritas",
+      "anima forma corporis",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e758",
+        "Z4Yt34-d1e1223-d1e842"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e842": {
+    "summary": "Third, theologians and all the faithful believe, as received from their forebears, that souls are incorruptible by nature, not by miracle, and this consensus of the Church is the surest argument of catholic dogma, as shown by everyone's horror at anyone who says souls are mortal. Since Augustine's time no one among the faithful has doubted that souls are created from nothing and infused into individual bodies (Lateran's word). If souls are not generated by nature nor educed from matter but come from outside, they subsist by themselves and do not perish with the body. Even Augustine does not dispose of Ecclesiastes 12:7. If the spirit comes from outside, it is not propagated by any natural agent, and what is ungenerated by nature is incorruptible by nature, since natural causes corrupt only what they can generate. Augustine's reading, that God gave the spirit to the first man and in him to all, does not weaken the argument, since what Moses says of the first man in describing natures applies to all. Scripture says 'let the earth bring forth' and 'let the waters produce' for other living things, showing that their generation lies in the power of the elements, though God created the first individuals directly. But for man it distinguishes the body formed from earth and the breath breathed in, showing that the human spirit is not in the potency of matter but created and infused by God alone. And 'returns to God who gave it' shows that the spirit remains, explaining 'man shall go to his eternal home', just as 'the dust returns to the earth' expresses the body's nature. Augustine's 'a spirit that goes and returns not' supports Cano: it goes from the body and does not return. Also, the fools of Wisdom 2 thought the soul mortal by nature, not by miracle, and the Wise Man opposes and rebukes them, so he holds souls immortal by nature.",
+    "claims": [
+      "The consensus of theologians and all the faithful that souls are naturally, not miraculously, incorruptible is a sure mark of catholic dogma.",
+      "Since Augustine, the faithful hold that souls are created from nothing and infused. What comes from outside and is not educed from matter subsists by itself and does not perish with the body.",
+      "Natural causes corrupt only what they can generate. A soul not naturally generated is naturally incorruptible.",
+      "Genesis distinguishes the generation of other living things from the elements from God's breathing the human spirit, showing that the human soul is not in the potency of matter.",
+      "Ecclesiastes 12:7 expresses the spirit's natural survival as 'the dust returns to earth' expresses the body's nature.",
+      "Wisdom 2 rebukes those who held the soul naturally mortal, so Scripture teaches natural immortality."
+    ],
+    "concepts": [
+      "consensus fidelium",
+      "creatio animarum",
+      "anima ab extrinseco",
+      "anima subsistens",
+      "corruptio et generatio",
+      "exegesis Gen 2:7",
+      "exegesis Eccl 12:7",
+      "immortalitas naturalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e815",
+        "Z4Yt34-d1e1134-d1e146",
+        "Z4Yt34-d1e1223-d1e1007"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1007": {
+    "summary": "Third proposition: it is erroneous, not to say heretical, to assert that the soul's immortality cannot be demonstrated by natural reason. If the soul has an incorruptible nature, there is some demonstrative reason for it, a priori or a posteriori, since every proposition necessary by the nature of the thing and the connection of terms can be shown from an effect, property, definition or cause of the subject. Someone may object that the squaring of the circle is demonstrable but no demonstration has been found, so Scotus and Jandun may hold that immortality can be shown but has not been.",
+    "claims": [
+      "Third proposition: it is erroneous, if not heretical, to claim that the soul's immortality cannot be demonstrated by natural reason.",
+      "Every proposition necessary by the nature of the thing can be demonstrated from effect, property, definition or cause.",
+      "Objection: something may be demonstrable without a demonstration having been found, like the squaring of the circle."
+    ],
+    "concepts": [
+      "demonstrabilitas",
+      "propositio per se necessaria",
+      "demonstratio a priori et a posteriori",
+      "quadratura circuli",
+      "Scotus",
+      "Iandunus",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e842",
+        "Z4Yt34-d1e1223-d1e1033"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1033": {
+    "summary": "Fourth proposition: it is dangerous and rash, to say no more, to affirm that no argument so far found truly demonstrates the soul's immortality. An argument from a thing's proper operation, or from a power that necessarily and naturally follows its substance, truly shows what the thing's nature and substance are. Theologians argue for incorruption from the proper operation and the proper power (the paragraph breaks off and continues in the next).",
+    "claims": [
+      "Fourth proposition: it is dangerous and rash to say that no argument found so far demonstrates the soul's immortality.",
+      "An argument from a thing's proper operation or proper power truly shows its nature."
+    ],
+    "concepts": [
+      "demonstratio ex operatione propria",
+      "potentia propria",
+      "immortalitas animae",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1007",
+        "Z4Yt34-d1e1223-d1e1051"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1051": {
+    "summary": "Completing the previous sentence: theologians argue for the soul's incorruption from its proper operation and proper power, namely understanding and the intellect.",
+    "claims": [
+      "Theologians argue for the soul's incorruption from the act of understanding and the power of intellect."
+    ],
+    "concepts": [
+      "intellectio",
+      "intellectus",
+      "immortalitas animae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1033",
+        "Z4Yt34-d1e1223-d1e1058"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1058": {
+    "summary": "So those syllogisms are true demonstrations. To one who says they are demonstrations in themselves but not to us, Cano replies that measuring others by one's own talent is insolent, like saying honey is sweet by nature but never sweet to anyone because not to you. Aquinas says that it can be manifestly shown that the human soul is not corrupted with the body, and that the intellectual soul must be incorporeal, subsisting and incorruptible, while Scotus says the reasons are not evident and necessary. Chrysostom says those philosophers who doubt immortality doubt whether it is day at noon. Should we think such holy and modest men claimed evidence they lacked? Augustine says some philosophers found immortality by natural reason, though few and with difficulty. Moreover, God does not fail in necessities for ordering life rightly by nature, and one can hardly live justly without believing in God and in immortality. Atheists and those who thought the soul died with the body generally lived most depraved lives, as Wisdom 2 shows ('let us enjoy the good things that are'), as Augustine says (he would have given Epicurus the palm had he not believed in the soul's life after death, Confessions VI), as Psalm 14 shows ('there is no God... they are corrupt'), and as Justin says to Trypho. So divine providence gave nature's leaders and teachers not conjectures but certain reason in the necessary rule of life. If animals have fixed natural instincts for their good, why deny certain preconceptions to the minds of those whom nature's author made teachers of others? Hence even barbarian nations agreed with the wise that the wicked are punished and souls immortal. Which reasons, then, are necessary and evident though they seemed probable to Scotus and Cajetan? Aristotle says it is foolish to demand equal certainty in all things: less in natural sciences than in mathematics, less in moral than in natural. Yet all are called sciences, and syllogisms in natural and moral philosophy produce knowledge and are true demonstrations, though with less necessity and evidence. The first demonstrative reason, following Chrysostom: whoever says the soul is mortal must deny that God is provider and judge of human affairs. If the just die wronged and the wicked prosperous, with no reward or punishment after death, there is no piety in heaven and no justice (as in chapter 3).",
+    "claims": [
+      "Arguments for the soul's incorruption from its proper operation and power are true demonstrations.",
+      "Claiming that these demonstrations are not evident 'to us' wrongly measures everyone by one's own understanding.",
+      "Aquinas, Chrysostom and Augustine hold that the soul's immortality is evident or discoverable by natural reason.",
+      "God does not fail in what is necessary for right living, and right living hardly survives without belief in God and immortality, so providence has given humans certain knowledge of these truths.",
+      "Atheism and belief in the soul's mortality lead to moral depravity (Wisdom 2, Augustine, Psalm 14, Justin).",
+      "Demonstrations in natural and moral philosophy are true demonstrations though less evident than in mathematics (Aristotle).",
+      "First demonstration: denying immortality entails denying God's providence and justice over human affairs (Chrysostom)."
+    ],
+    "concepts": [
+      "demonstratio",
+      "gradus certitudinis",
+      "scientia naturalis et moralis",
+      "providentia",
+      "iustitia divina",
+      "praenotiones naturales",
+      "consensus gentium",
+      "mores et immortalitas",
+      "Scotus",
+      "Caietanus",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1051",
+        "Z4Yt34-d1e1112-d1e119",
+        "Z4Yt34-d1e1223-d1e1277"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1277": {
+    "summary": "Scotus replies that this argument is weaker than the others, since it is not known by natural reason that there is one ruler of men who rewards and punishes by justice. This could be confirmed in two ways. The Wise Man, using this argument, called ignorance of it ignorance of 'the mysteries of God' ('they knew not the mysteries of God, nor hoped for the wages of justice, nor esteemed the honour of holy souls', Wisdom 2:22), so if he counts providence and immortality among God's mysteries, we should not count them evident. And Justin says that the pagan philosophers argued about God and nature not by demonstrative science but by probable reasoning. Besides, Aquinas omitted this argument everywhere, which he would not have done if it were certain.",
+    "claims": [
+      "Scotus holds that the argument from providence is weak, since a just ruler who rewards and punishes is not known by natural reason.",
+      "Support for Scotus: Wisdom 2:22 counts these among God's 'mysteries', Justin says pagan philosophers reasoned only probably, and Aquinas never uses this argument."
+    ],
+    "concepts": [
+      "providentia",
+      "Scotus",
+      "mysteria Dei",
+      "Iustinus",
+      "demonstrabilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1058",
+        "Z4Yt34-d1e1223-d1e1330",
+        "Z4Yt34-d1e1223-d1e1479"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1330": {
+    "summary": "None of this moves Cano from Chrysostom's view, who took it as plain that only someone who said in his heart 'there is no God' would deny that God governs and judges men. Since providence was demonstrated earlier and will be again more carefully, it suffices to show that the argument for immortality leads to this: God's providence and justice over humans cannot stand unless the soul is incorruptible. Scotus's other escape is ridiculous: granting that God repays merits, the wicked's punishment is the very baseness of guilt and the torment of conscience.",
+    "claims": [
+      "Following Chrysostom, only one who denies God in his heart denies God's governance and judgment of humans.",
+      "The argument shows that God's providence and justice cannot stand without the soul's immortality.",
+      "Scotus's suggestion that guilt and remorse are sufficient punishment is ridiculous."
+    ],
+    "concepts": [
+      "providentia",
+      "iustitia divina",
+      "Chrysostomus",
+      "Scotus",
+      "conscientia",
+      "immortalitas animae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1277",
+        "Z4Yt34-d1e1223-d1e1374"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1374": {
+    "summary": "Scotus continues: virtue's own fruit, in which the good delight, is an ample reward, and he cites Augustine's famous 'every disordered mind is its own punishment', and could have cited Paul's 'receiving in themselves the recompense of their error' (Romans 1:27). But he does not see what snares he falls into. First he must untie Paul's knot: 'if in this life only we hope in Christ, we are of all men most miserable' (1 Corinthians 15:19).",
+    "claims": [
+      "Scotus argues that virtue is its own reward and vice its own punishment (Augustine, Romans 1:27).",
+      "Scotus's view founders on 1 Corinthians 15:19: if hope were for this life only, Christians would be most miserable."
+    ],
+    "concepts": [
+      "virtus praemium sui",
+      "poena intrinseca",
+      "Scotus",
+      "1 Cor 15:19",
+      "immortalitas animae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1330",
+        "Z4Yt34-d1e1223-d1e1398"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1398": {
+    "summary": "The prophet (Psalm 73) thought the question could be settled only by looking to the last things awaiting the good and the wicked, while present goods and evils only entangle it ('my feet were almost moved... I saw the peace of sinners... until I understood their last end'), and Jeremiah and Habakkuk answered likewise. Also, we make God very stingy if he counts as reward only the equanimity or joy with which his own served him. That reward takes away hope of any future good, which alone, as Cicero says, consoles man in misery. Imagine a commonwealth where the worst citizens fear no punishment and the best have no hope of reward: with no spur for the good and no bridle for the wicked, it could not even exist, and you would judge its founder most foolish. How then attribute to God the governance of a commonwealth no wise man would accept? So immortality is demonstrated by a reason so evident and necessary that it cannot be refuted, unless God is made improvident and careless of human affairs or the foolish founder of a city with no fear of punishment and no hope of reward.",
+    "claims": [
+      "Psalm 73, Jeremiah and Habakkuk resolve the problem of the prospering wicked only by appeal to the last things.",
+      "Making virtue's satisfaction the only reward removes hope of future good, which alone consoles in misery.",
+      "A commonwealth without future reward and punishment could not exist. Attributing such governance to God makes him foolish or negligent.",
+      "So the soul's immortality is demonstrated by an irrefutable argument from God's providence and justice."
+    ],
+    "concepts": [
+      "providentia",
+      "iustitia divina",
+      "novissima",
+      "spes",
+      "respublica",
+      "praemium et poena",
+      "demonstratio",
+      "immortalitas animae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1374",
+        "Z4Yt34-d1e1223-d1e1479"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1479": {
+    "summary": "Replies to the objections and further demonstrations. Wisdom 2 does not place immortality among God's mysteries. The mysteries are that the wicked prosper, oppress the poor and spare not the widow, while God is silent and treats the good harshly and the wicked gently, which reason hardly grasps. Moreover, some natural things are plain and others hidden, mysteries of nature, and immortality is among the latter, found by few and with difficulty, but found. Justin's words are largely true, but denying philosophers all demonstrations is absurd and contrary to Paul (see the seventh objection). Aquinas does not use such arguments, though they are clear, to avoid passing from one genus to another, a fault in demonstration according to Aristotle, since this argument jumps from providence and justice to the soul's incorruption. Second demonstration, refutable by the perverse but not by the well-taught (given last under the fourth proposition), confirmed by Cicero: as God's existence is proved by the consent of all nations, so the soul's survival is agreed among all peoples, attested by funeral rites, which they would not give to bodies unless they believed souls sacred and divine, which is why they thought it wrong to charge for burial and denied such honours to beasts. The Wise Man touches both reasons: 'nor hoped for the wages of justice' and 'nor esteemed the honour of holy souls'. Whoever thinks men and beasts perish alike deserves an ass's burial. The third demonstration Scripture indicates in 'God created man incorruptible and made him to the image of his likeness' (Wisdom 2:23). Man is made to God's image by his intellectual nature, so incorruption belongs to him by his intellect, and the mind by which he understands and resembles God must be incorruptible. Since this reason comes from man's own nature and proper principles, it must be explained more carefully, as Aquinas did, seeing that it is the sure path to immortality.",
+    "claims": [
+      "Wisdom 2's 'mysteries of God' concern the prosperity of the wicked and God's silence, not the soul's immortality.",
+      "Immortality is among the hidden truths of nature, discovered by few and with difficulty but truly discoverable.",
+      "Aquinas avoids the argument from providence not because it is weak but because it passes from one genus to another.",
+      "Second demonstration: the universal consent of nations, attested by funeral rites, shows belief in the soul's survival (Cicero).",
+      "Third and principal demonstration: man is in God's image by his intellect, so the intellectual soul must be incorruptible (Wisdom 2:23). It proceeds from man's proper nature, as Aquinas saw."
+    ],
+    "concepts": [
+      "mysteria Dei",
+      "mysteria naturae",
+      "transitus de genere in genus",
+      "consensus gentium",
+      "ritus funebres",
+      "imago Dei",
+      "intellectus",
+      "immortalitas animae",
+      "auctoritas Thomae",
+      "Cicero"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1398",
+        "Z4Yt34-d1e1223-d1e1277",
+        "Z4Yt34-d1e1223-d1e1616"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1616": {
+    "summary": "The first foundation of this demonstration: every intellectual form subsists, that is, its being does not depend on matter. Aquinas shows this (Contra gentiles II.51): the intellect needs no sustaining body, since understanding is neither received in a body nor done through a body. To the objection that it needs the body not as subject but as object, Cano gives two replies. An animal would not be self-subsistent, since it needs external objects for its operation. And what belongs to a thing accidentally does not change judgment of its nature, as with a stone held up. Since the intellectual soul is not sustained by the body by the nature of its proper operation, it does not depend on the body per se, since an act can depend per se on a body only as on the matter and subject in which it is received (Aquinas, De anima q.14; Contra gentiles II.55, 79). If understanding were received in a body, the intellect would not perceive all things indiscriminately and would know only singulars, not universals. If these arguments are not evident to you, do not measure others by yourself or demand mathematical evidence here. Now to the objections.",
+    "claims": [
+      "Every intellectual form subsists, its being not dependent on matter, because understanding is neither received in nor performed through a body (Aquinas, Contra gentiles II.51).",
+      "Dependence on the body as object does not compromise subsistence, as animals depend on external objects without ceasing to subsist.",
+      "An act depends per se on a body only as on the subject in which it is received.",
+      "If understanding were received in a bodily organ, it could not know all things or know universals.",
+      "One should not demand mathematical evidence in natural philosophy."
+    ],
+    "concepts": [
+      "forma intellectualis subsistens",
+      "intellectio non in organo",
+      "dependentia ab obiecto et subiecto",
+      "cognitio universalis",
+      "immortalitas animae",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1479",
+        "Z4Yt34-d1e1223-d1e475"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1675": {
+    "summary": "Reply to the first objection (Augustine on traducianism). A question of faith can be understood in itself or relative to us. In itself, a question of faith is what God revealed to the Church, even if many are ignorant of it, such as the Spirit's procession from Father and Son, or the immediate vision of God by saints' souls after death, on which one could once hold different views without danger to faith, since the Church had not plainly defined them. So relative to us, such questions were not always treated as of faith, and learned men held views contrary to the truth without harm to faith, as Augustine said that traducianism is not a question of faith. But since then, by the consensus of theologians and all the faithful, it is settled that the soul exists by creation, not generation, so the question belongs to faith. And even if that was once disputed, immortality has never been called into doubt by catholics.",
+    "claims": [
+      "A question can be of faith in itself (revealed to the Church) without being recognized as such relative to us, until the Church defines it.",
+      "Traducianism was once an open question, as Augustine said, but the consensus of theologians and the faithful has since settled creationism as of faith.",
+      "Unlike the origin of the soul, its immortality has never been doubted by catholics."
+    ],
+    "concepts": [
+      "quaestio fidei in se et quoad nos",
+      "definitio ecclesiae",
+      "traducianismus",
+      "creatio animarum",
+      "consensus fidelium",
+      "immortalitas animae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e221",
+        "Z4Yt34-d1e1223-d1e842",
+        "Z4Yt34-d1e1134-d1e146"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1722": {
+    "summary": "Reply to the second objection (the Sadducees). Today many in Germany publicly profess manifest heresies not only under unbelieving princes, as the Romans then were, but under a catholic emperor. So much depends on having princes who are faithful and both willing and able to restrain heretics' insolence. Where there are factions, the worst men are tolerated, even sought, fostered and embraced by party favour. Since the Jewish commonwealth was in that state, it is no wonder that a carnal people tolerated the factious Sadducees, who served the flesh so much that they denied all spirit. As pagans wanted gods like themselves, adulterers and robbers, a corrupt people wants religious leaders who are not bound but free, not servants of the spirit but slaves of the flesh.",
+    "claims": [
+      "The Sadducees' toleration reflects factional politics and a corrupt people, not the orthodoxy of their view, as heresies are now tolerated in Germany under a catholic emperor.",
+      "Restraining heresy depends on faithful princes willing and able to coerce heretics."
+    ],
+    "concepts": [
+      "Sadducaei",
+      "tolerantia haereticorum",
+      "principes et haeresis",
+      "Germania",
+      "factiones"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e234",
+        "Z4Yt34-d1e1223-d1e1770"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1770": {
+    "summary": "Reply to the third objection (the four texts). Ecclesiastes 12:7 has been shown to prove immortality most certainly. The force of Wisdom 2:23 was just explained. Matthew 10:28 admits no evasion: if men can kill the body but not the soul, souls do not perish with bodies, and if God sends souls to hell, they do not die with the body. As for Matthew 22:32, Cajetan says it proves immortality absolutely, by which Christ defeated the Sadducees, who denied resurrection because they believed the soul died with the body. By synecdoche Scripture uses the names Abraham, Isaac and Jacob for their souls. Ambrogio Catarino reproaches him without cause, as often, really attacking Theophylact and Jerome, from whom Cajetan took the view. Aquinas's exposition (without figure) is better, Cano grants, and Chrysostom, Theophylact and Ambrose read it the same way. How was Abraham alive then? Chrysostom: as Adam was dead once sentence was passed after eating the forbidden fruit, so Abraham was alive by the most certain promise of resurrection. The Church likewise says 'the King to whom all live, and for whom our bodies do not perish'.",
+    "claims": [
+      "Ecclesiastes 12:7 and Wisdom 2:23 prove the soul's immortality, as shown earlier.",
+      "Matthew 10:28 admits no evasion: men can kill the body but not the soul, so the soul does not perish with the body.",
+      "Matthew 22:32 proves immortality, whether by synecdoche, with Cajetan, Jerome and Theophylact against Catarino, or without figure, with Aquinas, Chrysostom and Ambrose, by the promise of resurrection."
+    ],
+    "concepts": [
+      "testimonia Scripturae",
+      "exegesis Mt 10:28",
+      "exegesis Mt 22:32",
+      "synecdoche",
+      "Sadducaei",
+      "Caietanus",
+      "Catharinus",
+      "immortalitas animae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e243",
+        "Z4Yt34-d1e1223-d1e842",
+        "Z4Yt34-d1e1223-d1e1479"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1835": {
+    "summary": "Reply to the fourth objection (Ambrose and Augustine failed). As Book VII said, the ancient saints cultivated divine letters more than human disciplines, so in very obscure natural matters they were content with ordinary reasoning and did not seek better. Demonstrations of natural conclusions must be sought from philosophers, above all from Aquinas, in Cano's judgment a perfect philosopher, whose admirable nature, perfected by grace, achieved almost miraculously everything human genius could, especially in the Contra gentiles.",
+    "claims": [
+      "The Fathers' failure to demonstrate immortality reflects their focus on Scripture rather than philosophy, not the question's indemonstrability.",
+      "Demonstrations of natural conclusions are to be sought from philosophers, above all from Aquinas, especially in the Contra gentiles."
+    ],
+    "concepts": [
+      "patres et philosophia",
+      "auctoritas philosophorum",
+      "auctoritas Thomae",
+      "Summa contra gentiles",
+      "loci philosophiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1770",
+        "Z4Yt34-d1e1223-d1e328"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223-d1e1861": {
+    "summary": "Reply to the fifth objection (Scotus, Jandun and Cajetan found the reasons only probable). Scotus and Jandun (Cajetan is treated later) seem to have sought mathematical demonstrations. Had they been willing to be wise with sobriety and weigh the nature of the subject, they would have understood that the reasons for the soul's incorruption do not merely persuade but convince, if not the perverse and recalcitrant, then the docile and those well trained in the laws of the discipline. The transcription ends here, without the promised treatment of Cajetan and the remaining replies.",
+    "claims": [
+      "Scotus and Jandun wrongly demanded mathematical demonstration in a natural question.",
+      "The arguments for the soul's incorruption convince docile and well-trained minds, though not the perverse."
+    ],
+    "concepts": [
+      "demonstratio",
+      "gradus certitudinis",
+      "Scotus",
+      "Iandunus",
+      "immortalitas animae",
+      "docilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1223-d1e1835",
+        "Z4Yt34-d1e1223-d1e1058"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1223": {
+    "summary": "Chapter 13 of Book XII is Cano's third worked example, a mixed question that is both natural and of faith: whether the human soul is immortal. Such questions can be argued from all ten loci, though their natural proofs come from the human disciplines. He first builds the strongest opposing case: that immortality is not of faith (Augustine's openness on traducianism, the tolerated Sadducees, evasive readings of the four standard proof-texts) and not naturally demonstrable (the Fathers' failure; Scotus, Jandun and Cajetan's verdict; Aristotle's wavering; dependence on phantasms implying an idle separated soul; immortality's link to a providence known only by revelation; the Sixth Synod's 'immortal by grace'). Then he lays down four propositions. (1) That the soul is mortal plainly contradicts faith, though immortality, like providence, is a presupposed foundation of practical theology rather than a theological conclusion. (2) The soul is immortal by nature, not by grace. Denying this deserves the censure of heresy, by Lateran V, by the consensus of the faithful, and by creationism and Genesis 2:7, since what is not generated naturally is not corrupted naturally. (3) It is erroneous, if not heretical, to say immortality cannot be demonstrated. (4) It is rash to say no demonstration has yet been found. Natural and moral demonstrations need not have mathematical evidence. He gives three demonstrations: from God's providence and justice (Chrysostom, against Scotus's 'virtue is its own reward'), from the consent of nations and funeral rites (Cicero), and principally from the intellect's subsistence as God's image (Aquinas). He answers the objections, including a remark on princes' duty to restrain heresy in Germany and the defence of Aquinas as the perfect philosopher. The transcription breaks off while replying to Scotus and Jandun.",
+    "claims": [
+      "The soul's immortality is a mixed question, both natural and of faith, and can be argued from all the loci.",
+      "That the soul is mortal contradicts catholic faith, and that it is immortal only by grace deserves the censure of heresy (Lateran V, consensus of the faithful).",
+      "The soul's immortality can be demonstrated by natural reason, and existing arguments are true demonstrations, though not mathematical.",
+      "Demonstrations: denying immortality destroys God's providence and justice; nations universally believe in survival; the intellectual soul, as God's image, subsists independently of matter and is therefore incorruptible.",
+      "Scotus, Jandun and Cajetan erred by demanding mathematical certainty in a natural question."
+    ],
+    "concepts": [
+      "immortalitas animae",
+      "quaestio mixta",
+      "exemplum disputationis",
+      "demonstrabilitas",
+      "immortalitas naturalis",
+      "concilium Lateranense V",
+      "providentia",
+      "consensus gentium",
+      "intellectus subsistens",
+      "imago Dei",
+      "Scotus",
+      "Caietanus",
+      "auctoritas Thomae",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1223-d1e110",
+        "Z4Yt34-d1e1223-d1e122",
+        "Z4Yt34-d1e1223-d1e161",
+        "Z4Yt34-d1e1223-d1e210",
+        "Z4Yt34-d1e1223-d1e221",
+        "Z4Yt34-d1e1223-d1e234",
+        "Z4Yt34-d1e1223-d1e243",
+        "Z4Yt34-d1e1223-d1e328",
+        "Z4Yt34-d1e1223-d1e445",
+        "Z4Yt34-d1e1223-d1e475",
+        "Z4Yt34-d1e1223-d1e519",
+        "Z4Yt34-d1e1223-d1e558",
+        "Z4Yt34-d1e1223-d1e595",
+        "Z4Yt34-d1e1223-d1e758",
+        "Z4Yt34-d1e1223-d1e815",
+        "Z4Yt34-d1e1223-d1e842",
+        "Z4Yt34-d1e1223-d1e1007",
+        "Z4Yt34-d1e1223-d1e1033",
+        "Z4Yt34-d1e1223-d1e1051",
+        "Z4Yt34-d1e1223-d1e1058",
+        "Z4Yt34-d1e1223-d1e1277",
+        "Z4Yt34-d1e1223-d1e1330",
+        "Z4Yt34-d1e1223-d1e1374",
+        "Z4Yt34-d1e1223-d1e1398",
+        "Z4Yt34-d1e1223-d1e1479",
+        "Z4Yt34-d1e1223-d1e1616",
+        "Z4Yt34-d1e1223-d1e1675",
+        "Z4Yt34-d1e1223-d1e1722",
+        "Z4Yt34-d1e1223-d1e1770",
+        "Z4Yt34-d1e1223-d1e1835",
+        "Z4Yt34-d1e1223-d1e1861"
+      ]
+    }
+  }
+}

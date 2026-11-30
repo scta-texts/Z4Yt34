@@ -1,0 +1,978 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-12T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "0a775debd712f3b69290710e6ef6fd59d5dae8e7",
+    "generation_method": "hierarchical"
+  },
+  "Z4Yt34-d1e1212-d1e109": {
+    "summary": "The chapter rubric: \"Second example, where a conclusion of theology is called into question\" (\"Caput quartum decimum\" in the print).",
+    "claims": [],
+    "concepts": [
+      "exemplum disputationis",
+      "conclusio theologica in quaestionem vocata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e121"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e121": {
+    "summary": "An opening fragment broken off by the paragraph division: although Lutheran malice forced Cano in each previous book to dispute some principle of theology (continued in the next paragraph).",
+    "claims": [],
+    "concepts": [
+      "principium theologiae",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e128"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e128": {
+    "summary": "Cano notes that earlier books, and especially the previous chapter, gave examples of questions about theological principles that arise outside the natural order of the discipline. The previous chapter was no mere exercise but the real contest he fought at the Council of Trent before the world, where he lit a great light for the fathers. He was bolder than other scholastics, who report heretics' arguments plainly, whereas he amplified and adorned their arguments, even sharpening and supplying their weapons, since truth overcomes falsehood however adorned. To keep the volume short, the remaining examples will be briefer, giving only the main arguments on each side. The second question: did Christ's soul see God clearly from the first instant of its creation? The arguments on both sides seem so probable that neither appears firmly established. Bucer denies that Christ's soul was perfect from the beginning, Erasmus doubts it, and the theologians hardly prove it. The deniers' first argument: Christ had faith ('faithfulness shall be the girdle of his loins', Isaiah 11:5), and faith is of things not seen, so he did not see God.",
+    "claims": [
+      "The preceding chapter's disputation on the Mass reflects the real contest Cano fought at the Council of Trent.",
+      "Cano deliberately strengthened the heretics' arguments, confident that truth overcomes even well-armed falsehood.",
+      "The second worked example concerns a theological conclusion: whether Christ's soul saw God clearly from the first instant of its creation.",
+      "Bucer denies and Erasmus doubts that Christ's soul was perfect from the beginning, and theologians hardly prove it.",
+      "Objection: Christ had faith (Isaiah 11:5), and faith excludes vision."
+    ],
+    "concepts": [
+      "exemplum disputationis",
+      "concilium Tridentinum",
+      "visio beatifica animae Christi",
+      "fides Christi",
+      "Bucerus",
+      "critica Erasmi",
+      "methodus scholastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e121",
+        "Z4Yt34-d1e1201-d1e119",
+        "Z4Yt34-d1e1134-d1e1130"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e202": {
+    "summary": "Second objection: Christ had hope ('my hope from my mother's breasts', Psalm 22:9), and one does not hope for what one sees.",
+    "claims": [
+      "Objection: Christ had hope (Psalm 22:9), which excludes vision."
+    ],
+    "concepts": [
+      "spes Christi",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e128",
+        "Z4Yt34-d1e1212-d1e1553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e212": {
+    "summary": "Third objection: Christ feared (Mark 14:33), and fear, according to Aristotle's Rhetoric II, concerns a future and uncertain evil, so he did not see God clearly, in whom nothing is known as future or uncertain.",
+    "claims": [
+      "Objection: Christ's fear of a future, uncertain evil is incompatible with the clear vision of God."
+    ],
+    "concepts": [
+      "timor Christi",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e202",
+        "Z4Yt34-d1e1212-d1e1566"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e223": {
+    "summary": "Fourth objection: Christ grew in grace before God and men (Luke 2:52), but the blessed cannot grow in grace. Also, beatific vision involves no succession in what is known, yet God showed Christ's soul some things and reserved others ('greater works than these will he show him', John 5:20), and 'of that day no one knows, not even the Son' (Mark 13:32).",
+    "claims": [
+      "Objection: Christ's growth in grace (Luke 2:52) is incompatible with beatitude.",
+      "Objection: God's progressive revelation to Christ (John 5:20) and Christ's ignorance of the day of judgment (Mark 13:32) are incompatible with beatific knowledge."
+    ],
+    "concepts": [
+      "profectus Christi",
+      "scientia Christi",
+      "ignorantia diei iudicii",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e212",
+        "Z4Yt34-d1e1212-d1e1566",
+        "Z4Yt34-d1e1212-d1e1625"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e245": {
+    "summary": "Fifth objection: it is better to attain glory through worthy deeds than without merit, so Christ received his soul's happiness as a reward of virtue and not at the first instant, since one cannot simultaneously merit beatitude and possess it unless one is at once on the way and at its end. Supporting texts: 'because his soul laboured, he shall see and be filled' (Isaiah 53:11); 'we shall be filled when his glory appears'; 'you loved justice... therefore God anointed you with the oil of gladness' (Psalm 45:7).",
+    "claims": [
+      "Objection: glory earned by merit is better than glory without merit, so Christ must have merited his soul's beatitude rather than possessed it from the start.",
+      "Objection: one cannot merit beatitude while already possessing it, unless one is simultaneously wayfarer and comprehensor."
+    ],
+    "concepts": [
+      "meritum Christi",
+      "gloria animae Christi",
+      "viator et comprehensor",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e223",
+        "Z4Yt34-d1e1212-d1e1838"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e276": {
+    "summary": "More objections from Scripture. After 'my flesh shall rest in hope... you will not leave my soul in hell', Christ says 'you will fill me with joy with your countenance' (Psalm 16), so before death he was not filled with the joy of God's face. 'Worthy is the lamb that was slain to receive divinity and wisdom' (Revelation 5:12). 'Behold your saviour comes; his reward is with him and his work before him' (Isaiah 62:11), so he merited his soul's glory. The author of salvation was to be 'perfected through suffering' (Hebrews 2:10). Last, supreme joy and supreme sorrow cannot coexist, yet Christ was supremely sorrowful ('my soul is sorrowful unto death'; 'my soul is filled with evils'), so he did not see God, unless contraries coexisted in the same subject. Cano notes that these are the chief arguments from the loci against the true theological conclusion. He will not depart from the decree of the schools: all theologians define that Christ saw God's essence from the instant of conception. This would be firm on the theologians' authority alone (Book VIII), but it can also be demonstrated.",
+    "claims": [
+      "Objections from Psalm 16, Revelation 5:12, Isaiah 62:11 and Hebrews 2:10 suggest that Christ attained the joy of God's face and his glory only through his passion.",
+      "Objection: Christ's supreme sorrow in the passion cannot coexist with the supreme joy of the beatific vision.",
+      "All theologians define that Christ's soul saw the divine essence from the instant of conception.",
+      "The scholastic theologians' unanimous authority suffices to establish this conclusion firmly (Book VIII), though it can also be demonstrated."
+    ],
+    "concepts": [
+      "visio beatifica animae Christi",
+      "gaudium et tristitia",
+      "consummatio per passionem",
+      "consensus scholasticorum",
+      "auctoritas theologorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e245",
+        "Z4Yt34-d1e1134-d1e1130",
+        "Z4Yt34-d1e1212-d1e363"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e363": {
+    "summary": "First proof, from John 1:14, 'we saw his glory, glory as of the only-begotten of the Father'. As Aquinas notes, the glory of Christ's soul derives from the personal union. A soul most closely joined to God must be perfect in every respect, and a soul united to the Word yet not glorified would be imperfect, since a mind lacking happiness lacks great perfection. Seeing 'through a glass darkly' belongs to the imperfect, the child, according to 1 Corinthians 13. Since Christ was a perfect man from the womb, not thinking as a child, he saw God face to face from the womb ('a woman shall compass a man', Jeremiah 31:22). Whoever receives a thing's being receives its proper operation, as what is made fiery heats. God's proper act is seeing himself, so the soul having divine being in its own way had that act. The union of Christ's soul with the Word is greater than that of the blessed, which yields clarity to see God. And, with Aquinas, the nearer a recipient is to the source, the more fully it receives, and Christ's mind is nearer the source of the light of glory than any angel.",
+    "claims": [
+      "The glory of Christ's soul derives from the hypostatic union (John 1:14, Aquinas).",
+      "A soul united to the Word must be perfect in every respect, and lacking beatitude would be a great imperfection.",
+      "Seeing God 'through a glass darkly' belongs to the imperfect state. Since Christ was a perfect man from the womb, he saw God face to face from the womb.",
+      "Whoever receives a thing's being receives its proper operation. Christ's soul, sharing divine being, shared in its way God's proper act of seeing himself.",
+      "Christ's soul, being nearer than any angel to the source of the light of glory, receives it more fully (Aquinas)."
+    ],
+    "concepts": [
+      "unio hypostatica",
+      "gloria animae Christi",
+      "perfectio animae Christi",
+      "visio facie ad faciem",
+      "esse et operatio",
+      "lumen gloriae",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e276",
+        "Z4Yt34-d1e1212-d1e459"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e459": {
+    "summary": "More arguments from Aquinas. Glory arises in the soul from the divinity being present to the intellect, as light in the air from the sun's presence ('the glory of God entered by the east gate, and the earth shone', Ezekiel 43). Since the light itself was not only present to Christ's soul but joined to it in one personal being, glorious clarity followed as splendour follows the sun. Also, intellectual nature reaches God by knowledge and love. Christ's soul was nearest to God, so its knowledge and love reached God most closely. A wayfaring mind is a pilgrim far from the Lord (2 Corinthians 5; Hebrews 11), while one who sees is present. If Christ's soul had been a pilgrim, the angels would be nearer to God than it.",
+    "claims": [
+      "Glory arises from the divinity's presence to the intellect. In Christ the divinity was joined to his soul in one person, so glory followed necessarily.",
+      "Christ's soul, being nearest to God, reached him most closely by knowledge and love, so it was not a pilgrim far from God. Otherwise the angels would be nearer to God than Christ's soul."
+    ],
+    "concepts": [
+      "praesentia divinitatis",
+      "unio hypostatica",
+      "gloria animae Christi",
+      "viator et comprehensor",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e363",
+        "Z4Yt34-d1e1212-d1e506"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e506": {
+    "summary": "A possible objection: a thing's real presence to the soul differs from its intelligible presence. Our soul is most closely joined to our intellect in real being, yet we cannot see it in itself in this mortal body because it is not joined in intelligible being.",
+    "claims": [
+      "Objection: real presence to the soul does not entail intelligible presence. Our soul is really present to itself yet not seen in this life."
+    ],
+    "concepts": [
+      "praesentia realis et intelligibilis",
+      "cognitio animae sui ipsius",
+      "unio hypostatica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e459",
+        "Z4Yt34-d1e1212-d1e524"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e524": {
+    "summary": "Reply: the objection would hold if the Son had been united to the rational soul as to a stone or log, without regard to intellectual being. But the Fathers held that the Word assumed the mind first, through the mind the soul, and through the soul the flesh (Augustine, De agone christiano and letter to Volusian; Damascene III), as Aquinas explained (ST III q.6). That may be why John says not that the Son, the life or the light was made flesh but that the Word was, since 'Word' signifies the offspring of mind and an intellectual nature. The first intelligible joined itself to the last extreme, flesh, while disposing all things sweetly and uniting the flesh for the soul's sake. The end of the assumption makes this clear. Man's end consists in the knowledge of God, so the Word, made man to lead man to the clear knowledge of God, chiefly joined to himself the mind, by which the end is foreknown, sought and possessed.",
+    "claims": [
+      "The Word assumed human nature through the mind: first the mind, through it the soul, through the soul the flesh (Augustine, Damascene, Aquinas).",
+      "John's 'the Word was made flesh' signifies that an intellectual principle united itself to flesh through the intellect.",
+      "Since the incarnation aimed to lead humans to the clear knowledge of God, the Word chiefly perfected the assumed mind."
+    ],
+    "concepts": [
+      "assumptio mediante mente",
+      "Verbum",
+      "finis incarnationis",
+      "unio hypostatica",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e506",
+        "Z4Yt34-d1e1212-d1e598"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e598": {
+    "summary": "Further confirmation. Christ came to bear witness to the truth and was given as witness, leader and teacher of the nations (Isaiah 55:4). A perfect witness must know what he testifies to, and a perfect leader and teacher must know the end and the truth. So the Word especially perfected Christ's mind. Peter shows when the apostles saw his glory: 'we were eyewitnesses of his majesty... on the holy mountain' (2 Peter 1:16–18). 'Power' refers to the Word made flesh and 'presence' to his dwelling among us, so the Son of Man was in heaven by his soul's vision while living in a mortal body on earth ('he shall make him blessed on earth', Psalm 41:2). They saw his soul's glory in his body as in a mirror, and 'hear him' marks him as eyewitness, teacher of truth seen, and leader who knows the way and the goal. Second scriptural proof: 'full of grace and truth' (John 1:14). Aquinas argues both ways. Wayfaring grace is imperfect relative to heavenly grace, so if Christ's grace were imperfect he would not be full of grace. Against the objection that the Virgin was full of grace without seeing God, Aquinas (ST III q.7 a.10) answers that Christ was full of grace absolutely, in whom all fullness dwells (Colossians 1:19; 2:9), so his grace was consummate and joined with glory.",
+    "claims": [
+      "As witness, leader and teacher of truth, Christ needed perfect knowledge of what he taught and of the end to which he led.",
+      "2 Peter 1:16–18 shows that the apostles witnessed Christ's glory, his soul seeing God while he lived mortally on earth.",
+      "'Full of grace and truth' (John 1:14) implies that Christ had consummate grace, which is joined with glory.",
+      "The Virgin was full of grace only relatively, while Christ was full of grace absolutely (Aquinas, ST III q.7 a.10)."
+    ],
+    "concepts": [
+      "Christus testis veritatis",
+      "Christus dux et doctor",
+      "transfiguratio",
+      "plenitudo gratiae",
+      "gratia viae et patriae",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e524",
+        "Z4Yt34-d1e1212-d1e733"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e733": {
+    "summary": "That Christ's soul had fullness of knowledge and truth Aquinas proves (ST III q.9 a.1–2; q.10 a.4). All fullness would not dwell in Christ if he lacked fullness of knowledge. When what is full and perfect comes, what is partial is done away. So Christ's soul knew God fully and perfectly, not in part, and had vision, not faith.",
+    "claims": [
+      "Christ's soul had fullness of knowledge and truth, and so knew God perfectly by vision rather than partially by faith."
+    ],
+    "concepts": [
+      "plenitudo scientiae",
+      "visio et fides",
+      "scientia Christi",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e598",
+        "Z4Yt34-d1e1212-d1e757"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e757": {
+    "summary": "Cajetan would break this argument by reading 'full of grace and truth' as referring to John the Baptist ('Full of grace and truth, John bears witness of him'). But such a reading rejects the Vulgate, the Greek and Latin copies, the translators and the holy expositors, so it cannot be probable. The Church better understood 'and we saw his glory... of the Father' as a parenthesis, so 'full of grace and truth' refers to the Word.",
+    "claims": [
+      "Cajetan's reading of 'full of grace and truth' as applying to John the Baptist is improbable, since it rejects the Vulgate, the manuscripts, the translators and the Fathers.",
+      "'Full of grace and truth' refers to the Word, with 'we saw his glory' as a parenthesis."
+    ],
+    "concepts": [
+      "critica Caietani",
+      "Vulgata",
+      "exegesis Ioh 1:14",
+      "auctoritas expositorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e733",
+        "Z4Yt34-d1e1212-d1e788"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e788": {
+    "summary": "Third scriptural proof: 'of his fullness we have all received... grace and truth came through Jesus Christ' (John 1:16–17), which also shows that 'full of grace and truth' refers to Christ. Christ received grace and truth so that they would flow from him to all, so he had them in the highest and most perfect degree, as the sun, the source of all light, has the most perfect light and, as universal cause of generation, extends to all that is generated (Dionysius). The chief effect of consummate grace and truth is seeing God. Also, the salvation of human nature was the end of the assumed humanity, God's instrument of salvation ('many sons to glory', Hebrews 2:10; Galatians 4:5). An instrument's disposition is measured by its end. The soul's salvation consists in a healed intellect and will, the will healed by grace and the intellect by truth. So the source of all salvation, grace and truth must have had them perfectly, since the principle in each genus is perfect, like the sun among lights and fire among hot things. So from the beginning Christ's will loved God perfectly and his intellect knew God perfectly, and since beatitude consists in perfect love and knowledge of God, his soul was blessed and saw God from the beginning.",
+    "claims": [
+      "'Of his fullness we have all received' (John 1:16) shows that Christ had grace and truth in the highest degree, as source of all others' grace and truth.",
+      "The chief effect of consummate grace and truth is the vision of God.",
+      "Christ's humanity was the instrument of human salvation, and an instrument must be disposed according to its end. Christ's soul therefore had perfect grace for the will and perfect truth for the intellect.",
+      "The principle in any genus must be perfect. As source of grace and truth, Christ possessed them perfectly from the start and so was blessed."
+    ],
+    "concepts": [
+      "plenitudo gratiae et veritatis",
+      "Christus fons gratiae",
+      "humanitas instrumentum",
+      "principium in genere",
+      "beatitudo",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e757",
+        "Z4Yt34-d1e1212-d1e880"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e880": {
+    "summary": "What is in potency is brought to act by what is in act, as what illuminates must itself be lucid. Since others would receive grace, truth and glory through Christ, he had them as soon as he began to move others to that end, which he began from the very beginning.",
+    "claims": [
+      "What is in potency is actualized by what is in act. Since Christ moves others to grace, truth and glory from the beginning, he must have had them from the beginning."
+    ],
+    "concepts": [
+      "potentia et actus",
+      "Christus causa gratiae et gloriae",
+      "gloria animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e788",
+        "Z4Yt34-d1e1212-d1e900"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e900": {
+    "summary": "Things moved to their end by first causes are perfected gradually, but the moving causes themselves have their perfection from the start: fire receives heat with its substance while water warms gradually, and the heavenly bodies received their powers at once. So God, who would communicate grace and glory to all through Christ's humanity over time, gave them to Christ's soul at once. Why he did not give glory to the body from the beginning has ready reasons.",
+    "claims": [
+      "Moving causes possess their perfection from the start, while what they move is perfected gradually.",
+      "God, intending to communicate grace and glory to all through Christ's humanity, gave them to Christ's soul from the beginning, though not to his body."
+    ],
+    "concepts": [
+      "causa movens",
+      "perfectio causae",
+      "gloria animae Christi",
+      "gloria corporis Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e880",
+        "Z4Yt34-d1e1212-d1e929"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e929": {
+    "summary": "Fourth scriptural proof: 'No one has ever seen God; the only-begotten Son, who is in the bosom of the Father, has declared him' (John 1:18). Cano admires the fisherman's ordering of his argument. No affair of faith is properly settled if all the witnesses are hearsay and none an eyewitness. As Augustine says, we believe hearsay witnesses because they heard from trustworthy eyewitnesses. Moses, John the Baptist, the prophets and the apostles were all hearsay witnesses, so one eyewitness was needed for all. Such a witness, worth a million, must be just, so as not to deceive, and wise, so as not to be deceived. So he had to be full of grace (most just) and full of truth (most truthful).",
+    "claims": [
+      "Testimony of faith requires at least one eyewitness. All the prophets and apostles were hearsay witnesses, so Christ had to be the eyewitness of God.",
+      "A perfect witness must be just, so as not to deceive, and wise, so as not to be deceived. Hence Christ is full of grace and truth."
+    ],
+    "concepts": [
+      "Christus testis oculatus",
+      "testimonium ex visu et ex auditu",
+      "plenitudo gratiae et veritatis",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e900",
+        "Z4Yt34-d1e1212-d1e981"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e981": {
+    "summary": "Since full testimony comes from sight, John contrasts the Baptist ('not the light, but to bear witness'), and Moses ('the law was given through Moses') with Christ, the true light. From his fullness all witnesses received, since no one had seen God except the only-begotten. This refers to Christ's humanity, not only his divinity. By reason, Christ was appointed witness as man as well as God, so his testimony had to be perfect in both natures. By authority, Christ says 'we speak what we know and testify to what we have seen... no one has ascended into heaven but he who descended, the Son of Man who is in heaven' (John 3:11–13). As Cajetan notes from the Greek, 'ascended' is in the past tense. 'No one has ascended into heaven' restates 'no one has seen God', since a man is said to be in heaven by his soul when he sees God, as the thief was promised paradise and the guardian angels always see the Father's face. 'Son of Man' shows that the speech concerns his human nature. The same is meant in 'that they may see my glory' (John 17:24), and the Baptist confesses the superiority of Christ's testimony: 'what he has seen and heard, he testifies' (John 3:32).",
+    "claims": [
+      "Full testimony comes from sight. John contrasts the Baptist and Moses with Christ, the one eyewitness of God.",
+      "John 1:18 refers to Christ's humanity as well as his divinity, since he was appointed witness of truth as man.",
+      "In John 3:13 'no one has ascended into heaven but... the Son of Man who is in heaven' means that Christ's human soul was 'in heaven' by seeing God (Cajetan on the past tense).",
+      "Being 'in heaven' according to the soul means seeing God, as with the thief in paradise and the guardian angels."
+    ],
+    "concepts": [
+      "Christus testis oculatus",
+      "esse in caelo",
+      "humanitas Christi",
+      "visio beatifica animae Christi",
+      "Caietanus",
+      "exegesis Ioh 3:13"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e929",
+        "Z4Yt34-d1e1212-d1e1081"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1081": {
+    "summary": "Cano acknowledges that the ancient theologians referred these texts to Christ's divinity, by which he saw God and was everywhere, because they were fighting the Arians and Eunomians and used every text available to assert Christ's divinity. But he does not see how 'no one has ascended into heaven but the Son of Man who is in heaven' fits the divinity properly, since the Son of Man ascended not as God but as man, and only by his soul. So with Cajetan he presses the text for the glory of Christ's soul (the sentence breaks off).",
+    "claims": [
+      "The Fathers read these Johannine texts of Christ's divinity because of their struggle with the Arians and Eunomians.",
+      "John 3:13 cannot properly refer to the divinity, since the Son of Man ascended as man, by his soul. With Cajetan, it supports the glory of Christ's soul."
+    ],
+    "concepts": [
+      "patres contra Arianos",
+      "humanitas et divinitas Christi",
+      "exegesis Ioh 3:13",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e981",
+        "Z4Yt34-d1e1212-d1e1116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1116": {
+    "summary": "Fifth testimony, used by Aquinas: John 8:14 ('I know whence I came and whither I go') and 8:55 ('if I said I do not know him I would be a liar like you; but I know him and keep his word'). The phrase 'a liar like you' suggests knowledge as distinct from faith, since the Jews then had faith, and 'I keep his word' shows that he speaks according to his humanity.",
+    "claims": [
+      "Aquinas argues from John 8:55 that Christ, speaking as man, claims knowledge of God distinct from faith."
+    ],
+    "concepts": [
+      "scientia Christi",
+      "scientia et fides",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1081",
+        "Z4Yt34-d1e1212-d1e1148"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1148": {
+    "summary": "Cano concedes that this argument can be refuted, since there is a 'knowledge of the saints' joined with charity without evidence ('by this we know that we have known him, if we keep his commandments; whoever says he knows God and keeps not his commandments is a liar', 1 John 2:3–4), and Christ may mean this. Someone may say that Aquinas's arguments show what is fitting, not what is necessary: they are congruent, not cogent. Cano replies first that he does not claim that all of Aquinas's arguments for certain conclusions are necessary. Even the old theologians, popes and councils use persuasive arguments mixed with certain ones, which adorn and also confirm the whole disputation. So probable arguments joined with necessary ones are to be commended. He uses them when they are available and does not require them when they are not. Examples of the kind: 'in him are hidden all the treasures of wisdom and knowledge' (Colossians 2:3); Christ is head of angels as well as men (Ephesians 1, Colossians 2), and it is unfitting that members excel the head in knowledge and glory; and if the ministry of death, Moses' ministry, came with glory on his face, much more should the first minister of the new covenant have glory of spirit and soul, which glorified even his body (Matthew 17; Origen, Homily 12 on Exodus).",
+    "claims": [
+      "Aquinas's argument from John 8:55 can be answered, since Christ may refer to the 'knowledge of the saints' joined with charity rather than evident knowledge.",
+      "Not all of Aquinas's arguments for certain theological conclusions are themselves necessary.",
+      "Probable arguments joined with necessary ones are commendable, since they adorn and confirm a disputation. Fathers, popes and councils also use them.",
+      "Probable arguments for Christ's beatific vision include the treasures of wisdom in him, his headship over angels, and the comparison with Moses' glory."
+    ],
+    "concepts": [
+      "argumenta probabilia et necessaria",
+      "rationes congruentiae",
+      "scientia sanctorum",
+      "Christus caput angelorum",
+      "gloria Moysis",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1116",
+        "Z4Yt34-d1e1212-d1e1244",
+        "Z4Yt34-d1e1190-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1244": {
+    "summary": "Next, Cano disapproves of those who lump together all theological arguments that show what is fitting, as if what is fitting were never also what must be, and as if all unfitting things were equal, when some are such that reason and all theology recoil from them.",
+    "claims": [
+      "Arguments from fittingness are not all of one kind. Some show what is merely fitting, others what is fitting in a way that must be so, since some unfitting things are utterly repugnant to reason and theology."
+    ],
+    "concepts": [
+      "argumentum ex convenientia",
+      "decens et oportet",
+      "rationes congruentiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1148",
+        "Z4Yt34-d1e1212-d1e1260"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1260": {
+    "summary": "Cano distinguishes two kinds of fittingness arguments. (1) Those where nothing unfitting would follow if the thing were otherwise: that God should become incarnate to redeem us, that the Son should be the one incarnate. God could have chosen countless other remedies without any absurdity, so such arguments demonstrate nothing in theology but only explain the fittingness of what faith believes. (2) Those where something repugnant to God's nature or to human reason would follow otherwise. Example: Scripture's literal sense perhaps nowhere teaches the Virgin's perpetual virginity after giving birth, only her virginity in conception and birth. But it would be unbecoming for her to throw away freely an integrity preserved by such a miracle and mystery. So firmly has this conviction settled in the faithful that even without apostolic tradition this reason would suffice to persuade those disposed to learn rather than to quarrel. The present question is of this second kind. It is so unworthy of the Word's wisdom and providence to assume an intellectual soul imperfect and empty of knowledge that the contrary is not even plausible, if we think rightly about the personal union. Other saints receive grace in measure, but Christ received the Spirit without measure (John 3:34), as much as his soul could hold and the nature of grace allows, and likewise wisdom, knowledge and understanding. He was made as much better than the angels as his name excels theirs, anointed above his fellows, so he had greater beatitude than the angels and saw God. Those who deny it depart not only from the schools but from the teaching of the ancient theology.",
+    "claims": [
+      "Some fittingness arguments show only what is fitting, where the contrary would involve no absurdity (for example, the Son becoming incarnate). These explain faith but demonstrate nothing.",
+      "Other fittingness arguments show that the contrary would be repugnant to God's nature or to reason. These carry demonstrative weight.",
+      "The Virgin's perpetual virginity, perhaps not taught in Scripture's literal sense, is established by such a fittingness argument even apart from apostolic tradition.",
+      "That the Word assumed an imperfect soul empty of knowledge is so unfitting to divine wisdom that the contrary is implausible. The argument for Christ's beatific vision is of the second, stronger kind.",
+      "Christ received the Spirit without measure, with grace, wisdom and knowledge exceeding the angels', and so enjoyed and saw God.",
+      "Denying Christ's beatific vision departs from both the schools and the ancient theology."
+    ],
+    "concepts": [
+      "argumentum ex convenientia",
+      "convenientia necessaria et non necessaria",
+      "perpetua virginitas Mariae",
+      "unio hypostatica",
+      "plenitudo gratiae",
+      "Christus supra angelos",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1244",
+        "Z4Yt34-d1e1212-d1e1382"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1382": {
+    "summary": "The Fathers' testimonies. Ambrose: God assumed in the flesh the perfection of human nature, and Christ received the fullness of human nature and perfection (letter 47 to Irenaeus). Augustine: as soon as the Word came into the womb he was made a perfect man, and Christ had nothing in his soul's merit by which to progress (on Exodus), and he reads 'Blessed is he whom you chose and assumed' (Psalm 65) of the assumed humanity. Remigius: the heavens were no less open to him according to his human nature before his baptism than after, as the Church's faith holds. Graecus (in Aquinas's Catena, misattributed to Nazianzen): he is said to progress according to his humanity not because it received increase, being perfect from the beginning, but because it was gradually manifested. Damascene: those who say Christ progressed in grace do not venerate the hypostatic union. Theophylact: what the boy said and did was divine, as of a perfect man, and progress in wisdom means progress in age. Jerome on Isaiah 7: though Luke says the boy advanced, the infancy of the body did not prejudice the divine wisdom, and on Jeremiah 31: a perfect man was contained in a woman's womb.",
+    "claims": [
+      "Ambrose, Augustine, Remigius, Damascene, Theophylact, Jerome and others teach that Christ's humanity was perfect from conception and did not truly progress in grace or wisdom.",
+      "Patristic exegesis takes Christ's 'progress' as gradual manifestation of a perfection already possessed."
+    ],
+    "concepts": [
+      "patres",
+      "perfectio humanitatis Christi",
+      "profectus Christi",
+      "manifestatio",
+      "unio hypostatica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1260",
+        "Z4Yt34-d1e1212-d1e1471"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1471": {
+    "summary": "More Fathers. Leo: the deity beatifying the assumed nature, so that the glorified remains in the glorifier, and his citation of Cyril: the Word assumed human nature perfect in its kind. Cyril (On John I.17): we saw a glory so far above creatures that anyone would confess it belongs to the only-begotten alone, full of grace and truth, not given by measure as to others. How then did he advance in wisdom and grace? It was others' opinion of Jesus that grew, not his perfect grace. See also chapter 20 on 'of his fullness we have all received'.",
+    "claims": [
+      "Leo and Cyril teach that the assumed humanity was beatified and perfect from the incarnation.",
+      "Cyril explains Luke 2:52 as growth in others' recognition, not in Christ's grace."
+    ],
+    "concepts": [
+      "patres",
+      "Leo Magnus",
+      "Cyrillus Alexandrinus",
+      "profectus Christi",
+      "plenitudo gratiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1382",
+        "Z4Yt34-d1e1212-d1e1515"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1515": {
+    "summary": "Cano omits many further patristic testimonies for brevity, having touched these without exposition or argument. He now refutes the opposing arguments briefly, since his aim is only to show the less skilled, by summaries and signs, how to train themselves in questions not well worn by theologians. They will always find arguments if they seek, and those with wider reading and greater learning will find far more.",
+    "claims": [
+      "The worked examples are meant to train students to find arguments for themselves in less-explored questions, and arguments are always found by those who seek with learning."
+    ],
+    "concepts": [
+      "exemplum disputationis",
+      "inventio argumentorum",
+      "exercitatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1471",
+        "Z4Yt34-d1e1190-d1e536"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1542": {
+    "summary": "Reply to the first objection: in Isaiah 11:5 'justice' and 'faith' stand for the just and the faithful, as Jerome and the Septuagint show (see Aquinas, ST III q.7 a.3).",
+    "claims": [
+      "In Isaiah 11:5 'faith' stands for the faithful, not for a virtue of faith in Christ (Jerome, Septuagint, Aquinas)."
+    ],
+    "concepts": [
+      "fides Christi",
+      "exegesis Is 11:5",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e128",
+        "Z4Yt34-d1e1212-d1e1553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1553": {
+    "summary": "Reply to the second: God is called Christ's hope because his trust was in God, not man, and because he hoped for many things from God, though not the soul's glory, which he already had (Aquinas, ST III q.7 a.4).",
+    "claims": [
+      "Christ's 'hope' means trust in God and expectation of things other than his soul's glory, which he already possessed."
+    ],
+    "concepts": [
+      "spes Christi",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e202",
+        "Z4Yt34-d1e1212-d1e1566"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1566": {
+    "summary": "Replies to the third (fear) and fourth (growth). For the third see Aquinas, ST III q.15 a.7. For the fourth see ST III q.7 a.12, where he also answers Luke 2:52. Many Fathers held that Christ's grace and wisdom could not grow in themselves. Scripture says someone grows when he grows in others' esteem, while remaining the same: David advanced and grew, Jehoshaphat grew great, 'he must increase, I must decrease'. Lest it seem a pharisaic show, Luke adds that he was such before God inwardly as he appeared to men, perhaps echoing Samuel ('the boy Samuel grew and pleased both God and men'). Aquinas teaches that Christ grew in the effects and works of grace and wisdom, doing more perfect works day by day, as 'the word of God grew'.",
+    "claims": [
+      "Christ's fear is answered by Aquinas (ST III q.15 a.7).",
+      "Christ's 'growth' in grace and wisdom means growth in others' esteem and in the effects and works of grace, not growth in grace itself.",
+      "Scripture speaks of someone 'growing' when his reputation or works increase while he remains the same."
+    ],
+    "concepts": [
+      "timor Christi",
+      "profectus Christi",
+      "crescere in effectibus",
+      "auctoritas Thomae",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e212",
+        "Z4Yt34-d1e1212-d1e223",
+        "Z4Yt34-d1e1212-d1e1625"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1625": {
+    "summary": "Reply to the fifth (John 5:20; Mark 13:32). Arians used these texts against the Son's divinity, and some Fathers answered by referring them to his humanity, which sufficed against Arius. But Cano must clear Christ's soul from all ignorance that detracts from his dignity. Ambrose (De fide V.8), even against Arius, did not dare say that Christ as man progressed in wisdom or was ignorant of anything, calling those who held it 'more timid than I'. Aquinas, appealing to Ambrose, holds that Christ was ignorant of some things according to acquired or experiential knowledge, not beatific or infused knowledge ('he learned from what he suffered'). So the Father 'shows' the Son works he will do, and the Son did not know the day of judgment experientially until it came. Cano grants this as probable but offers a sounder reading. Accused of breaking the sabbath and making himself equal to God, Christ answers both: 'the Son can do nothing of himself but what he sees the Father doing' acknowledges equality while ascribing authority to the Father, and rebukes the accusers, since he does nothing of his own devising but what he sees the Father do, so to blame him is to blame God. 'The Father loves the Son and shows him all he does', and will show greater works, does not deny prior knowledge but speaks in human fashion, since we 'show' things present to sense, the highest certainty for us. The future tense accommodates eternal things to our time, as the Father begot, begets and will beget the Word. 'That you may marvel' refers to a future showing visible to others. So nothing follows against the glory of Christ's soul.",
+    "claims": [
+      "Some Fathers referred John 5:20 and Mark 13:32 to Christ's humanity, which sufficed against the Arians but does not clear his soul of ignorance.",
+      "Ambrose refused to say that Christ as man progressed in wisdom or was ignorant of anything.",
+      "Aquinas's view that Christ was ignorant only according to experiential knowledge is probable, but a sounder reading is available.",
+      "In John 5:19–20 Christ claims to see the Father's works with certain vision, speaking humanly of 'showing'. The future tense accommodates eternal acts to our time, so the text implies no ignorance in Christ's soul."
+    ],
+    "concepts": [
+      "scientia experimentalis",
+      "ignorantia Christi",
+      "exegesis Ioh 5:19–20",
+      "Ariani",
+      "Ambrosius",
+      "auctoritas Thomae",
+      "visio beatifica animae Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1566",
+        "Z4Yt34-d1e1212-d1e1786",
+        "Z4Yt34-d1e1212-d1e223"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1786": {
+    "summary": "The second text (Mark 13:32) is no objection either. First, Jerome and Ambrose say that 'nor the Son' is found only in a few Greek copies, and Ambrose contends that heretics inserted it, since the Arians had corrupted Matthew with the same words, which neither Latin nor Greek copies now have. Second, even if the evangelists wrote it, the Son is said not to know because he dissembles and will not reveal it, while the Father 'knows' because he reveals it to the Son. 'Know' has this sense in common usage and in Scripture: 'I will go down and see... that I may know' (Genesis 18:21), 'God looked down to see if any understand' (Psalm 14:2), and 'the Lord tests you that he may know' (Deuteronomy 13:3, Septuagint). See Ambrose, Jerome, Augustine and the other Fathers.",
+    "claims": [
+      "'Nor the Son' in Mark 13:32 is textually doubtful according to Jerome and Ambrose, possibly an Arian interpolation.",
+      "Even if authentic, the Son 'does not know' in the sense that he does not make it known, a scriptural usage of 'know'."
+    ],
+    "concepts": [
+      "ignorantia diei iudicii",
+      "critica textus",
+      "interpolatio Ariana",
+      "scire pro facere scire",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1625",
+        "Z4Yt34-d1e1212-d1e1838"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1838": {
+    "summary": "Reply to the sixth (merit). Aquinas answers it well (ST III q.19 a.3). Isaiah 53:11 is explained by the preceding words, 'if he lays down his life for sin he shall see a long-lived seed', so what he 'sees' is his seed. On Psalm 45:7, Aquinas says Christ merited the manifestation of his anointing ('therefore God exalted him'), not the anointing itself, since Scripture often says something happens when it becomes known. 'Anoint' means to make king, so God exalted him as king of demons, men and angels. Aquinas also, and better, reads it so: 'therefore', that is, so that you might do these things, God anointed you, as 'man laughs and weeps, therefore he has intellect' does not make what precedes the cause of what follows. Even if it said 'because you loved justice', Scripture sometimes puts the effect in place of the cause ('I cried because you heard me').",
+    "claims": [
+      "Isaiah 53:11 refers to Christ seeing his offspring, the redeemed, as the reward of his labour.",
+      "On Psalm 45:7, Christ merited the manifestation of his anointing, not the anointing itself (Aquinas).",
+      "'Therefore' in Psalm 45:7 may indicate purpose or sign rather than cause, and Scripture sometimes puts the effect in place of the cause."
+    ],
+    "concepts": [
+      "meritum Christi",
+      "unctio Christi",
+      "manifestatio",
+      "exegesis Ps 45:7",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e245",
+        "Z4Yt34-d1e1212-d1e1900"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e1900": {
+    "summary": "Third reply to the merit objection: Christ's acts were not meritorious causes of his anointing but quasi-material, disposing ones, since Aquinas (ST III q.34 a.3) teaches that Christ was sanctified by his own act, as wood is disposed by heat and so set alight, or a contrite man receives justifying grace. Christ had the best acts at the first instant, and so was anointed with the Spirit. On Psalm 16, Aquinas sees there the resurrection and eternal life of head and members alike, the fruit of the passion. Christ speaks in his members' person, as he said to Saul 'why do you persecute me', since our glory is his as our shame is. Cano also sees no reason why it should not be taken properly of Christ himself: after the resurrection he was filled with joy, since before it his body lacked the pleasure that flows from vision and his sensitive appetite was open to sorrow, so though he saw God clearly, his affections did not fully rejoice. Revelation 5:12 ('worthy... to receive divinity') speaks as a poet says Priam's face was worthy of empire. In Isaiah 62:11 Christ's 'reward' is the faithful people ('ask, and I will give you the nations'). Justin reads that Christ renders his reward to us, and Jerome that he comes as judge to render to each. On Hebrews 2:10, Christ's glory was not consummated before the passion, which merited what he lacked for full human glorification, the glory of the body, as a building may lack only its roof. To the last objection (joy and sorrow), Aquinas answers that contraries cannot be in the same subject per se but can be per accidens, like walking against the motion of a ship: joy per se in the higher reason, sorrow per accidens through the body. He also says they were not contraries because they did not concern the same object. Cano rejects the first answer: contrary local motions can coexist because they are external respects, like father and son relations, but absolute qualities such as heat and cold, or joy and sorrow, cannot, even per accidens. He rejects the second too: Christ rejoiced in his death as conforming to God's will and grieved over it as evil to nature, so the material object was the same, which suffices for contrariety. And these affections expel each other, as we drive out sorrow by rejoicing in other things.",
+    "claims": [
+      "Christ's acts at the first instant were dispositive, not meritorious, causes of his anointing, as heat disposes wood to fire (Aquinas, ST III q.34 a.3).",
+      "Psalm 16's 'you will fill me with joy' may be spoken in the person of Christ's members, or may refer to the full joy of his body and sensitive appetite after the resurrection.",
+      "Christ's soul saw God clearly before the passion, but his body and sensitive appetite did not share its joy.",
+      "The passion merited the glory of Christ's body, the only part of his glorification still lacking.",
+      "Aquinas's answer that joy and sorrow coexisted in Christ per se and per accidens fails, since absolute qualities cannot coexist as contraries in one subject.",
+      "Aquinas's answer that Christ's joy and sorrow had different objects fails, since both concerned his death as material object, which suffices for contrariety."
+    ],
+    "concepts": [
+      "causa dispositiva",
+      "meritum Christi",
+      "Christus caput et membra",
+      "gloria corporis Christi",
+      "contraria in eodem subiecto",
+      "gaudium et tristitia Christi",
+      "qualitates absolutae",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1838",
+        "Z4Yt34-d1e1212-d1e276",
+        "Z4Yt34-d1e1212-d1e2126"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e2126": {
+    "summary": "Cano offers three ways out of the difficulty. First: there was no sorrow in Christ's intellectual appetite, the will properly speaking, which fully enjoyed God. Just as joy did not flow from the higher power to the lower, so that the mystery of the passion could be accomplished, so sorrow did not rise from the lower to the higher. Sorrow was in the sensitive appetite, its proper subject ('my soul is sorrowful', the animal soul being sensitive). Aquinas favours this (ST III q.15 a.4 and 6; q.46 a.7–8), and Cajetan amply refutes Scotus's arguments. On this view the contraries are not in the same proximate subject (joy in the will, sorrow in the sensitive appetite) and so are not properly contraries (ST III q.18 a.6; q.46 a.8 ad 1).",
+    "claims": [
+      "First solution: Christ's will had only joy, and his sorrow was confined to the sensitive appetite. Neither flowed into the other, by divine dispensation for the passion.",
+      "On this view joy and sorrow were in different proximate subjects and so were not properly contraries (Aquinas, Cajetan against Scotus)."
+    ],
+    "concepts": [
+      "voluntas et appetitus sensitivus",
+      "tristitia Christi",
+      "gaudium Christi",
+      "redundantia",
+      "auctoritas Thomae",
+      "Caietanus contra Scotum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e1900",
+        "Z4Yt34-d1e1212-d1e2174"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e2174": {
+    "summary": "Objection to the first solution: Christ had in his will an act by which he truly did not will death, and sorrow concerns what happens against our will (Augustine). Cajetan denies the premise, but it is proved from Aquinas (ST III q.18 a.6), who says that Christ's natural will and sensual will willed otherwise than the divine will, and cites Augustine against Maximinus: in 'not what I will but what you will' Christ showed that he willed otherwise than the Father, which only a human heart could do. From this text the Fathers and the Sixth Council under Agatho concluded two wills and two operations in Christ, and 'as I will' signifies an act of the will. Cajetan would escape by saying the sensitive appetite is sometimes called will, as Aquinas interprets Ambrose (ST III q.18 a.2). And Aquinas could not answer q.18 a.5 obj.3 if he admitted that Christ's will willed something it did not have, since the blessed have whatever they will (Augustine). Cajetan very probably denies such 'nillings' in the other blessed as idle, and since Christ was perfectly blessed in intellect and will, he seems not to have had them. Second solution: there was in Christ's intellectual will not only sorrow but the greatest sorrow. In a victim for sin, contrition of heart and sorrow of will are chiefly required ('a contrite spirit is a sacrifice to God'), and spiritual sorrow is the remedy for sin, whose seat is the will. So it was fitting that the Son, offering himself for sin, should take on not only bodily and sensitive pains but anguish of spirit and sorrow of will, so that the victim might be crushed in every way for all our sins, bearing our infirmities and bruised for our iniquities (Isaiah 53).",
+    "claims": [
+      "Objection: Christ's will truly did not will death, as 'not as I will' and the Sixth Council's two wills show, and sorrow concerns what happens against one's will.",
+      "Cajetan denies that Christ's will had such 'nillings', since the blessed have whatever they will. This is very probable for the other blessed.",
+      "Second solution: Christ's intellectual will had not only sorrow but the greatest sorrow.",
+      "Since sin resides chiefly in the will and spiritual contrition is its remedy, it was fitting that Christ, as victim for sin, suffered sorrow of will as well as of body and senses."
+    ],
+    "concepts": [
+      "duae voluntates Christi",
+      "noluntas",
+      "tristitia voluntatis",
+      "contritio",
+      "hostia pro peccato",
+      "concilium sextum",
+      "Caietanus",
+      "auctoritas Thomae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e2126",
+        "Z4Yt34-d1e1212-d1e2283"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e2283": {
+    "summary": "Support for the second solution. Augustine (City of God XIV) says that Christ took on those defects of our nature that do not conflict with the perfection of grace but come from love of the good and holy charity. Christ commends his charity more if he offered God in sacrifice the very sorrow that we owe God for our sins. Ambrose to Gratian says plainly: as he took up my will, he took up my sorrow. Will is properly intellectual appetite, and 'as I will' is properly an act of will.",
+    "claims": [
+      "Christ assumed those defects compatible with the perfection of grace that come from love of the good (Augustine), including sorrow for sin.",
+      "Christ offering in sacrifice the sorrow we owe for our sins commends his charity more.",
+      "Ambrose teaches that Christ assumed human sorrow along with the human will."
+    ],
+    "concepts": [
+      "defectus assumpti",
+      "tristitia voluntatis",
+      "caritas Christi",
+      "Augustinus",
+      "Ambrosius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e2174",
+        "Z4Yt34-d1e1212-d1e2309"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e2309": {
+    "summary": "Sorrow of the will is properly human sorrow, while sorrow in the sensitive appetite alone is more an animal's than a man's, and it was fitting that human sins be paid for by properly human sorrow. 'My soul is filled with evils' means every appetite of the soul, sensual and rational, and 'my' suggests the rational. If so, supreme joy and supreme sorrow could exist in the same subject by supernatural power, because they were not properly contraries (opposition requires the same respect, as Aquinas often assumes), and because it is foolish to subject what God does beyond nature to nature's laws. It was a miracle that the same man was wayfarer and comprehensor, that no glory flowed from soul to body, that no consolation overflowed from the higher power to the lower, and that the higher powers were not disturbed by the lower ones' turmoil nor ceased their perpetual operation. Among these miracles, though his will enjoyed the sight of God, Christ freely took on the greatest sorrow his will could hold, as great as nature allows, so that his sorrow for sins was no less than his charity and surpassed even his knowledge.",
+    "claims": [
+      "Sorrow of the will is properly human, and it was fitting that human sins be expiated by properly human sorrow.",
+      "Psalm 88's 'my soul is filled with evils' includes the rational appetite.",
+      "By supernatural power supreme joy and supreme sorrow could coexist in Christ's will, both because they lacked the same respect and because divine miracles are not bound by natural laws.",
+      "Christ's being wayfarer and comprehensor, the non-overflow of glory to body and of joy to lower powers, and the undisturbed higher powers were all miracles.",
+      "Christ freely took on the greatest possible sorrow of will, equal to his charity."
+    ],
+    "concepts": [
+      "tristitia voluntatis",
+      "viator et comprehensor",
+      "miraculum",
+      "contraria in eodem subiecto",
+      "gaudium et tristitia Christi",
+      "redundantia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e2283",
+        "Z4Yt34-d1e1212-d1e2377"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212-d1e2377": {
+    "summary": "Third solution, which Cano proposed as a young man before a large assembly of theologians. As throughout his life the Lord held back his soul's glory from flowing into his body, so on the cross he restrained the joy that by nature flows from the clear knowledge of God. Joy necessarily arises in the will from seeing God, as light and heat from the sun and fire. But the sun once withdrew its rays and fire was kept from burning (the three youths), so it is no wonder that, for the redemption to be accomplished through one man's sufferings, all the pleasure that naturally comes from vision was suppressed. Benedict XII's definition that beatitude consists in vision and enjoyment does not contradict this: the pope speaks of consummated beatitude, and Christ had the essence of beatitude but not the accidents that follow from it, since he was to be perfected through suffering. Enjoyment can be understood without joy, as a sick man enjoys his tree's fruit without pleasure. So Christ saw and enjoyed God but, forsaken and stripped of all comfort, did not rejoice, setting before himself the joy to come, like the martyrs, as he endured the cross (Hebrews 12:2), and so commending his charity and example. Whichever solution is chosen, a miracle is involved, but the last is more appealing because it kindles more penitence, love and gratitude in us. The question ends. Plainly the loci supplied no small abundance for a barren topic. The third kind of question, depending on faith and nature together, remains for the next chapter.",
+    "claims": [
+      "Third solution: on the cross Christ miraculously restrained the joy that naturally flows from the vision of God, as he restrained his soul's glory from flowing into his body throughout his life.",
+      "Joy flows necessarily from vision by nature, but God can suspend natural effects, as with the sun and fire in Scripture.",
+      "Benedictus Deus defines consummated beatitude. Christ had beatitude's essence (vision and enjoyment) without its consequent accidents, such as joy.",
+      "Enjoyment (fruitio) can exist without joy (gaudium), as a sick man enjoys his fruit without pleasure.",
+      "All three solutions involve a miracle. The third is preferable because it most moves to penitence, love and gratitude.",
+      "The loci supplied ample arguments even for this 'barren' question. The next chapter treats a mixed question depending on faith and nature."
+    ],
+    "concepts": [
+      "suspensio gaudii",
+      "essentia et accidentia beatitudinis",
+      "fruitio et gaudium",
+      "Benedictus Deus",
+      "miraculum",
+      "visio beatifica animae Christi",
+      "quaestio mixta"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1212-d1e2309",
+        "Z4Yt34-d1e1212-d1e1900",
+        "Z4Yt34-d1e1123-d1e119"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1212": {
+    "summary": "Chapter 12 of Book XII is Cano's second worked example, where a theological conclusion rather than a principle is in question: whether Christ's soul saw God clearly from the first instant of its creation, which Bucer denies, Erasmus doubts and theologians barely prove. He notes that the previous chapter reflected his real contest at Trent and promises briefer treatment here. He lists the objections: Christ's faith, hope and fear; his growth in grace (Luke 2:52) and ignorance of the day (Mark 13:32); his merit of glory (Isaiah 53, Psalm 45); Psalm 16, Revelation 5, Isaiah 62 and Hebrews 2:10; and the coexistence of supreme sorrow with supreme joy. He then affirms the unanimous scholastic decree, which binds by itself (Book VIII). Proofs: the hypostatic union perfecting the assumed mind (John 1:14, Aquinas, assumption through the mind); Christ as witness, leader and teacher (Isaiah 55, the Transfiguration); 'full of grace and truth' (against Cajetan's reading); 'of his fullness we have all received' (Christ as source and instrument of salvation must be perfect); principles in act and moving causes perfect from the start; and Christ as the one eyewitness of God (John 1:18, 3:11–13, with Cajetan against patristic readings that refer these texts to the divinity). He discusses the force of fittingness arguments, distinguishing mere congruence from fittingness whose contrary is repugnant (as with Mary's perpetual virginity), and places this question in the stronger class. He adds the Fathers (Ambrose, Augustine, Remigius, Damascene, Theophylact, Jerome, Leo, Cyril) and answers each objection: faith and hope figuratively; growth as manifestation and works; John 5:20 read as certain vision; Mark 13:32 as textually doubtful or 'not making known'; merit as dispositive or of the body's glory. On joy and sorrow he rejects both of Aquinas's answers and offers three solutions: sorrow confined to the sensitive appetite; the greatest sorrow even in the will, coexisting miraculously with joy; or, his own youthful thesis and the preferred one, Christ's miraculous suppression of beatific joy on the cross while retaining vision and fruition, consistent with Benedictus Deus. He concludes that the loci supply abundant arguments even for a barren question.",
+    "claims": [
+      "Christ's soul saw God clearly from the first instant of conception. This is a unanimous scholastic conclusion and binding by that authority alone.",
+      "The hypostatic union, Christ's role as witness, teacher and source of grace, and the Johannine texts on fullness and vision demonstrate the conclusion.",
+      "Fittingness arguments whose contrary would be repugnant to divine wisdom carry demonstrative weight. The argument from the perfection of the assumed mind is of this kind.",
+      "Christ's 'growth', 'ignorance', faith, hope and merit are explained without denying his beatific vision.",
+      "Supreme joy and supreme sorrow cannot naturally coexist in one subject. In Christ they did by miracle, or else his beatific joy was miraculously suspended during the passion while vision and fruition remained.",
+      "The theological loci supply abundant arguments even for questions that seem barren."
+    ],
+    "concepts": [
+      "visio beatifica animae Christi",
+      "exemplum disputationis",
+      "conclusio theologica",
+      "consensus scholasticorum",
+      "unio hypostatica",
+      "plenitudo gratiae et veritatis",
+      "argumentum ex convenientia",
+      "gaudium et tristitia Christi",
+      "viator et comprehensor",
+      "auctoritas Thomae",
+      "Caietanus",
+      "critica Erasmi"
+    ],
+    "_metadata": {
+      "level": "caput",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1212-d1e109",
+        "Z4Yt34-d1e1212-d1e121",
+        "Z4Yt34-d1e1212-d1e128",
+        "Z4Yt34-d1e1212-d1e202",
+        "Z4Yt34-d1e1212-d1e212",
+        "Z4Yt34-d1e1212-d1e223",
+        "Z4Yt34-d1e1212-d1e245",
+        "Z4Yt34-d1e1212-d1e276",
+        "Z4Yt34-d1e1212-d1e363",
+        "Z4Yt34-d1e1212-d1e459",
+        "Z4Yt34-d1e1212-d1e506",
+        "Z4Yt34-d1e1212-d1e524",
+        "Z4Yt34-d1e1212-d1e598",
+        "Z4Yt34-d1e1212-d1e733",
+        "Z4Yt34-d1e1212-d1e757",
+        "Z4Yt34-d1e1212-d1e788",
+        "Z4Yt34-d1e1212-d1e880",
+        "Z4Yt34-d1e1212-d1e900",
+        "Z4Yt34-d1e1212-d1e929",
+        "Z4Yt34-d1e1212-d1e981",
+        "Z4Yt34-d1e1212-d1e1081",
+        "Z4Yt34-d1e1212-d1e1116",
+        "Z4Yt34-d1e1212-d1e1148",
+        "Z4Yt34-d1e1212-d1e1244",
+        "Z4Yt34-d1e1212-d1e1260",
+        "Z4Yt34-d1e1212-d1e1382",
+        "Z4Yt34-d1e1212-d1e1471",
+        "Z4Yt34-d1e1212-d1e1515",
+        "Z4Yt34-d1e1212-d1e1542",
+        "Z4Yt34-d1e1212-d1e1553",
+        "Z4Yt34-d1e1212-d1e1566",
+        "Z4Yt34-d1e1212-d1e1625",
+        "Z4Yt34-d1e1212-d1e1786",
+        "Z4Yt34-d1e1212-d1e1838",
+        "Z4Yt34-d1e1212-d1e1900",
+        "Z4Yt34-d1e1212-d1e2126",
+        "Z4Yt34-d1e1212-d1e2174",
+        "Z4Yt34-d1e1212-d1e2283",
+        "Z4Yt34-d1e1212-d1e2309",
+        "Z4Yt34-d1e1212-d1e2377"
+      ]
+    }
+  }
+}
