@@ -1,0 +1,154 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e599.xml"
+  },
+  "Z4Yt34-d1e599": {
+    "summary": "Book 6, chapter 5 adds the testimony of saints who were not popes, from Irenaeus, Cyprian and Ambrose to Jerome, Augustine and Bernard, after answering the charge that the popes speak in their own cause. Some of the Greek passages are known to Cano only through Aquinas, and he explains their absence from present copies by the deletions of heretics.",
+    "claims": [
+      "The Fathers agree that the Roman Church holds Peter's authority in faith."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "ecclesia Romana",
+      "fides testium",
+      "corruptio textus"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e599-d1e109",
+        "Z4Yt34-d1e599-d1e116",
+        "Z4Yt34-d1e599-d1e207",
+        "Z4Yt34-d1e599-d1e216",
+        "Z4Yt34-d1e599-d1e226",
+        "Z4Yt34-d1e599-d1e257",
+        "Z4Yt34-d1e599-d1e275"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e109": {
+    "summary": "Printed title of the chapter: in which the same conclusion is extended by clear testimonies of the ancient saints.",
+    "claims": [],
+    "concepts": [
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e116": {
+    "summary": "Answers those who say that popes testify in their own cause: the matter concerned the whole Church, many of these popes were not Romans, and their holiness and nearness to the apostles place them above suspicion. He turns to witnesses who were not popes. Irenaeus says that every church must agree with Rome because of its more powerful pre-eminence; Augustine is held in the Church by the succession of priests from Peter's see.",
+    "claims": [
+      "The popes' testimony on Roman primacy is not that of men speaking in their own cause.",
+      "Every church must agree with the Roman Church, in which the apostolic tradition has been preserved."
+    ],
+    "concepts": [
+      "fides testium",
+      "potentior principalitas",
+      "Irenaeus",
+      "Augustinus",
+      "successio episcoporum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e615"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e207": {
+    "summary": "Refers to Cyprian, who holds the same view.",
+    "claims": [],
+    "concepts": [
+      "Cyprianus",
+      "testimonium patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e216": {
+    "summary": "Refers to Ambrose as another clear witness.",
+    "claims": [],
+    "concepts": [
+      "Ambrosius",
+      "testimonium patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e226": {
+    "summary": "Cites Cyril through Aquinas's work against the errors of the Greeks. If these passages cannot now be found, the reason given is that heretics removed what supported the pope, as they did in Theophylact.",
+    "claims": [
+      "Passages of Cyril in favour of the pope were removed by heretics."
+    ],
+    "concepts": [
+      "Cyrillus",
+      "Thomas Aquinas",
+      "corruptio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e257": {
+    "summary": "Cites Maximus, again through Aquinas, who argues that Paul went to Peter for instruction to set an example of recourse to the popes.",
+    "claims": [],
+    "concepts": [
+      "Maximus",
+      "Petrus et Paulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e599-d1e275": {
+    "summary": "Cites Jerome's letter to Damasus, leaving aside another whose authenticity Erasmus denies, and Bernard. The continuous agreement of so many Fathers should compel assent.",
+    "claims": [
+      "The continuous agreement of so many Fathers compels assent to Roman primacy in faith."
+    ],
+    "concepts": [
+      "Hieronymus",
+      "Bernardus",
+      "consensus patrum",
+      "authenticitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599-d1e116"
+      ]
+    }
+  }
+}

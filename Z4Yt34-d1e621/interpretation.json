@@ -1,0 +1,192 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e621.xml"
+  },
+  "Z4Yt34-d1e621": {
+    "summary": "Book 6, chapter 7 argues by theological reasons that the pope cannot err in judging faith: the Church's constant recourse to Rome, Rome's perseverance in the faith, the dependence of councils on it, the lack of any other judge when bishops disagree, and the absence of appeal. Cano thinks the contrary view would be condemned as heresy if a council considered it, but he leaves that judgment to the Church because learned Catholics have held it.",
+    "claims": [
+      "The pope cannot err when he judges a controversy of faith.",
+      "The contrary opinion seems to deserve condemnation as heresy, but the judgment belongs to the Church."
+    ],
+    "concepts": [
+      "infallibilitas papae",
+      "usus ecclesiae",
+      "iudex controversiarum",
+      "appellatio ad concilium",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e621-d1e109",
+        "Z4Yt34-d1e621-d1e122",
+        "Z4Yt34-d1e621-d1e200",
+        "Z4Yt34-d1e621-d1e322",
+        "Z4Yt34-d1e621-d1e341",
+        "Z4Yt34-d1e621-d1e359",
+        "Z4Yt34-d1e621-d1e405",
+        "Z4Yt34-d1e621-d1e499"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e109": {
+    "summary": "Printed title of the chapter: proving by theological arguments that the pope cannot err in settling controversies of faith.",
+    "claims": [],
+    "concepts": [
+      "infallibilitas papae",
+      "ratio theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e122": {
+    "summary": "First argument, from the constant practice of the Church, the soundest interpreter of Christ's laws. In disputes about faith it has always had recourse to Rome and to no other see. If Christ left a judge of faith after Peter, it is the bishop of Rome or no one.",
+    "claims": [
+      "The constant practice of the Church is the soundest interpreter of Christ's laws.",
+      "If Christ left a judge of faith after Peter, it is the bishop of Rome."
+    ],
+    "concepts": [
+      "usus ecclesiae",
+      "iudex fidei",
+      "Romanus pontifex"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e552"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e200": {
+    "summary": "Further arguments. Experience shows Christ's prophecy fulfilled in Rome alone, which has remained firm while other apostolic sees fell; empty opinions fade with time, but this one has grown stronger. Councils err without the pope and do not err with him, so that their firmness derives from him. If he could err, the condemnation of many heresies would be uncertain.",
+    "claims": [
+      "The firmness of councils and of the Church derives from the pope.",
+      "If the pope could err in defining faith, the condemnation of many heresies would be uncertain."
+    ],
+    "concepts": [
+      "experientia",
+      "indefectibilitas",
+      "confirmatio pontificis",
+      "damnatio haereticorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621-d1e122",
+        "Z4Yt34-d1e511-d1e262"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e322": {
+    "summary": "Another argument: when the fathers of a council disagree about Scripture or the canon, some judge must decide, and the Church recognizes none but the pope. If he can err, his judgment will be uncertain.",
+    "claims": [
+      "Only the pope can decide a dispute between the fathers of a council."
+    ],
+    "concepts": [
+      "iudex controversiarum",
+      "canon",
+      "concilium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621-d1e200"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e341": {
+    "summary": "Another argument: no appeal in matters of faith from Rome was ever admitted. If Rome could err and a council could not, it would be against natural reason to refuse one.",
+    "claims": [
+      "No appeal lies from the Apostolic See in causes of faith."
+    ],
+    "concepts": [
+      "appellatio ad concilium",
+      "sedes apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e359": {
+    "summary": "Continues: Gelasius concludes from this that the Apostolic See judges the whole Church and is judged by no one. If a general council were needed to condemn each heretic, heretics would meanwhile go unpunished. The creed also calls the Church apostolic, and only Rome still bears that name.",
+    "claims": [
+      "The Apostolic See judges the whole Church and is judged by none."
+    ],
+    "concepts": [
+      "appellatio ad concilium",
+      "providentia Christi",
+      "ecclesia apostolica",
+      "Gelasius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621-d1e341"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e405": {
+    "summary": "Asks whether it is heretical to say that the Apostolic See can fall from the faith. Cano will not anticipate the Church's judgment, but thinks that a general council would condemn it as heresy. He supports this from Jerome, Cyprian, Ambrose and Gregory, for whom to abandon the faith of Peter's see is to leave the Church.",
+    "claims": [
+      "The claim that the Apostolic See can fall from the faith deserves to be condemned as heretical, though the Church has not yet expressly judged it."
+    ],
+    "concepts": [
+      "haeresis",
+      "censura theologica",
+      "unitas ecclesiae",
+      "cathedra Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e621-d1e499": {
+    "summary": "Strengthens the case. Nicholas called it heresy to take away the privilege of Rome, and the eighth synod confirmed this. Peter's privileges were given to him as pastor and not as a private person. In a disputed question the faithful either follow an erring see into error or refuse, against Christ's words. Peter of Osma was condemned for saying that the Church of the city of Rome can err, and Martin V treats dissent from Rome on the sacraments as heresy. Succession is also an apostolic tradition. Cano still leaves the formal judgment to the Church, out of regard for learned Catholics who disagree, but calls their opinion a plague, and concludes that the Apostolic See provides theologians with firm arguments.",
+    "claims": [
+      "Peter's privileges in teaching were given to him as pastor and pass to his successors.",
+      "The Apostolic See provides firm arguments in theology.",
+      "Catholics who hold that the pope can err in judging faith favour the cause of the heretics."
+    ],
+    "concepts": [
+      "Petrus de Osma",
+      "haeresis",
+      "persona publica",
+      "traditio apostolica",
+      "infallibilitas papae",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e621-d1e405",
+        "Z4Yt34-d1e511-d1e868"
+      ]
+    }
+  }
+}

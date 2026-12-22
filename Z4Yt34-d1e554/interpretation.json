@@ -1,0 +1,254 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e554.xml"
+  },
+  "Z4Yt34-d1e554": {
+    "summary": "Book 6, chapter 1 limits the question to the pope's authority in doctrine and collects twelve arguments against it, mostly alleged errors or contradictions of particular popes on marriage, baptism, poverty and the eucharist, their use of Scripture, and the cases of Peter himself and Honorius. It ends with a list of Catholic theologians, above all Parisians, who thought that the Apostolic See could err in judging faith. The replies are in chapter 8.",
+    "claims": [
+      "The question concerns the pope's authority in doctrine and not his power in general."
+    ],
+    "concepts": [
+      "auctoritas doctrinalis",
+      "sedes apostolica",
+      "error in fide",
+      "infallibilitas papae",
+      "Honorius"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e554-d1e109",
+        "Z4Yt34-d1e554-d1e125",
+        "Z4Yt34-d1e554-d1e132",
+        "Z4Yt34-d1e554-d1e180",
+        "Z4Yt34-d1e554-d1e212",
+        "Z4Yt34-d1e554-d1e228",
+        "Z4Yt34-d1e554-d1e250",
+        "Z4Yt34-d1e554-d1e283",
+        "Z4Yt34-d1e554-d1e322",
+        "Z4Yt34-d1e554-d1e348",
+        "Z4Yt34-d1e554-d1e358",
+        "Z4Yt34-d1e554-d1e417",
+        "Z4Yt34-d1e554-d1e437"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e109": {
+    "summary": "Printed title of Book 6, on the authority of the Roman Church, the fifth of the loci.",
+    "claims": [],
+    "concepts": [
+      "ecclesia Romana",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e554-d1e125": {
+    "summary": "Printed title of the chapter: setting out the arguments by which the authority of this locus is attacked.",
+    "claims": [],
+    "concepts": [
+      "ecclesia Romana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e132": {
+    "summary": "Limits the subject. Theologians treat papal power at length, but Cano will consider only its authority in doctrine. He will set out the objections, then establish the locus, then answer them.",
+    "claims": [
+      "The question of this locus is the pope's authority in doctrine and not the extent of his power in general."
+    ],
+    "concepts": [
+      "auctoritas doctrinalis",
+      "potestas papae",
+      "sedes apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e554-d1e180": {
+    "summary": "First and second arguments: John XXII taught publicly that the souls of the just do not see God before the day of judgment; and Celestine III held that a marriage is dissolved when one of the spouses falls into heresy, against the gospel.",
+    "claims": [],
+    "concepts": [
+      "visio beatifica",
+      "Ioannes XXII",
+      "Celestinus III",
+      "dissolutio matrimonii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e212": {
+    "summary": "Third argument: Alexander III reports that some of his predecessors judged an unconsummated marriage dissolved by a later consummated one.",
+    "claims": [],
+    "concepts": [
+      "matrimonium ratum",
+      "Alexander III",
+      "error in fide"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e228": {
+    "summary": "Fourth argument: Alexander III declared it contrary to divine law to void wills that lack five or seven witnesses, though the civil law that does this is accepted by churchmen.",
+    "claims": [],
+    "concepts": [
+      "testamentum",
+      "testes",
+      "lex divina",
+      "lex civilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e250": {
+    "summary": "Fifth argument: Innocent I and Innocent III treat precepts of the old law as binding under the gospel, against Scripture and the council of Florence.",
+    "claims": [],
+    "concepts": [
+      "lex vetus",
+      "Innocentius I",
+      "Innocentius III"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e283": {
+    "summary": "Sixth and seventh arguments: Nicholas III and John XXII contradict each other on Christ's poverty, and Nicholas I contradicts Pelagius and Zachary on baptism in the name of Christ alone.",
+    "claims": [],
+    "concepts": [
+      "paupertas Christi",
+      "forma baptismi",
+      "contradictio pontificum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e322": {
+    "summary": "Eighth argument: Gregory the Great and Gregory III allowed a man whose wife was too ill for marital relations to marry another, which Gratian calls contrary to the gospel.",
+    "claims": [],
+    "concepts": [
+      "matrimonium",
+      "infirmitas",
+      "Gregorius Magnus",
+      "Gratianus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e348": {
+    "summary": "Ninth argument: Gelasius says that the substance of bread and wine remains after consecration.",
+    "claims": [],
+    "concepts": [
+      "transsubstantiatio",
+      "Gelasius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e358": {
+    "summary": "Tenth argument: popes often misinterpret Scripture. They prove Roman primacy from 'You are Peter' and the referral of major causes from 'I have prayed for you', although those words were spoken to Peter alone, and if applied to successors would imply that every pope must first fall away.",
+    "claims": [],
+    "concepts": [
+      "Tu es Petrus",
+      "interpretatio scripturae",
+      "primatus Romanus",
+      "oratio Christi pro Petro"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e417": {
+    "summary": "Eleventh argument: the privilege would derive from Peter's, but Ambrose says that Peter himself lost faith; and Anastasius and Honorius erred.",
+    "claims": [],
+    "concepts": [
+      "fides Petri",
+      "Honorius",
+      "Anastasius II",
+      "papa haereticus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e554-d1e437": {
+    "summary": "Last argument: Jerome and Ambrose freely set aside Roman customs, and the council in Trullo corrected one. Cano then lists those who hold that the Apostolic See can err even in judging faith: Gerson, Almain, Adrian of Utrecht, seemingly Gratian and at times Netter and Torquemada, Erasmus, and Luther with all heretics.",
+    "claims": [],
+    "concepts": [
+      "consuetudo Romana",
+      "Gerson",
+      "Almainus",
+      "Hadrianus VI",
+      "Erasmus",
+      "infallibilitas papae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e132"
+      ]
+    }
+  }
+}

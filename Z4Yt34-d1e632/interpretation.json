@@ -1,0 +1,479 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e632.xml"
+  },
+  "Z4Yt34-d1e632": {
+    "summary": "Book 6, chapter 8 answers the arguments of chapter 1. It rejects the separation of the see from its occupant and puts in its place the distinction between a pope's personal and judicial error: he can be mistaken, or even a heretic like Honorius, as a private person, but does not err when he judges for the Church. Only the conclusion of a decree is protected, not its reasons or passing remarks. The reply on Peter's successor contains an important account of theological conclusions: that the bishop of Rome is Peter's successor is known from history, but joined to a revealed premise it gives a doctrine that cannot be denied without heresy.",
+    "claims": [
+      "A pope can err personally but not when he judges a question of faith for the Church.",
+      "Infallibility covers the conclusion of a decree and not its supporting reasons.",
+      "A conclusion drawn from a revealed and a naturally certain premise belongs to Catholic doctrine.",
+      "Only the public privileges of Peter pass to his successors."
+    ],
+    "concepts": [
+      "error personalis",
+      "error iudicialis",
+      "papa haereticus",
+      "Honorius",
+      "conclusio theologica",
+      "certitudo historica",
+      "successio Petri",
+      "sedes et sedens"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e632-d1e109",
+        "Z4Yt34-d1e632-d1e120",
+        "Z4Yt34-d1e632-d1e162",
+        "Z4Yt34-d1e632-d1e253",
+        "Z4Yt34-d1e632-d1e280",
+        "Z4Yt34-d1e632-d1e313",
+        "Z4Yt34-d1e632-d1e326",
+        "Z4Yt34-d1e632-d1e400",
+        "Z4Yt34-d1e632-d1e416",
+        "Z4Yt34-d1e632-d1e588",
+        "Z4Yt34-d1e632-d1e637",
+        "Z4Yt34-d1e632-d1e774",
+        "Z4Yt34-d1e632-d1e796",
+        "Z4Yt34-d1e632-d1e820",
+        "Z4Yt34-d1e632-d1e957",
+        "Z4Yt34-d1e632-d1e1118",
+        "Z4Yt34-d1e632-d1e1245",
+        "Z4Yt34-d1e632-d1e1393",
+        "Z4Yt34-d1e632-d1e1547",
+        "Z4Yt34-d1e632-d1e1563",
+        "Z4Yt34-d1e632-d1e1806"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e109": {
+    "summary": "Printed title of the chapter: in which the arguments of the first chapter are refuted.",
+    "claims": [],
+    "concepts": [
+      "infallibilitas papae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e120": {
+    "summary": "Rejects the solution of theologians who say that the pope can err but the Roman Church cannot. In judging faith there is no difference between the see and the one who sits in it, since we seek the pope's judgment and not that of the Roman faithful.",
+    "claims": [
+      "In judgments of faith the Apostolic See and the pope who occupies it cannot be separated."
+    ],
+    "concepts": [
+      "sedes et sedens",
+      "sedes apostolica",
+      "Romanus pontifex"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e437"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e162": {
+    "summary": "Gives further reasons: the power to judge, bind and feed is in the bishop and not in the Roman people, and the privilege was given first to Peter and his successors. In place of the rejected distinction Cano puts another, between personal and judicial error. A mistake in Innocent IV's commentaries on the decretals is the man's; a mistake in a judgment on faith would be the public judge's.",
+    "claims": [
+      "Personal error must be distinguished from judicial error.",
+      "A pope can err as a private person but not in a judgment of faith."
+    ],
+    "concepts": [
+      "error personalis",
+      "error iudicialis",
+      "persona publica",
+      "privilegium Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e253": {
+    "summary": "Answers the first argument: John XXII defined nothing about the vision of God, being prevented by death; and if he held the error before, he was not a heretic, since the Church had not yet defined the matter.",
+    "claims": [
+      "John XXII did not define his opinion on the beatific vision."
+    ],
+    "concepts": [
+      "Ioannes XXII",
+      "visio beatifica",
+      "definitio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e180",
+        "Z4Yt34-d1e632-d1e162"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e280": {
+    "summary": "Answers the second: Celestine thought so but did not define it, and even Innocent III, who corrects him, only gives his opinion. Not everything in the books of law is a doctrine of faith.",
+    "claims": [
+      "Not everything contained in the decretals is a doctrine of faith."
+    ],
+    "concepts": [
+      "Celestinus III",
+      "definitio",
+      "opinio",
+      "epistolae decretales"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e180",
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e313": {
+    "summary": "Answers the third: when Alexander says that his predecessors 'judged' otherwise, the word means that they thought so.",
+    "claims": [],
+    "concepts": [
+      "iudicium",
+      "opinio",
+      "Alexander III"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e212"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e326": {
+    "summary": "Takes up the fourth, the hardest. Alexander does decide by papal authority, since he threatens anathema. Yet the gospel does not command that all cases be settled by two or three witnesses, since popes have required seventy-two against a bishop. The civil law on wills is therefore not contrary to divine law.",
+    "claims": [
+      "The rule of two or three witnesses is not a precept of the gospel for every case."
+    ],
+    "concepts": [
+      "testes",
+      "lex evangelica",
+      "lex civilis",
+      "Alexander III"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e228"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e400": {
+    "summary": "Adds that human dishonesty, and not the law, is the cause of the demand for more witnesses. Whether Alexander erred remains to be seen.",
+    "claims": [],
+    "concepts": [
+      "testes",
+      "fraus",
+      "lex civilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e326"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e416": {
+    "summary": "Distinguishes in papal decrees the conclusion from the reasons given for it. In the conclusion popes cannot err when they decide a question of faith from the apostolic tribunal; their reasons may be only probable and need not be defended, just as councils sometimes prove a truth by an unsuitable text. Alexander ruled only for his own subjects in both spheres and called the civil custom 'foreign' to divine law, not contrary to it. The fifth argument is answered in the same way.",
+    "claims": [
+      "Infallibility belongs to the conclusion of a papal decree and not to the reasons given for it.",
+      "Councils and popes sometimes support true definitions with merely probable arguments."
+    ],
+    "concepts": [
+      "conclusio et ratio decreti",
+      "infallibilitas papae",
+      "argumentum probabile",
+      "Alexander III"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e326",
+        "Z4Yt34-d1e554-d1e228",
+        "Z4Yt34-d1e554-d1e250"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e588": {
+    "summary": "Finishes the fifth: some old laws are called divine because God once gave them, but they bind now only because the Church has adopted them. Answers the sixth with Torquemada: John XXII explains Nicholas III, who himself notes that Christ sometimes had a purse, and there is no contradiction.",
+    "claims": [
+      "Precepts of the old law bind now only by the Church's new institution.",
+      "John XXII does not contradict Nicholas III on Christ's poverty."
+    ],
+    "concepts": [
+      "lex vetus",
+      "institutio ecclesiae",
+      "paupertas Christi",
+      "Turrecremata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e250",
+        "Z4Yt34-d1e554-d1e283",
+        "Z4Yt34-d1e632-d1e416"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e637": {
+    "summary": "Answers the seventh: neither pope defined the question. Nicholas was asked about baptism given by a Jew or pagan and added his remark on the name of Christ in passing, where he could err and did. The two can also be reconciled, by limiting Nicholas to extreme necessity. Cano himself thinks that the apostles never used such a form: 'in the name of Christ' means by his authority.",
+    "claims": [
+      "What a pope adds in passing to the question asked can be false.",
+      "Baptism 'in the name of Christ' means baptism by his authority and not a form of words."
+    ],
+    "concepts": [
+      "obiter dicta",
+      "forma baptismi",
+      "Nicolaus I",
+      "Pelagius I",
+      "in nomine Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e283",
+        "Z4Yt34-d1e632-d1e162"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e774": {
+    "summary": "Begins the reply to the eighth: Gratian was rash to call Gregory's judgment contrary to the gospel, since both Gregorys were learned and holy.",
+    "claims": [],
+    "concepts": [
+      "Gratianus",
+      "Gregorius Magnus",
+      "matrimonium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e322"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e796": {
+    "summary": "Completes it: the popes speak of a wife who was incapable of marital relations before the marriage, as Gregory explains elsewhere, so that the marriage was null.",
+    "claims": [
+      "The two Gregorys speak of impotence that precedes marriage and not of later illness."
+    ],
+    "concepts": [
+      "impotentia",
+      "matrimonium",
+      "impedimentum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e774"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e820": {
+    "summary": "Answers the ninth by denying that the book on the two natures is by Pope Gelasius. It treats the dispute as recent, never mentions Leo or Chalcedon, names Damasus without honour, counts the Arian Eusebius as Catholic and cites few Latin Fathers; Gelasius is recorded as writing five books and not this small one. Cano considers Gennadius or Gelasius of Caesarea instead. Even if it were his, a pope who publishes a book gives his opinion like other learned men and does not judge.",
+    "claims": [
+      "The treatise on the two natures is not by Pope Gelasius.",
+      "A pope who publishes a book does not thereby pronounce as judge of the faith."
+    ],
+    "concepts": [
+      "Gelasius",
+      "authenticitas",
+      "argumenta critica",
+      "transsubstantiatio",
+      "doctor privatus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e348",
+        "Z4Yt34-d1e632-d1e162"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e957": {
+    "summary": "Begins the reply to the tenth with a rule of interpretation. Words that Christ spoke to someone as a private person apply to all the faithful; words spoken to the apostles as priests apply to later priests; words spoken to Peter as head of the Church apply to his successors, and this in the literal sense, as a ruler's instructions to an official pass to those who follow him in office.",
+    "claims": [
+      "What Christ said to Peter as pastor of the Church applies in the literal sense to his successors.",
+      "Christ's words must be interpreted according to the capacity in which the person was addressed."
+    ],
+    "concepts": [
+      "regula interpretandi",
+      "sensus litteralis",
+      "persona privata",
+      "officium",
+      "successio Petri",
+      "sacerdotium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e358",
+        "Z4Yt34-d1e576-d1e552"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e1118": {
+    "summary": "Second point: that the bishop of Rome succeeds Peter is not in itself revealed in Scripture but known from reliable histories, that Peter placed his see at Rome and died there. Nineteen witnesses are listed against those who deny it. That Peter's successor has his power is in the gospel; that this successor is the bishop of Rome is gathered from the facts.",
+    "claims": [
+      "That Peter has successors with his power is known from the gospel.",
+      "That the bishop of Rome is that successor is known from history and is not revealed in Scripture."
+    ],
+    "concepts": [
+      "quaestio facti",
+      "historia",
+      "successio Petri",
+      "fides humana",
+      "Petrus Romae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e957"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e1245": {
+    "summary": "Third point: Catholic doctrine includes not only what is expressly revealed but also what follows evidently from a revealed premise together with one that is certain by natural light. Whoever denies the conclusion denies the revealed premise. The examples are Christ's two wills and his ability to laugh, the authority of Nicaea, and the validity of present priests' consecration. The Roman primacy is known in this way, from the gospel and history together.",
+    "claims": [
+      "What follows evidently from a revealed premise and a naturally certain one belongs to Catholic doctrine.",
+      "To deny such a conclusion is heretical, because it denies the revealed premise.",
+      "Certainty about the authority of a particular council depends in part on historical knowledge.",
+      "The Roman primacy follows from the gospel together with reliable history."
+    ],
+    "concepts": [
+      "conclusio theologica",
+      "revelatio",
+      "lumen naturale",
+      "haeresis",
+      "certitudo historica",
+      "facta dogmatica",
+      "consequentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e1118",
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e1393": {
+    "summary": "Offers a second explanation: faith is contained in tradition as well as Scripture, and the Roman succession was handed down by the apostles, as the rules of Book 3 show, since it was acknowledged before any council or emperor. Christ probably revealed to Peter that he should move his see to Rome. This refutes those who think that the primacy began with Phocas or after Jerome.",
+    "claims": [
+      "The succession of the bishop of Rome to Peter is an apostolic tradition."
+    ],
+    "concepts": [
+      "traditio apostolica",
+      "successio Petri",
+      "Phocas",
+      "primatus Romanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e1245",
+        "Z4Yt34-d1e342-d1e553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e1547": {
+    "summary": "Begins the reply to the eleventh: not even Peter's personal faith failed. No apostle could err in teaching the faith, but it was Peter's special privilege that his personal faith could not fail either.",
+    "claims": [
+      "Peter's personal faith could not fail."
+    ],
+    "concepts": [
+      "fides personalis",
+      "privilegium Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e554-d1e417",
+        "Z4Yt34-d1e449-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e1563": {
+    "summary": "Defends this: Peter ran to the tomb and so believed the women, and Ambrose means by 'faith' his loyalty. A difficulty follows: if Christ's prayer extends to successors, their personal faith should not fail either. Pighius accepted this and declared every pope free of heresy, on the ground that a crooked rule cannot make others straight. Cano allows that this can be argued, but it cannot be reconciled with Honorius, whom three general councils and two popes condemned.",
+    "claims": [
+      "Pope Honorius was condemned as a heretic by general councils and by later popes.",
+      "Pighius's view that no pope has ever been a heretic cannot be sustained."
+    ],
+    "concepts": [
+      "Honorius",
+      "Albertus Pighius",
+      "papa haereticus",
+      "fides personalis",
+      "oratio Christi pro Petro"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e1547",
+        "Z4Yt34-d1e554-d1e417"
+      ]
+    }
+  },
+  "Z4Yt34-d1e632-d1e1806": {
+    "summary": "Resolves the difficulty and ends the book. The canons allow the flock to judge its pastor in one case, heresy, so that a pope can be a heretic; but there is no example of one who defined anything against the faith. Of Peter's privileges, those that belonged to his personal excellence, like unfailing inner faith, did not pass on; those that serve the common good did. A pope's inner faith is not necessary to the Church, and his hidden error cannot harm it, but his public judgment is preserved by God even if he errs privately. Last argument: bad Roman morals need no defence, though good sons cover their father's shame. Customs that Rome teaches the whole Church to keep must be kept, but local Roman customs need not be, and it is these that Jerome and Ambrose mean.",
+    "claims": [
+      "A pope can be a heretic as a private person, but no pope has defined anything contrary to the faith.",
+      "Only those privileges of Peter that serve the common good of the Church pass to his successors.",
+      "A pope's hidden personal error does not harm the Church.",
+      "Local Roman customs do not bind other churches."
+    ],
+    "concepts": [
+      "papa haereticus",
+      "privilegium personale",
+      "privilegium publicum",
+      "infallibilitas papae",
+      "fides interior",
+      "bonum commune ecclesiae",
+      "consuetudo Romana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e632-d1e1563",
+        "Z4Yt34-d1e632-d1e162",
+        "Z4Yt34-d1e554-d1e437"
+      ]
+    }
+  }
+}

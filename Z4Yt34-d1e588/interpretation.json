@@ -1,0 +1,304 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e588.xml"
+  },
+  "Z4Yt34-d1e588": {
+    "summary": "Book 6, chapter 4 argues from the testimony of the popes, from Anacletus to Innocent I and beyond, that the bishop of Rome succeeds Peter by divine law. The recurring themes are Christ's words to Peter, the referral of major causes to Rome, and the unbroken purity of its faith. Cano defends the disputed canons of Nicaea quoted by Julius, and ends with the profession of faith required of those returning from schism.",
+    "claims": [
+      "The bishop of Rome succeeds Peter by divine law in firmness of faith and in judging disputes."
+    ],
+    "concepts": [
+      "testimonium pontificum",
+      "Romanus pontifex",
+      "successio Petri",
+      "causae maiores",
+      "concilium Nicaenum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e588-d1e109",
+        "Z4Yt34-d1e588-d1e120",
+        "Z4Yt34-d1e588-d1e216",
+        "Z4Yt34-d1e588-d1e232",
+        "Z4Yt34-d1e588-d1e259",
+        "Z4Yt34-d1e588-d1e285",
+        "Z4Yt34-d1e588-d1e296",
+        "Z4Yt34-d1e588-d1e307",
+        "Z4Yt34-d1e588-d1e327",
+        "Z4Yt34-d1e588-d1e347",
+        "Z4Yt34-d1e588-d1e381",
+        "Z4Yt34-d1e588-d1e401",
+        "Z4Yt34-d1e588-d1e538",
+        "Z4Yt34-d1e588-d1e567",
+        "Z4Yt34-d1e588-d1e615"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e109": {
+    "summary": "Printed title of the chapter: showing that the bishop of Rome is the one who by divine law succeeds Peter in firmness of faith and in settling religious disputes.",
+    "claims": [],
+    "concepts": [
+      "Romanus pontifex",
+      "successio Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e120": {
+    "summary": "Proposes to show that Peter's firmness and authority reside in the Roman see, a point denied by heretics and by some Catholics. Cajetan's treatment has persuaded few because of its obscure style. Cano begins with witnesses, first the popes; Anacletus says that the Lord himself, and not the apostles, gave Rome its primacy and that major causes are to be referred to it.",
+    "claims": [
+      "Peter's authority and firmness in faith reside in the Roman see."
+    ],
+    "concepts": [
+      "ecclesia Romana",
+      "testimonium pontificum",
+      "causae maiores",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e552"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e216": {
+    "summary": "Testimony of Evaristus: doubts are to be referred to the Apostolic See as to the head. Cano infers that the pope was recognized as teacher of the faith from the Church's beginning.",
+    "claims": [
+      "The pope was recognized as teacher of the faith from the beginning of the Church."
+    ],
+    "concepts": [
+      "testimonium pontificum",
+      "magister fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e232": {
+    "summary": "Testimonies of Alexander I, Sixtus I and Eleutherius that the affairs of all churches were entrusted to the Roman see as to a head, and that judgments on bishops are referred to it.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "causae maiores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e259": {
+    "summary": "Testimonies of Pius I and Victor that the Lord made the Roman see head of all churches, and that the causes of bishops have belonged to it since the apostles.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "caput ecclesiarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e285": {
+    "summary": "Testimony of Zephyrinus that major causes are to be decided by the Apostolic See and no other.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "causae maiores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e296": {
+    "summary": "Testimony of Marcellus that major causes are referred to Rome by divine command and apostolic tradition.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "causae maiores",
+      "traditio apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e307": {
+    "summary": "Testimony of Eusebius: Christ's words to Peter are proved by the event, since the Catholic religion has always been kept without stain in the Apostolic See.",
+    "claims": [
+      "The Catholic faith has always been kept unstained in the Apostolic See."
+    ],
+    "concepts": [
+      "testimonium pontificum",
+      "Tu es Petrus",
+      "indefectibilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e327": {
+    "summary": "Testimony of Melchiades that Christ entrusted the privilege of judging bishops to Peter and that Peter left it to his see, to prevent schism.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "schisma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e347": {
+    "summary": "Testimony of Mark, with Lucius and Felix: the Roman Church has never strayed from the apostolic tradition and remains unstained according to Christ's promise that Peter's faith should not fail.",
+    "claims": [
+      "The Roman Church has never strayed from the apostolic tradition."
+    ],
+    "concepts": [
+      "testimonium pontificum",
+      "oratio Christi pro Petro",
+      "traditio apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e381": {
+    "summary": "Testimony of Julius that the right to summon councils and to judge major causes belongs to Rome, as the apostles and Nicaea laid down.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "convocatio concilii",
+      "concilium Nicaenum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e401": {
+    "summary": "Second testimony of Julius, who quotes canons of Nicaea on appeals to Rome that are missing from present copies. Cano defends them: Julius swore that they were in the Roman archive, he wrote to men who had been at the council and could have exposed a forgery, and Athanasius and the Egyptian bishops say that heretics burned them.",
+    "claims": [
+      "The council of Nicaea acknowledged that Peter's power passed to the bishop of Rome."
+    ],
+    "concepts": [
+      "concilium Nicaenum",
+      "canones deperditi",
+      "appellatio",
+      "fides testium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e381"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e538": {
+    "summary": "Testimony of Damasus that no council is valid without apostolic authority, and that Christ built the Church on the Apostolic See.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "confirmatio pontificis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e567": {
+    "summary": "Testimony of Innocent I that questions of faith are by ancient custom referred to Rome, followed by a list of further popes and canons, down to Unam sanctam, which Fifth Lateran renewed.",
+    "claims": [],
+    "concepts": [
+      "testimonium pontificum",
+      "sedes apostolica",
+      "quaestio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e588-d1e615": {
+    "summary": "Draws the conclusion: the popes agree that Peter's firmness belongs to their see, and to deny it is, by Irenaeus's rule, to deny the authority of the Church. For this reason churches returning from schism had to profess that the full and true solidity of the Christian religion is in the Apostolic See.",
+    "claims": [
+      "The unanimous testimony of the popes proves that Peter's firmness in faith belongs to the Roman see.",
+      "Churches returning from schism were received only on professing the faith of the Apostolic See."
+    ],
+    "concepts": [
+      "consensus",
+      "professio fidei",
+      "schisma",
+      "Hormisdas",
+      "sedes apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e120",
+        "Z4Yt34-d1e588-d1e307"
+      ]
+    }
+  }
+}

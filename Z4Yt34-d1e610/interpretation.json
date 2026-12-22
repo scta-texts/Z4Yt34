@@ -1,0 +1,203 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e610.xml"
+  },
+  "Z4Yt34-d1e610": {
+    "summary": "Book 6, chapter 6 quotes councils from Nicaea to Trent on Roman primacy. The strongest evidence is the approval by councils of papal letters which state that Rome has never strayed from the faith, and the definition of Florence. This ends the argument from testimony.",
+    "claims": [
+      "The general councils acknowledge the primacy and teaching authority of the bishop of Rome."
+    ],
+    "concepts": [
+      "testimonium conciliorum",
+      "primatus Romanus",
+      "mater et magistra",
+      "sedes apostolica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e610-d1e109",
+        "Z4Yt34-d1e610-d1e118",
+        "Z4Yt34-d1e610-d1e142",
+        "Z4Yt34-d1e610-d1e151",
+        "Z4Yt34-d1e610-d1e256",
+        "Z4Yt34-d1e610-d1e332",
+        "Z4Yt34-d1e610-d1e345",
+        "Z4Yt34-d1e610-d1e384",
+        "Z4Yt34-d1e610-d1e454",
+        "Z4Yt34-d1e610-d1e463"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e109": {
+    "summary": "Printed title of the chapter: giving the clearest testimonies of councils to the force and authority of the Roman Church.",
+    "claims": [],
+    "concepts": [
+      "concilia",
+      "ecclesia Romana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e118": {
+    "summary": "Explains that the councils' own words will be quoted, whereas popes and saints were mostly cited by reference to avoid length.",
+    "claims": [],
+    "concepts": [
+      "testimonium conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e599-d1e275"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e142": {
+    "summary": "Refers for Nicaea to what was said in chapter 4.",
+    "claims": [],
+    "concepts": [
+      "concilium Nicaenum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e588-d1e401"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e151": {
+    "summary": "Testimony of Chalcedon, partly from Aquinas, whose passages are missing in present copies: the fathers call Leo universal, accept his doctrine as Peter's and ask for his confirmation. Testimony of the fifth synod, whose fathers subscribed Mennas's statement that he follows and obeys the Apostolic See.",
+    "claims": [
+      "The council of Chalcedon accepted Leo's doctrine as Peter's."
+    ],
+    "concepts": [
+      "concilium Chalcedonense",
+      "Leo Magnus",
+      "Mennas",
+      "sedes apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e256": {
+    "summary": "Testimony of the sixth synod, which approved Agatho's letter stating that the Roman Church has never turned from the way of truth, according to Christ's promise to Peter.",
+    "claims": [
+      "The sixth synod approved the statement that the Roman Church has never erred from the apostolic tradition."
+    ],
+    "concepts": [
+      "sexta synodus",
+      "Agatho",
+      "oratio Christi pro Petro"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e332": {
+    "summary": "Testimony of the seventh synod, which approved Hadrian I's letter calling Rome the head of all churches.",
+    "claims": [],
+    "concepts": [
+      "septima synodus",
+      "caput ecclesiarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e345": {
+    "summary": "Testimony of the eighth synod, which accepted the profession sent by Hadrian II and declared that it followed the Apostolic See in all things.",
+    "claims": [],
+    "concepts": [
+      "octava synodus",
+      "professio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118",
+        "Z4Yt34-d1e588-d1e615"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e384": {
+    "summary": "Testimonies of Roman and general synods under Symmachus, Nicholas and Leo IX, of Fourth Lateran on Joachim, of Lyons, and of Trent, which calls the Roman Church mother and teacher of all churches.",
+    "claims": [
+      "The Roman Church is mother and teacher of the faithful."
+    ],
+    "concepts": [
+      "mater et magistra",
+      "concilium Lateranense IV",
+      "concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e454": {
+    "summary": "Testimony of Lyons that the pope is Christ's vicar, Peter's successor and ruler of the universal Church.",
+    "claims": [],
+    "concepts": [
+      "concilium Lugdunense",
+      "vicarius Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e610-d1e463": {
+    "summary": "Testimonies of Vienne, that it belongs only to the Apostolic See to declare doubtful points of faith, and of Florence on the pope's primacy and full power. Cano now turns to theological arguments that the pope cannot err when he judges of faith.",
+    "claims": [
+      "It belongs only to the Apostolic See to declare doubts of faith."
+    ],
+    "concepts": [
+      "concilium Viennense",
+      "concilium Florentinum",
+      "plenitudo potestatis",
+      "primatus Romanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e610-d1e118"
+      ]
+    }
+  }
+}

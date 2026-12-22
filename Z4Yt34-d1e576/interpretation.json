@@ -1,0 +1,176 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:58:39Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e576.xml"
+  },
+  "Z4Yt34-d1e576": {
+    "summary": "Book 6, chapter 3 lays the foundation of the locus in three propositions: Christ made Peter pastor of the whole Church; Peter could not err in teaching it; and by divine law someone succeeds to the same authority. The central argument is from purpose: a society always has the authority that its end requires, and the Church needs a judge who can end disputes about faith. Who the successor is has not yet been shown.",
+    "claims": [
+      "Christ made Peter pastor of the universal Church.",
+      "Peter could not err in teaching the Church the faith.",
+      "By divine law Peter has successors in the same authority."
+    ],
+    "concepts": [
+      "primatus Petri",
+      "infallibilitas",
+      "successio Petri",
+      "iudex controversiarum",
+      "finis societatis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e576-d1e109",
+        "Z4Yt34-d1e576-d1e118",
+        "Z4Yt34-d1e576-d1e153",
+        "Z4Yt34-d1e576-d1e160",
+        "Z4Yt34-d1e576-d1e289",
+        "Z4Yt34-d1e576-d1e445",
+        "Z4Yt34-d1e576-d1e552"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e109": {
+    "summary": "Printed title of the chapter: containing three statements that establish that Peter's firmness in faith passes to his successors.",
+    "claims": [],
+    "concepts": [
+      "fides Petri",
+      "successio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e118": {
+    "summary": "Defends the use of scholastic argument, which some dislike, as best suited to refute errors, and announces three propositions on which the question turns.",
+    "claims": [
+      "The scholastic form of argument is the best suited to refuting errors."
+    ],
+    "concepts": [
+      "methodus scholastica",
+      "disputatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e565-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e153": {
+    "summary": "First proposition: Christ made Peter pastor of the universal Church.",
+    "claims": [
+      "Christ made Peter pastor of the universal Church."
+    ],
+    "concepts": [
+      "Petrus",
+      "pastor universalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e160": {
+    "summary": "Proves the first proposition from 'Feed my sheep', which makes no distinction between sheep, and from 'You are Peter'. Christ uses Peter's old name and his father's so that no one could apply the words to another. A long list of Fathers takes the rock to be Peter, and even Augustine, who hesitates, does not reject this.",
+    "claims": [
+      "Christ entrusted all his sheep to Peter without distinction.",
+      "The rock on which the Church is built is Peter."
+    ],
+    "concepts": [
+      "Pasce oves meas",
+      "Tu es Petrus",
+      "petra",
+      "primatus Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e153"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e289": {
+    "summary": "Completes the first proposition and begins the second. The foundation of a house and the head of a body are the same thing under different figures, so that Peter is foundation, head and pastor together; Bucer is wrong that no Father calls him head. Clement's remark that James was made bishop of the apostles shows only their modesty. Second proposition: Peter could not err when he taught the Church or confirmed the faithful, since Christ prayed for him in the singular.",
+    "claims": [
+      "Peter is at once foundation, head and pastor of the Church.",
+      "Peter could not err when teaching the Church or strengthening the faithful."
+    ],
+    "concepts": [
+      "caput ecclesiae",
+      "fundamentum",
+      "oratio Christi pro Petro",
+      "infallibilitas",
+      "Bucerus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e160"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e445": {
+    "summary": "Further proofs of the second proposition. Christ's prayer is always heard. If the gates of hell prevailed against the rock, they would prevail against the Church. The keys must remove ignorance of faith as well as sin, and no one can be bound to a false judgment. If Caiaphas prophesied by reason of his office, Peter must all the more be moved by the Spirit. God chose that the gentiles should hear the gospel from Peter's mouth and believe.",
+    "claims": [
+      "Peter's keys extend to resolving questions of faith.",
+      "The faithful cannot be bound by a false judgment on faith."
+    ],
+    "concepts": [
+      "potestas clavium",
+      "portae inferi",
+      "ignorantia fidei",
+      "Caiphas",
+      "infallibilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e289"
+      ]
+    }
+  },
+  "Z4Yt34-d1e576-d1e552": {
+    "summary": "Third proposition: after Peter's death someone succeeds, by divine law, to the same authority. An everlasting flock needs a lasting pastor. If Peter's power had not passed on, neither would the other apostles'. The Synagogue had one supreme judge for hard questions, and Deuteronomy does not add, as Bucer claims, the condition that he should judge according to the law. The argument is not from figure but from the lesser to the greater. A ruler must have as much authority as the end of his society requires, and the unity of the Church requires someone who can end disputes about faith. Constance condemned the contrary. The privilege was given to Peter for the Church and therefore belongs to his successors.",
+    "claims": [
+      "By divine law someone succeeds to Peter's authority and power.",
+      "A ruler has as much authority as the end of his society requires.",
+      "The privilege of not erring in faith was given to Peter for the good of the Church, and so passes to his successors."
+    ],
+    "concepts": [
+      "successio Petri",
+      "ius divinum",
+      "finis societatis",
+      "iudex controversiarum",
+      "Synagoga",
+      "unitas ecclesiae",
+      "argumentum a minori"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e576-d1e289",
+        "Z4Yt34-d1e576-d1e445"
+      ]
+    }
+  }
+}
