@@ -1,0 +1,179 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e764.xml"
+  },
+  "Z4Yt34-d1e764": {
+    "summary": "Book 8, chapter 7 determines the authority of the canon lawyers by subject. In faith, and in morals fixed by the gospel or by reason, they depend on the theologians; only on positive Church law and penalties does their agreement give theologians a most probable argument. Cano uses the first point to criticize the Spanish Inquisition, in which jurists judge heresy without theologians.",
+    "claims": [
+      "In matters of faith jurists depend on theologians.",
+      "On positive Church law the agreement of jurists gives a most probable argument.",
+      "The judgment of heresy belongs to theologians."
+    ],
+    "concepts": [
+      "iurisperiti",
+      "lex positiva",
+      "iudicium haeresis",
+      "inquisitio",
+      "argumentum probabile"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e764-d1e109",
+        "Z4Yt34-d1e764-d1e114",
+        "Z4Yt34-d1e764-d1e197",
+        "Z4Yt34-d1e764-d1e245",
+        "Z4Yt34-d1e764-d1e296",
+        "Z4Yt34-d1e764-d1e379",
+        "Z4Yt34-d1e764-d1e431",
+        "Z4Yt34-d1e764-d1e509"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e109": {
+    "summary": "Printed number of the seventh chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e764-d1e114": {
+    "summary": "Asks what arguments the authority of the jurists offers theologians, a question that Cano says no one has touched. He divides the contents of papal law into four: what declares the faith; what defines morals from the gospel or natural reason; what regulates Church life and worship by positive law; and penalties. He defends his use of school terms.",
+    "claims": [
+      "Papal law deals with faith, with morals fixed by the gospel or reason, with positive Church discipline, and with penalties."
+    ],
+    "concepts": [
+      "ius canonicum",
+      "lex positiva",
+      "lex evangelica",
+      "lex naturalis",
+      "poenae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e197": {
+    "summary": "First conclusion: in matters of faith the theologian does not need the jurists' authority; they must rather borrow from him the explanation of such titles, because popes and councils decide them from principles that belong to theology.",
+    "claims": [
+      "In matters of faith the jurist depends on the theologian and not the reverse."
+    ],
+    "concepts": [
+      "quaestio fidei",
+      "iurisperiti",
+      "theologus",
+      "principia theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e764-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e245": {
+    "summary": "Applies this to the Spanish Inquisition, where jurists hold the first place and theologians the last or none. To decide what is heresy comes before fixing penalties and is more serious, yet no theologians are appointed as judges for it. Cano appeals to Christian princes to add approved theologians to the tribunal.",
+    "claims": [
+      "The judgment of what is heretical belongs to theologians, and penalties to jurists.",
+      "Theologians should be made judges in the tribunal of the Inquisition."
+    ],
+    "concepts": [
+      "inquisitio",
+      "iudicium haeresis",
+      "theologus",
+      "iurisperiti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e764-d1e197"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e296": {
+    "summary": "Second conclusion: in morals, so far as gospel or reason determines them, the jurists' authority adds little or nothing. The theologian finds in the law what derives from his own principles, as arithmetic does in music. Those jurists are wrong who say that on usury and simony one should go to them and not to theologians.",
+    "claims": [
+      "In morals determined by the gospel or natural reason, theologians and not jurists are the authorities."
+    ],
+    "concepts": [
+      "doctrina morum",
+      "usura",
+      "simonia",
+      "scientia subalternata",
+      "iurisperiti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e764-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e379": {
+    "summary": "Third conclusion: on positive Church law and its penalties, the agreement of all the jurists should carry great weight with the theologian, since each expert is to be believed in his own art.",
+    "claims": [
+      "On positive Church law the common opinion of the jurists should carry great weight with theologians."
+    ],
+    "concepts": [
+      "lex positiva",
+      "opinio communis",
+      "peritis in arte credendum",
+      "iurisperiti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e764-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e431": {
+    "summary": "Supports the third conclusion: Church judges follow the jurists' common opinion, and the Church by approving the practice seems to approve the interpretation. Christ may be supposed to help them, since dead laws need living interpreters and God does not fail in what is necessary. The agreement of all the jurists therefore gives a most probable argument in these matters.",
+    "claims": [
+      "The agreement of all the jurists gives a most probable argument on positive Church law.",
+      "Laws need living interpreters."
+    ],
+    "concepts": [
+      "interpretatio legum",
+      "usus ecclesiae",
+      "argumentum probabile",
+      "Spiritus veritatis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e764-d1e379"
+      ]
+    }
+  },
+  "Z4Yt34-d1e764-d1e509": {
+    "summary": "Printed note marking the end of the eighth book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

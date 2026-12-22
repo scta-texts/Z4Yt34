@@ -1,0 +1,81 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e652.xml"
+  },
+  "Z4Yt34-d1e652": {
+    "summary": "Book 7, chapter 1 sets out the case against treating the Fathers as a certain source of argument. Augustine and Aquinas separate them from the canonical writers; individual Fathers erred; majorities of them have been set aside; and even their unanimity about the Virgin's conception does not bind the Church. The later chapters answer by separating the number of Fathers from the kind of question.",
+    "claims": [],
+    "concepts": [
+      "auctoritas sanctorum",
+      "consensus patrum",
+      "auctores canonici",
+      "immaculata conceptio",
+      "argumentum probabile"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e652-d1e109",
+        "Z4Yt34-d1e652-d1e127",
+        "Z4Yt34-d1e652-d1e318"
+      ]
+    }
+  },
+  "Z4Yt34-d1e652-d1e109": {
+    "summary": "Printed title of Book 7, on the authority of the saints, the sixth of the loci, with the heading of the first chapter.",
+    "claims": [],
+    "concepts": [
+      "auctoritas sanctorum",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e652-d1e127": {
+    "summary": "Collects the arguments against the saints' authority. Augustine says repeatedly that no one but the sacred authors is to be believed just because he said something, and Aquinas makes arguments from the doctors only probable, since faith rests on the revelation made to the canonical writers. The Fathers contain errors even in matters of faith. Agreement among most of them does not give certainty either: nearly all held that the world was made over six days, and that Moses did not see God's essence, yet Augustine's contrary opinions are thought probable.",
+    "claims": [],
+    "concepts": [
+      "auctoritas sanctorum",
+      "argumentum probabile",
+      "auctores canonici",
+      "consensus patrum",
+      "opus sex dierum",
+      "visio Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e652-d1e318": {
+    "summary": "The strongest objection: every saint who mentions the matter says that the Virgin was conceived in original sin, and yet the opposite is held probably and piously in the Church. Erasmus could use this as an unanswerable argument that the agreement of all the saints proves nothing. Other arguments are that the saints wrote with a human spirit, and Osiander's, that all the old commentators misread Hosea's 'Out of Egypt I called my son'.",
+    "claims": [],
+    "concepts": [
+      "immaculata conceptio",
+      "consensus patrum",
+      "Erasmus",
+      "Osiander",
+      "spiritus humanus",
+      "sensus allegoricus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e652-d1e127"
+      ]
+    }
+  }
+}

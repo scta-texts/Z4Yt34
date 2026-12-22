@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e683.xml"
+  },
+  "Z4Yt34-d1e683": {
+    "summary": "Book 7, chapter 4 answers the two remaining objections. Osiander's concerns a matter that does not touch the faith. Against Cajetan, Cano insists that the Church interprets Scripture from what has been handed down, and answers the fear that nothing would be left for later expositors with Vincent of Lérins's account of growth in understanding without change of doctrine.",
+    "claims": [
+      "The exposition of Scripture is bound by the sense common to all the Fathers.",
+      "Understanding of the faith develops without change in what is believed."
+    ],
+    "concepts": [
+      "profectus fidei",
+      "consensus patrum",
+      "Caietanus",
+      "Vincentius Lirinensis",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e683-d1e109",
+        "Z4Yt34-d1e683-d1e114",
+        "Z4Yt34-d1e683-d1e195",
+        "Z4Yt34-d1e683-d1e369",
+        "Z4Yt34-d1e683-d1e375",
+        "Z4Yt34-d1e683-d1e380"
+      ]
+    }
+  },
+  "Z4Yt34-d1e683-d1e109": {
+    "summary": "Printed number of the fourth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e683-d1e114": {
+    "summary": "Answers Osiander: whether Hosea's prophecy refers to Christ literally or allegorically is not a question of faith, so that even a common error of the Fathers there would be slight. In fact they did not all think the reference allegorical; some say that a passage can have several literal senses. Cajetan's argument is then introduced as more dangerous, because he was learned and sincere.",
+    "claims": [
+      "The agreement of the Fathers binds in the rule of faith and not in every small question about Scripture.",
+      "A passage of Scripture can have several literal senses."
+    ],
+    "concepts": [
+      "regula fidei",
+      "sensus litteralis",
+      "sensus allegoricus",
+      "Osiander",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e652-d1e318",
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e683-d1e195": {
+    "summary": "Answers Cajetan: God has tied the exposition of Scripture to the ancient doctors, if they all agree, because their sense is the Church's. The Church does not find the meaning by guesswork but from what the elders handed down. Expositors still have work to do, both on books that have been little explained and in giving light and order to what is old. A long quotation from Vincent of Lérins states the principle: there is progress in understanding, but as growth of the same body and not as change into another; one should speak in a new way without saying new things.",
+    "claims": [
+      "God has tied the exposition of Scripture to the sense in which all the ancient doctors agree.",
+      "The Church judges the sense of Scripture from tradition and not by new insight.",
+      "Understanding of the faith can grow without changing its content."
+    ],
+    "concepts": [
+      "interpretatio scripturae",
+      "profectus fidei",
+      "permutatio",
+      "Vincentius Lirinensis",
+      "consensus patrum",
+      "non nova sed nove"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e683-d1e114",
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e683-d1e369": {
+    "summary": "Continuation of the closing sentence of the book, which announces the next locus, the scholastic doctors.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e683-d1e195"
+      ]
+    }
+  },
+  "Z4Yt34-d1e683-d1e375": {
+    "summary": "Continuation of the closing sentence.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e683-d1e369"
+      ]
+    }
+  },
+  "Z4Yt34-d1e683-d1e380": {
+    "summary": "End of the closing sentence, with the printed note marking the end of the seventh book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e683-d1e375"
+      ]
+    }
+  }
+}

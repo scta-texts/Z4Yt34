@@ -1,0 +1,122 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e733.xml"
+  },
+  "Z4Yt34-d1e733": {
+    "summary": "Book 8, chapter 4 fixes the authority of the scholastics in three conclusions. Where they disagree, only their reasons count; where they all agree in a serious matter, it is rash to resist; and to contradict their firm common judgment in faith or morals is close to heresy. Cano says that he is the first to treat the question, and insists that the opinions of a school are not decrees of the school.",
+    "claims": [
+      "The scholastics' authority depends on their agreement and on the firmness of their judgment.",
+      "To contradict their agreed judgment in faith or morals is close to heresy."
+    ],
+    "concepts": [
+      "doctores scholastici",
+      "opinio communis",
+      "censura theologica",
+      "proximum haeresi",
+      "temeritas"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e733-d1e109",
+        "Z4Yt34-d1e733-d1e287",
+        "Z4Yt34-d1e733-d1e363",
+        "Z4Yt34-d1e733-d1e417"
+      ]
+    }
+  },
+  "Z4Yt34-d1e733-d1e109": {
+    "summary": "Holds the heading of the chapter and the first two conclusions. First: where learned men disagree, the testimony even of many scholastics is worth only as much as their reasons or a weightier authority. Votes are weighed and not counted, and those who brand Catholics because they contradict Thomist or Scotist opinions deserve ridicule. Second: the common opinion of all scholastic authors in a serious matter gives an argument so probable that to resist it is rash. Experts are to be believed in their art; the council of Vienne chose an opinion partly because modern doctors agreed on it; and agreement between such quarrelsome schools can only come from the Spirit.",
+    "claims": [
+      "Where the scholastics disagree, their number adds nothing to their reasons.",
+      "To contradict a Thomist or Scotist thesis is not in itself an error.",
+      "It is rash to reject the common opinion of all the scholastics in a serious matter."
+    ],
+    "concepts": [
+      "doctores scholastici",
+      "argumentum probabile",
+      "opinio communis",
+      "censura theologica",
+      "temeritas",
+      "concilium Viennense",
+      "peritis in arte credendum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e722-d1e114",
+        "Z4Yt34-d1e722-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e733-d1e287": {
+    "summary": "Third conclusion: to contradict the agreed judgment of all scholastic theologians on faith or morals is, if not heresy, very close to it. Some of the school's positions are matters of philosophy, and to dissent from them is not heretical. But nothing concerning faith that all scholastics have firmly asserted is not also held by the whole Church, and all their decrees have their origin in Scripture, tradition or definition, so that those who rejected them have rejected the source as well.",
+    "claims": [
+      "To contradict the agreed judgment of all scholastics on faith or morals is close to heresy.",
+      "Every firm decree of the school on faith derives from Scripture, tradition or a definition of the Church."
+    ],
+    "concepts": [
+      "proximum haeresi",
+      "censura theologica",
+      "doctores scholastici",
+      "fides et mores",
+      "philosophia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e733-d1e109"
+      ]
+    }
+  },
+  "Z4Yt34-d1e733-d1e363": {
+    "summary": "Further proofs: confessors and preachers teach what they have learned from the theologians, so that a common error of the school would mislead the Church, which would approve it by its silence. For three hundred years the Church has relied on scholastics in condemning heresies and framing decrees.",
+    "claims": [
+      "If all the theologians erred in faith, the Church would be exposed to error by its silence.",
+      "The scholastics cannot all err together in faith and morals."
+    ],
+    "concepts": [
+      "error cui non resistitur approbatur",
+      "doctores scholastici",
+      "fides et mores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e733-d1e287"
+      ]
+    }
+  },
+  "Z4Yt34-d1e733-d1e417": {
+    "summary": "Further proofs: 'who hears you hears me' extends to teachers as long as Christ's sheep must be fed; those who praise ancient doctors and despise their own are like the Pharisees who built the prophets' tombs; and Paul promises teachers until the end. Cano does not make the moderns equal to the ancients. He notes that he had no model for this discussion and will welcome anything better.",
+    "claims": [
+      "Christ's promise extends to the theologians who succeed the apostles and the Fathers.",
+      "Whoever despises the recent theologians would also have despised the ancient ones."
+    ],
+    "concepts": [
+      "doctores ecclesiae",
+      "successio doctorum",
+      "antiquitas",
+      "iuniores theologi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e733-d1e363",
+        "Z4Yt34-d1e672-d1e1605"
+      ]
+    }
+  }
+}

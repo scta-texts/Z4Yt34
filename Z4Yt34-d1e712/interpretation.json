@@ -1,0 +1,128 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e712.xml"
+  },
+  "Z4Yt34-d1e712": {
+    "summary": "Book 8, chapter 2 gives the purpose of scholastic theology under three heads, which are the ends of all theology: to draw out the conclusions implicit in revealed principles, to defend the faith against heretics, and to illustrate and confirm it from human learning. This gives the reason why contempt for the school is dangerous.",
+    "claims": [
+      "Theology draws conclusions from revealed principles, defends the faith and uses human learning in its service."
+    ],
+    "concepts": [
+      "fines theologiae",
+      "conclusio theologica",
+      "defensio fidei",
+      "disciplinae humanae",
+      "theologia scholastica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e712-d1e109",
+        "Z4Yt34-d1e712-d1e114",
+        "Z4Yt34-d1e712-d1e212",
+        "Z4Yt34-d1e712-d1e347",
+        "Z4Yt34-d1e712-d1e422"
+      ]
+    }
+  },
+  "Z4Yt34-d1e712-d1e109": {
+    "summary": "Printed number of the second chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e712-d1e114": {
+    "summary": "First task of scholastic theology: to bring to light what is hidden in Scripture and the apostles' traditions, by drawing conclusions from the principles that God has revealed, as music does from arithmetic. Those who call questions about the Trinity curious are unreasonable, since no discipline defines its principles and leaves in doubt what evidently follows from them.",
+    "claims": [
+      "Theology draws out by reasoning the conclusions implicit in the revealed principles of faith.",
+      "It is absurd to accept the principles of a discipline and ignore what certainly follows from them."
+    ],
+    "concepts": [
+      "conclusio theologica",
+      "principia fidei",
+      "scientia subalternata",
+      "revelatio",
+      "quaestiones curiosae",
+      "Trinitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e702-d1e129"
+      ]
+    }
+  },
+  "Z4Yt34-d1e712-d1e212": {
+    "summary": "Second task: to defend the faith against heretics, which is why they hate the school. Cano answers charges of length, quibbling and dryness. The subject is hard and varied, beginners must be considered, and arguing on both sides takes space; and what is called superstition is respect for fixed limits in speaking of God.",
+    "claims": [
+      "A scholastic doctor must be able to teach sound doctrine and refute those who oppose it.",
+      "The school's rules of speech protect theology from licence."
+    ],
+    "concepts": [
+      "defensio fidei",
+      "haeretici",
+      "stylus scholasticus",
+      "norma loquendi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e712-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e712-d1e347": {
+    "summary": "Third task: to illustrate and, where possible, confirm Christian doctrine from human learning, like the Israelites who took the vessels of the Egyptians, or David who used Goliath's sword.",
+    "claims": [
+      "Human learning can be used to illustrate and confirm Christian doctrine."
+    ],
+    "concepts": [
+      "disciplinae humanae",
+      "spolia Aegyptiorum",
+      "philosophia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e712-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e712-d1e422": {
+    "summary": "Concludes that these are the three ends of all true theology and that the school fulfils them all. Those who neglect it will see their mistake when they meet heretics or a hard case of conscience. It does not hinder the study of Scripture, but leads to it: Cano owes to the school whatever he has brought to Scripture. The question of its authority follows.",
+    "claims": [
+      "The three ends of theology are to draw conclusions from revelation, to defend the faith and to use human learning in its service.",
+      "The study of scholastic theology prepares for the study of Scripture."
+    ],
+    "concepts": [
+      "fines theologiae",
+      "theologia scholastica",
+      "scriptura sacra",
+      "casus conscientiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e712-d1e114",
+        "Z4Yt34-d1e712-d1e212",
+        "Z4Yt34-d1e712-d1e347"
+      ]
+    }
+  }
+}

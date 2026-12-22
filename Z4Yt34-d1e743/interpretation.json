@@ -1,0 +1,203 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e743.xml"
+  },
+  "Z4Yt34-d1e743": {
+    "summary": "Book 8, chapter 5 answers the three arguments of chapter 3, and is mostly given to the third, on marriage contracted without a priest. The example serves a general rule: what is commonly held in the school is not yet its decree, and nothing belongs to faith unless Scripture or tradition contains it or it certainly follows from them. Cano then argues for his own opinion, that only a marriage blessed by a minister of the Church is a sacrament, that the spouses' words are its matter, and that the spouses are not its ministers.",
+    "claims": [
+      "Common opinions of the school must be distinguished from its firm decrees.",
+      "Marriage without a minister of the Church is more probably not a sacrament.",
+      "A doctrine belongs to faith only through Scripture, apostolic tradition or a certain inference from them."
+    ],
+    "concepts": [
+      "opinio et decretum",
+      "quaestio fidei",
+      "sacramentum matrimonii",
+      "minister ecclesiae",
+      "forma sacramenti",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e743-d1e109",
+        "Z4Yt34-d1e743-d1e114",
+        "Z4Yt34-d1e743-d1e153",
+        "Z4Yt34-d1e743-d1e552",
+        "Z4Yt34-d1e743-d1e776",
+        "Z4Yt34-d1e743-d1e976",
+        "Z4Yt34-d1e743-d1e1002",
+        "Z4Yt34-d1e743-d1e1061"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e109": {
+    "summary": "Printed number of the fifth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e743-d1e114": {
+    "summary": "Answers the first two arguments briefly: testimonies of Scripture and Church for the school have now been given, and factions are the fault of men; the school has many settled decrees that no faction has questioned. The third argument needs longer inquiry.",
+    "claims": [
+      "Much is settled in the school that no faction has ever questioned."
+    ],
+    "concepts": [
+      "doctores scholastici",
+      "sectae scholasticae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e722-d1e114",
+        "Z4Yt34-d1e722-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e153": {
+    "summary": "Gives the principle for the third argument: the opinions of the school must be separated from its firm decrees, and matters of faith from those that do not touch it. The example is the time when baptism was instituted. The common opinion places it before the Passion, but Lombard and Aquinas speak of what is 'more suitable' or 'seems', the scriptural arguments do not compel, and Chrysostom, Jerome and Leo point the other way. Decrees should be defended with one's life, opinions with Christian modesty. Cano then announces three denials: that the school has firmly decreed that marriage without a minister is a sacrament; that the matter belongs to faith; and that all theologians have said so.",
+    "claims": [
+      "Opinions common in the school must be distinguished from its firm decrees.",
+      "A long-held opinion of the school is not therefore a doctrine of faith.",
+      "That baptism was instituted before the Passion is an opinion and not a doctrine of faith."
+    ],
+    "concepts": [
+      "opinio et decretum",
+      "censura theologica",
+      "institutio baptismi",
+      "quaestio fidei",
+      "sacramentum matrimonii",
+      "modestia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e733-d1e287",
+        "Z4Yt34-d1e722-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e552": {
+    "summary": "Proves the first two denials. The doctors speak with hesitation on whether marriage gives grace and on its matter and form; Florence laid down nothing about them; and the theologians never raised the question of a marriage without a minister, nor attached any mark of a decree. Nor does it belong to faith. Three things make a doctrine belong to faith, that it is written in Scripture, handed down by the apostles, or plainly inferred from either, and none applies here. That marriage is a sacrament does not show that every marriage is, just as not every washing or anointing is a sacrament.",
+    "claims": [
+      "The theologians have not decreed that marriage without a minister is a sacrament.",
+      "A doctrine belongs to faith only if it is in Scripture or apostolic tradition or follows from them with certainty.",
+      "From the fact that marriage is a sacrament it does not follow that every marriage of the faithful is one."
+    ],
+    "concepts": [
+      "sacramentum matrimonii",
+      "quaestio fidei",
+      "notae definitionis",
+      "consecutio",
+      "materia et forma",
+      "opinio communis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e743-d1e153",
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e776": {
+    "summary": "Continues with penance, then uses the schoolmen's own exceptions: Scotus denies that marriage contracted by nods is a sacrament, and Cajetan denies it of marriage by proxy. A sacrament needs words, and carnal union after betrothal makes a marriage but cannot be called a sacrament. The contrary of the common opinion is thus more probable. Cano's first argument for it: sacraments are sacred acts of religion, whereas marriage contracted in a civil way is not.",
+    "claims": [
+      "Only a marriage with a sacred form and consecrated by a minister of the Church is a sacrament.",
+      "Sacraments are sacred acts of religion, and a purely civil marriage is not such an act."
+    ],
+    "concepts": [
+      "sacramentum matrimonii",
+      "religio",
+      "Scotus",
+      "Caietanus",
+      "matrimonium per procuratorem",
+      "signum sacrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e743-d1e552"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e976": {
+    "summary": "Second argument: Florence requires matter, form and the person of the minister, and a civil marriage has no minister. Cano rejects the view that the spouses are ministers to each other but does not argue the point here.",
+    "claims": [
+      "The spouses are not the ministers of the sacrament of marriage."
+    ],
+    "concepts": [
+      "minister sacramenti",
+      "concilium Florentinum",
+      "sacramentum matrimonii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e743-d1e776"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e1002": {
+    "summary": "Third and fourth arguments: the faithful do not think that they commit sacrilege if they contract in this way while in mortal sin, which shows their common sense that it is no sacrament; and sacraments must bear a likeness of the sanctification that they cause, which a civil contract does not.",
+    "claims": [
+      "The sense of the faithful does not regard a civil marriage contract as a sacrament.",
+      "A sacrament must bear a likeness of the sanctification that it causes."
+    ],
+    "concepts": [
+      "sensus fidelium",
+      "sacrilegium",
+      "similitudo sacramenti",
+      "sacramentum matrimonii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e743-d1e776"
+      ]
+    }
+  },
+  "Z4Yt34-d1e743-d1e1061": {
+    "summary": "Fifth argument, and the defence of the third denial. A sacrament is completed by a sacred form, but the spouses' words are natural, not fixed by divine institution, and can be replaced by signs; they can be the matter but not the form. To defend a natural contract as a complete sacrament exposes Catholics to Luther's mockery; if Lutherans attack such marriages only, they have entered a school debate and need no answer. Several authorities agree with Cano: William of Auvergne, the council of Cologne, in effect Palude, Aquinas where he requires the Church's dispensation, many ancient canons and most jurists. He asks to be refuted by arguments and not by assertion.",
+    "claims": [
+      "The words of the spouses are the matter and not the form of the sacrament.",
+      "The Church's defence of marriage as a sacrament concerns marriage celebrated by its minister with sacred rites.",
+      "Aquinas counts marriage as a sacrament in so far as it is dispensed by the Church's ministers."
+    ],
+    "concepts": [
+      "forma sacramenti",
+      "materia sacramenti",
+      "minister ecclesiae",
+      "matrimonium clandestinum",
+      "Thomas Aquinas",
+      "Guillelmus Parisiensis",
+      "Lutherus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e743-d1e776",
+        "Z4Yt34-d1e743-d1e976"
+      ]
+    }
+  }
+}

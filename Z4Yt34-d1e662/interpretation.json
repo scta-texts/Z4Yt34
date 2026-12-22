@@ -1,0 +1,87 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e662.xml"
+  },
+  "Z4Yt34-d1e662": {
+    "summary": "Book 7, chapter 2 prepares the answer with three distinctions: how many saints agree, whether philosophy or theology is at issue, and whether the question belongs to faith. The last is the most important. What the apostles handed on, or what certainly follows from it, belongs to faith whether or not the Church has defined it; much that scholastics debate, such as whether grace is a quality, does not.",
+    "claims": [
+      "What belongs to faith is determined by revelation and its certain consequences."
+    ],
+    "concepts": [
+      "quaestio fidei",
+      "revelatio",
+      "conclusio theologica",
+      "consensus patrum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e662-d1e109",
+        "Z4Yt34-d1e662-d1e114",
+        "Z4Yt34-d1e662-d1e171"
+      ]
+    }
+  },
+  "Z4Yt34-d1e662-d1e109": {
+    "summary": "Printed number of the second chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e662-d1e114": {
+    "summary": "Lays down three distinctions for the discussion. One can ask about the opinion of one or two saints, about the agreement of most against a few, or about the agreement of all. Their authority may be used in philosophy as well as in faith or theology. And even Church writers discuss both what truly belongs to faith and what can be unknown without loss of piety. Several lines in the middle are illegible.",
+    "claims": [
+      "The authority of the saints must be judged by their number, by the discipline concerned, and by whether the question belongs to faith."
+    ],
+    "concepts": [
+      "auctoritas sanctorum",
+      "consensus patrum",
+      "philosophia",
+      "quaestio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e652-d1e127"
+      ]
+    }
+  },
+  "Z4Yt34-d1e662-d1e171": {
+    "summary": "Explains how hard it is to separate matters of faith from the rest. A revealed truth belongs to faith even before the Church defines it, though ignorance may excuse those who deny it. In general, matters of faith are what the apostles handed on in writing or orally, and what is proved from this by a certain connection. Outside them fall such scholastic questions as whether grace is a quality in the soul, or whether the sacraments act by a power placed in them, and whether the evangelist John has died. First conclusion announced.",
+    "claims": [
+      "A doctrine belongs to faith because God revealed it and not because the Church has defined it.",
+      "Matters of faith include what the apostles handed on and what follows from it by a certain connection.",
+      "Whether grace is a quality infused in the soul does not belong to faith."
+    ],
+    "concepts": [
+      "revelatio",
+      "definitio ecclesiae",
+      "quaestio fidei",
+      "conclusio theologica",
+      "gratia habitualis",
+      "ignorantia excusans",
+      "causalitas sacramentorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e662-d1e114",
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  }
+}

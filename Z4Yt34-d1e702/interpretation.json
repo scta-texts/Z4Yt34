@@ -1,0 +1,68 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e702.xml"
+  },
+  "Z4Yt34-d1e702": {
+    "summary": "Book 8, chapter 1 introduces the authority of the scholastic doctors, against the Lutherans' contempt for it. Cano's defence begins with a severe criticism of schoolmen who philosophize without Scripture or who write from partisanship. Such men do not deserve the name, since a scholastic theologian reasons about God from sacred sources.",
+    "claims": [
+      "Scholastic theology deserves defence only so far as it is founded on Scripture.",
+      "A scholastic theologian reasons learnedly about divine things from Scripture and the Church's institutions."
+    ],
+    "concepts": [
+      "theologia scholastica",
+      "theologus",
+      "sophismata",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e702-d1e109",
+        "Z4Yt34-d1e702-d1e129"
+      ]
+    }
+  },
+  "Z4Yt34-d1e702-d1e109": {
+    "summary": "Printed title of Book 8, on the authority of the scholastic doctors, the seventh of the loci, with the heading of the first chapter.",
+    "claims": [],
+    "concepts": [
+      "doctores scholastici",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e702-d1e129": {
+    "summary": "Introduces the locus as very necessary because the Lutherans despise it: contempt of the schoolmen led to contempt of the Fathers, then of councils and at last of canonical books. Cano defends only a scholastic theology founded on Scripture. He gives up the masters who settle questions by twisted syllogisms, without Scripture, councils or Fathers, and those who write to quarrel and to support a party. These faults lie in the men and not in the school. A scholastic theologian is one who reasons about God and divine things fittingly, prudently and learnedly from sacred writings and institutions.",
+    "claims": [
+      "Contempt for scholastic theology and heresy have always gone together.",
+      "True scholastic theology is founded on Scripture.",
+      "The faults of some schoolmen are faults of character and not of the school.",
+      "A scholastic theologian reasons about divine things from Scripture and the Church's institutions."
+    ],
+    "concepts": [
+      "theologia scholastica",
+      "Lutherus",
+      "sophismata",
+      "theologus",
+      "contentio",
+      "scriptura sacra"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

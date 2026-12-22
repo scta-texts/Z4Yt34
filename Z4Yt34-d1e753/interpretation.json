@@ -1,0 +1,162 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e753.xml"
+  },
+  "Z4Yt34-d1e753": {
+    "summary": "Book 8, chapter 6 argues that a theologian needs canon law, because his office includes the care of souls, confession and moral teaching about particular cases, and because the law books contain the decrees of popes and councils from which theology argues. What weight the opinions of the lawyers themselves have is left for the next chapter.",
+    "claims": [
+      "Knowledge of canon law is very necessary to a theologian.",
+      "Canon law is a kind of practical theology."
+    ],
+    "concepts": [
+      "ius canonicum",
+      "theologia practica",
+      "cura animarum",
+      "confessio",
+      "iurisperiti"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e753-d1e109",
+        "Z4Yt34-d1e753-d1e116",
+        "Z4Yt34-d1e753-d1e142",
+        "Z4Yt34-d1e753-d1e277",
+        "Z4Yt34-d1e753-d1e294",
+        "Z4Yt34-d1e753-d1e325",
+        "Z4Yt34-d1e753-d1e382"
+      ]
+    }
+  },
+  "Z4Yt34-d1e753-d1e109": {
+    "summary": "Printed title of the chapter: on the authority of those learned in canon law.",
+    "claims": [],
+    "concepts": [
+      "iurisperiti",
+      "ius canonicum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753"
+      ]
+    }
+  },
+  "Z4Yt34-d1e753-d1e116": {
+    "summary": "Adds canon lawyers to this locus. Some theologians would exclude them altogether; Cano starts from the principle that theologians who do not know the canons lack much that they need.",
+    "claims": [
+      "Theologians need a knowledge of canon law."
+    ],
+    "concepts": [
+      "ius canonicum",
+      "iurisperiti",
+      "theologus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e753-d1e142": {
+    "summary": "Argues from the theologian's duties. The care of souls is his proper work, and it cannot be carried out without the Church's rules; bishops must judge marriage cases, penances and indulgences; and a doctor of the Church must teach its laws as well as God's. Moral teaching must be particular and not only general, and for this the canons are needed. The Lateran council requires a theologian to teach priests what concerns the care of souls.",
+    "claims": [
+      "The care of souls requires knowledge of the Church's laws.",
+      "Moral teaching remains incomplete if it stays general."
+    ],
+    "concepts": [
+      "cura animarum",
+      "ius canonicum",
+      "doctrina moralis",
+      "concilium Lateranense IV"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e753-d1e277": {
+    "summary": "Another argument: all teaching inspired by God is useful for teaching and correcting, and the canons were issued by the prompting of the Holy Spirit.",
+    "claims": [],
+    "concepts": [
+      "canones",
+      "instinctus Spiritus sancti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e753-d1e294": {
+    "summary": "Another argument: theologians help bishops by hearing confessions, which can hardly be done without knowing the law. Cano rejects Cajetan's advice to send penitents to a lawyer in matters of excommunication and irregularity.",
+    "claims": [
+      "Confessors need to know canon law."
+    ],
+    "concepts": [
+      "confessio",
+      "excommunicatio",
+      "irregularitas",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e753-d1e325": {
+    "summary": "Lists the inconveniences of Cajetan's advice: women would have to visit lawyers' houses, lawyers charge fees, and confession would become too great a burden. The summas for confessors, Cajetan's included, are themselves full of canon law.",
+    "claims": [],
+    "concepts": [
+      "confessio",
+      "summae confessorum",
+      "iurisperiti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753-d1e294"
+      ]
+    }
+  },
+  "Z4Yt34-d1e753-d1e382": {
+    "summary": "Final arguments: marriage cases are constantly brought to theologians; the decrees of popes flow from the same scriptural source as theology; and theology is partly practical, so that canon law can be called a practical theology that directs souls to salvation. Theologians who answer on what they never learned should abstain or consult jurists. The authority of popes and councils contained in the canons also supplies properly theological arguments.",
+    "claims": [
+      "Canon law is a kind of practical theology.",
+      "Theology is partly speculative and partly practical.",
+      "The law books contain authorities proper to theology, namely those of popes and councils."
+    ],
+    "concepts": [
+      "theologia practica",
+      "ius canonicum",
+      "causae matrimoniales",
+      "auctoritas pontificis",
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e753-d1e142"
+      ]
+    }
+  }
+}

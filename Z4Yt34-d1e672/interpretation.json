@@ -1,0 +1,510 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e672.xml"
+  },
+  "Z4Yt34-d1e672": {
+    "summary": "Book 7, chapter 3 states the authority of the Fathers in six conclusions, according to their number and the kind of question. In philosophy they are worth only their reasons. One or two saints give a probable argument in matters of faith, and so do most against a few. Even all of them give only probability outside matters of faith, and Cano's example is the conception of the Virgin, which he says cannot be defined on either side. In explaining Scripture and in doctrines of faith, however, the agreement of all is certain. The longest argument is directed at Cajetan, who allowed new senses of Scripture against all the doctors.",
+    "claims": [
+      "The agreement of all the saints is a certain argument in explaining Scripture and in doctrines of faith.",
+      "Even the agreement of all the saints gives only probability in questions that do not belong to faith.",
+      "Whether the Virgin was conceived without original sin does not belong to faith on either side."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "interpretatio scripturae",
+      "Caietanus",
+      "immaculata conceptio",
+      "argumentum probabile",
+      "quaestio fidei",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e672-d1e109",
+        "Z4Yt34-d1e672-d1e114",
+        "Z4Yt34-d1e672-d1e173",
+        "Z4Yt34-d1e672-d1e202",
+        "Z4Yt34-d1e672-d1e245",
+        "Z4Yt34-d1e672-d1e258",
+        "Z4Yt34-d1e672-d1e284",
+        "Z4Yt34-d1e672-d1e534",
+        "Z4Yt34-d1e672-d1e630",
+        "Z4Yt34-d1e672-d1e884",
+        "Z4Yt34-d1e672-d1e1169",
+        "Z4Yt34-d1e672-d1e1208",
+        "Z4Yt34-d1e672-d1e1228",
+        "Z4Yt34-d1e672-d1e1252",
+        "Z4Yt34-d1e672-d1e1300",
+        "Z4Yt34-d1e672-d1e1370",
+        "Z4Yt34-d1e672-d1e1441",
+        "Z4Yt34-d1e672-d1e1509",
+        "Z4Yt34-d1e672-d1e1557",
+        "Z4Yt34-d1e672-d1e1605",
+        "Z4Yt34-d1e672-d1e2156",
+        "Z4Yt34-d1e672-d1e2185",
+        "Z4Yt34-d1e672-d1e2243",
+        "Z4Yt34-d1e672-d1e2618"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e109": {
+    "summary": "Printed number of the third chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e672-d1e114": {
+    "summary": "First conclusion: in matters known by natural light the authority of the saints, few or many, gives no certain argument, and is worth only as much as its reasons. The saints left philosophy aside for the study of Scripture, as Gregory of Nazianzus, Basil and Jerome show.",
+    "claims": [
+      "In questions of natural reason the authority of the saints is worth only as much as the reasons they give."
+    ],
+    "concepts": [
+      "auctoritas sanctorum",
+      "philosophia",
+      "lumen naturale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e662-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e173": {
+    "summary": "Adds that many of the ancient saints knew little physics or metaphysics, or brought Platonic opinions with them into the Church, so that they made mistakes in philosophy.",
+    "claims": [
+      "Some of the Fathers brought Platonic errors in philosophy into Christian teaching."
+    ],
+    "concepts": [
+      "philosophia",
+      "Platonici",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e202": {
+    "summary": "Second conclusion: the authority of one or two saints, even on Scripture and faith, is probable and not certain; to despise it is impudent, and to take it as certain imprudent. Humanists who pass straight from good letters to the Fathers without theological training are warned.",
+    "claims": [
+      "The authority of one or two saints in matters of faith gives only a probable argument.",
+      "The Fathers should not be read without theological training."
+    ],
+    "concepts": [
+      "argumentum probabile",
+      "auctoritas sanctorum",
+      "bonae litterae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e652-d1e127"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e245": {
+    "summary": "Begins the warning: not everything that Ambrose or Jerome said or did against present custom may be imitated.",
+    "claims": [],
+    "concepts": [
+      "imitatio patrum",
+      "consuetudo"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e202"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e258": {
+    "summary": "Gives reasons: some matters had not then been defined; the Fathers' holiness gave them a liberty that others lack; and they sometimes erred even in matters of faith, so that whoever never departs from them would fall into errors.",
+    "claims": [
+      "The saints sometimes erred in matters of faith that were not yet defined."
+    ],
+    "concepts": [
+      "definitio ecclesiae",
+      "error patrum",
+      "licentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e245"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e284": {
+    "summary": "Rejects the canonist gloss that since Gelasius's approval the works of the Fathers must be held 'to the last iota'. Freedom from all error belongs to the divine books alone. Cano lists serious errors held by saints, without names out of respect, and quotes Vincent of Lérins: the authors of such opinions are acquitted, and those who follow them condemned. This answers Calvin. Catholics sometimes leave one or two Fathers with respect, in what does not touch the foundations of faith, while Lutherans often reject them all where they agree.",
+    "claims": [
+      "Only the canonical books are free from every error.",
+      "The Fathers are to be read with reverence but also with discrimination.",
+      "To depart from one or two Fathers is different from departing from all of them."
+    ],
+    "concepts": [
+      "decretum Gelasianum",
+      "error patrum",
+      "Vincentius Lirinensis",
+      "Calvinus",
+      "reverentia",
+      "fundamenta fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e202",
+        "Z4Yt34-d1e672-d1e258"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e534": {
+    "summary": "Explains what the Church's approval of the Fathers means. All God's works are good but not all equal; so canonical writers are like heavenly bodies, constant, and the others are human and sometimes fail. Cyprian and Ambrose erred in what was still obscure and never left the Church's communion, whereas Origen, Eusebius and Rufinus erred in what was already clear, or favoured heresy.",
+    "claims": [
+      "The Church's approval of an author does not mean that his works contain no error.",
+      "To err in a matter not yet defined is different from erring in what the Church already firmly believes."
+    ],
+    "concepts": [
+      "approbatio ecclesiae",
+      "auctores canonici",
+      "error patrum",
+      "Origenes",
+      "communio ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e284"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e630": {
+    "summary": "Contains the third and fourth conclusions. Third: the authority of most saints against a few does not give certainty, unless the Church has rejected the minority's opinion. Fourth: even the agreement of all the saints gives only probability in questions that do not belong to faith. The conception of the Virgin is such a question. Her freedom from original sin is not in Scripture's literal sense, nor did the ancient Fathers know it as an apostolic tradition; but the opposite is not of faith either, since a privilege exempting one person does not contradict a general law. For this reason neither Sixtus IV, nor the Lateran council, nor Trent defined the question, and Basel erred when it did. Cano knows that he will be blamed, but sees no other answer to Erasmus that does not corrupt the Fathers' texts.",
+    "claims": [
+      "The agreement of most saints against a few does not give a certain argument unless the Church has rejected the minority.",
+      "The unanimous agreement of the saints gives only probability in questions that do not belong to faith.",
+      "Whether the Virgin was conceived without original sin is not a question of faith on either side.",
+      "The council of Basel erred in defining the Immaculate Conception."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "immaculata conceptio",
+      "quaestio fidei",
+      "lex generalis",
+      "privilegium",
+      "concilium Basiliense",
+      "Erasmus",
+      "traditio apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e652-d1e318",
+        "Z4Yt34-d1e662-d1e171"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e884": {
+    "summary": "Fifth conclusion, on which the book turns: in explaining Scripture the common understanding of all the ancient saints is a most certain argument, because their sense is the sense of the Holy Spirit. The opponent is Cajetan, whom Cano greatly admires but who held that a new sense that fits the text may be accepted even against the 'torrent' of the doctors, since God did not tie exposition to their opinions. Cano states the case for this view, that the Fathers are guides and not masters, and then compares Cajetan's position with that of Luther, Wyclif, Abelard and ancient heretics, though he does not call him one.",
+    "claims": [
+      "In the exposition of Scripture the common understanding of all the ancient saints is a most certain argument.",
+      "The sense in which all the saints agree is the sense of the Holy Spirit.",
+      "Cajetan's view that a new sense may be accepted against all the Fathers is an error."
+    ],
+    "concepts": [
+      "interpretatio scripturae",
+      "consensus patrum",
+      "Caietanus",
+      "sensus novus",
+      "Spiritus sanctus",
+      "traditio",
+      "Origenes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e662-d1e114",
+        "Z4Yt34-d1e342-d1e553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1169": {
+    "summary": "First testimony for the fifth conclusion, from Clement: Scripture must be learned from one who keeps the understanding handed down by the elders, and not from a private sense brought from outside.",
+    "claims": [],
+    "concepts": [
+      "traditio maiorum",
+      "interpretatio scripturae",
+      "sensus proprius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1208": {
+    "summary": "Testimonies of Dionysius and Irenaeus that Scripture is to be understood as received from the Fathers.",
+    "claims": [],
+    "concepts": [
+      "traditio maiorum",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1228": {
+    "summary": "Testimony of Epiphanius that tradition is needed as well as Scripture; Cano takes 'tradition' here to mean the understanding received from the Fathers, the key to God's word.",
+    "claims": [],
+    "concepts": [
+      "traditio",
+      "clavis verbi Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1252": {
+    "summary": "Testimonies of Clement of Alexandria and Origen: whoever interprets Scripture against the Church's tradition has lost the rule of truth.",
+    "claims": [
+      "Whoever interprets Scripture against the Church's tradition loses the rule of truth."
+    ],
+    "concepts": [
+      "regula veritatis",
+      "traditio ecclesiastica",
+      "haeretici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1300": {
+    "summary": "Testimonies of Ambrose and Jerome. Jerome consults the ancients about Melchizedek and says that no one can enter Scripture without a guide; Cano adds that to ignore the Fathers is to approach it without a teacher.",
+    "claims": [],
+    "concepts": [
+      "magister",
+      "interpretatio scripturae",
+      "Melchisedech"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1370": {
+    "summary": "Testimonies of Augustine, Gregory and Cassiodorus. If Terence cannot be read without a master, it is rash pride to refuse the interpreters of the divine books.",
+    "claims": [],
+    "concepts": [
+      "magister",
+      "superbia",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1441": {
+    "summary": "Adds Gregory of Nazianzus and Basil, and concludes that so many agreeing witnesses express the mind of the Church. Cano admits that these passages tell against the Lutherans more than against Cajetan, who denied only that the common understanding is a certain rule, and promises more exact arguments.",
+    "claims": [
+      "The agreement of so many Fathers is the mind of the Catholic Church."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "sensus ecclesiae",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884",
+        "Z4Yt34-d1e672-d1e1370"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1509": {
+    "summary": "Evidence from councils: the sixth synod approved Sophronius's letter condemning the Origenists' new expositions of Genesis, and the council in Trullo ordered that Scripture be explained only as the doctors have explained it.",
+    "claims": [],
+    "concepts": [
+      "Origenistae",
+      "canones Trullani",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1557": {
+    "summary": "Further councils: at Vienne Clement V turned to the common opinion of the Fathers to settle the sense of John, and Fifth Lateran required preachers to follow the interpretation of approved doctors.",
+    "claims": [],
+    "concepts": [
+      "concilium Viennense",
+      "concilium Lateranense V",
+      "consensus patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e1605": {
+    "summary": "Trent forbids interpreting Scripture against the unanimous agreement of the Fathers. Arguments from Scripture follow. Prophecy must be exercised 'according to the measure of faith', and the spirits of prophets are judged by others. Christ gave doctors after apostles and prophets in order that their books should be explained, so that if all the doctors erred, God would be responsible for the Church's error. Scripture is complete, but it is deep and is read in many ways, and therefore needs the Catholic understanding as its rule. Ecclesiastes says that the words of the wise are given by one shepherd, whose Spirit alone explains their agreement. Cano then addresses Cajetan directly before the assembly of the Fathers, and begins the arguments from theology: if private interpretation is allowed at one point, nothing in Scripture will remain firm; and since the people learned the sense of Scripture from the saints, their error would have been the Church's.",
+    "claims": [
+      "Scripture is complete in itself but needs the Church's understanding as the rule of its interpretation.",
+      "Christ gave the Church doctors to explain the sacred books.",
+      "The agreement of saints separated by time and place shows that one Spirit taught them.",
+      "If all the saints erred in explaining Scripture, the whole Church erred with them."
+    ],
+    "concepts": [
+      "concilium Tridentinum",
+      "consensus patrum",
+      "perfectio scripturae",
+      "obscuritas scripturae",
+      "doctores ecclesiae",
+      "prophetia",
+      "Spiritus sanctus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884",
+        "Z4Yt34-d1e437-d1e924"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e2156": {
+    "summary": "Another argument: in what the people do not know for themselves, the Church's faith is that of its elders. The understanding of Scripture is such a matter, so that the Fathers' understanding is the Church's own, and their error would be the Church's.",
+    "claims": [
+      "In matters beyond the knowledge of the people, the faith of the Church is the faith of its elders."
+    ],
+    "concepts": [
+      "fides maiorum",
+      "fides implicita",
+      "sensus ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e1605",
+        "Z4Yt34-d1e460-d1e2459"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e2185": {
+    "summary": "Another argument: all the saints together could not have accepted a false book or rejected a canonical one; they cannot then have lost the true understanding, since by Isaiah's promise both word and Spirit remain with the Church.",
+    "claims": [
+      "The word of God and its true understanding were promised together to the Church."
+    ],
+    "concepts": [
+      "verbum et spiritus",
+      "canon",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e2156"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e2243": {
+    "summary": "Finishes the fifth conclusion and proves the sixth. The gospel lies in the sense and not in the words, so that if the faithful received a false sense from the saints, they did not receive the gospel. If ability, learning or holiness counts, the ancients surpass the moderns. The gift of interpretation belongs to the doctors as sight to the eyes, and to deny it to all of them is to take the Spirit from the whole body. Sixth conclusion: the saints cannot all err together in a doctrine of faith, as Augustine argues against Julian, and Vincent and the councils confirm; the people who followed them would have erred too.",
+    "claims": [
+      "The gospel consists in the sense of Scripture and not in its words.",
+      "The saints cannot all err together in a doctrine of faith.",
+      "To deny the Spirit of truth to all the saints is to deny it to the Church."
+    ],
+    "concepts": [
+      "sensus scripturae",
+      "evangelium",
+      "consensus patrum",
+      "corpus Christi",
+      "antiquitas",
+      "Augustinus contra Iulianum",
+      "infallibilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e884",
+        "Z4Yt34-d1e672-d1e2185"
+      ]
+    }
+  },
+  "Z4Yt34-d1e672-d1e2618": {
+    "summary": "Further proofs of the sixth conclusion. If all the saints had erred in matters that the people do not know, the Church would have been deceived; most apostolic traditions are known only through them; and councils and doctors have always refuted heresies by their agreement, as Ephesus did with Nestorius. The earlier objections need no further reply; only Osiander's and Cajetan's remain.",
+    "claims": [
+      "The apostolic traditions are known mainly through the testimony of the ancient saints.",
+      "The common sense of all the saints gives certain arguments for theological conclusions."
+    ],
+    "concepts": [
+      "traditio apostolica",
+      "consensus patrum",
+      "refutatio haeresum",
+      "vetustas et novitas",
+      "concilium Ephesinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e672-d1e2243"
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:00:03Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e722.xml"
+  },
+  "Z4Yt34-d1e722": {
+    "summary": "Book 8, chapter 3 gives three arguments against drawing firm arguments from the scholastic doctors: no divine or ecclesiastical authority guarantees them; they are divided into factions; and their unanimous opinion on marriage contracted without a priest is, in Cano's view, not even probable.",
+    "claims": [],
+    "concepts": [
+      "doctores scholastici",
+      "sectae scholasticae",
+      "sacramentum matrimonii",
+      "argumentum firmum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e722-d1e109",
+        "Z4Yt34-d1e722-d1e114",
+        "Z4Yt34-d1e722-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e722-d1e109": {
+    "summary": "Printed number of the third chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e722-d1e114": {
+    "summary": "First argument against the authority of the school: neither Scripture, nor the apostles, nor any definition of the Church confirms it, and Christ did not promise the schoolmen the Spirit of truth.",
+    "claims": [],
+    "concepts": [
+      "doctores scholastici",
+      "Spiritus veritatis",
+      "argumentum firmum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e712-d1e422"
+      ]
+    }
+  },
+  "Z4Yt34-d1e722-d1e134": {
+    "summary": "Second and third arguments: the school is full of factions and has no certain doctrine; and all its theologians hold that a marriage contracted without a minister of the Church is truly a sacrament, yet this common opinion does not seem even probable to Cano. He expects opposition to his defence.",
+    "claims": [],
+    "concepts": [
+      "sectae scholasticae",
+      "consensus scholasticorum",
+      "sacramentum matrimonii",
+      "minister ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e722-d1e114"
+      ]
+    }
+  }
+}
