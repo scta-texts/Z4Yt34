@@ -1,0 +1,562 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:05:55Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e214.xml"
+  },
+  "Z4Yt34-d1e214": {
+    "summary": "Book 2, chapter 10 collects the arguments against the disputed books: the silence of ancient lists, Jerome's authority, the Hebrew canon, the dissent of respected Catholics, the historical difficulties of Maccabees, and the critical doubts of Erasmus, Cajetan and Luther about Hebrews, the Catholic letters and Revelation. Two of them concern method: that a council may speak from opinion without defining, and Cajetan's distinction between books that are canonical for faith and those that are so only for conduct.",
+    "claims": [],
+    "concepts": [
+      "canon",
+      "Hieronymus",
+      "Caietanus",
+      "Erasmus",
+      "definitio",
+      "canon fidei",
+      "canon morum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e214-d1e109",
+        "Z4Yt34-d1e214-d1e122",
+        "Z4Yt34-d1e214-d1e166",
+        "Z4Yt34-d1e214-d1e188",
+        "Z4Yt34-d1e214-d1e207",
+        "Z4Yt34-d1e214-d1e231",
+        "Z4Yt34-d1e214-d1e277",
+        "Z4Yt34-d1e214-d1e288",
+        "Z4Yt34-d1e214-d1e306",
+        "Z4Yt34-d1e214-d1e332",
+        "Z4Yt34-d1e214-d1e383",
+        "Z4Yt34-d1e214-d1e414",
+        "Z4Yt34-d1e214-d1e436",
+        "Z4Yt34-d1e214-d1e449",
+        "Z4Yt34-d1e214-d1e465",
+        "Z4Yt34-d1e214-d1e481",
+        "Z4Yt34-d1e214-d1e491",
+        "Z4Yt34-d1e214-d1e507",
+        "Z4Yt34-d1e214-d1e546",
+        "Z4Yt34-d1e214-d1e577",
+        "Z4Yt34-d1e214-d1e619",
+        "Z4Yt34-d1e214-d1e648",
+        "Z4Yt34-d1e214-d1e671",
+        "Z4Yt34-d1e214-d1e732",
+        "Z4Yt34-d1e214-d1e745",
+        "Z4Yt34-d1e214-d1e763",
+        "Z4Yt34-d1e214-d1e783",
+        "Z4Yt34-d1e214-d1e790",
+        "Z4Yt34-d1e214-d1e826",
+        "Z4Yt34-d1e214-d1e848",
+        "Z4Yt34-d1e214-d1e870",
+        "Z4Yt34-d1e214-d1e883"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e109": {
+    "summary": "Printed title of the chapter: containing the opponents' arguments against what was settled in the preceding chapter.",
+    "claims": [],
+    "concepts": [
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e122": {
+    "summary": "Introduces the opposing arguments. Luther's reason for rejecting the whole Old Testament, that whoever accepts Moses must also be circumcised, was answered long ago by Tertullian and Augustine. Others are passed over as frivolous or useless.",
+    "claims": [],
+    "concepts": [
+      "canon",
+      "vetus testamentum",
+      "Lutherus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e214-d1e166": {
+    "summary": "First argument, against Baruch: the ancient lists, including Augustine's and Innocent's, do not mention it.",
+    "claims": [],
+    "concepts": [
+      "Baruch",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e188": {
+    "summary": "Supports the first argument by Jerome, whose preface says that Baruch is not in the Hebrew canon, and who did not comment on it.",
+    "claims": [],
+    "concepts": [
+      "Baruch",
+      "canon Hebraeorum",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e166"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e207": {
+    "summary": "Second argument, against the other six books: Jerome excludes them, and according to Gelasius the Church rejects whatever books Jerome rejects.",
+    "claims": [],
+    "concepts": [
+      "libri deuterocanonici",
+      "Hieronymus",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e231": {
+    "summary": "Supports the second argument by other Fathers. A commentary on the Creed ascribed to Cyprian, Melito after inquiry in the East, Origen, Eusebius and others leave these books out, and even Aquinas and Augustine seem unsure about Ecclesiasticus.",
+    "claims": [],
+    "concepts": [
+      "libri deuterocanonici",
+      "patres",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e277": {
+    "summary": "Supports it by the Council of Laodicea, which lists only the Old Testament books that Jerome does.",
+    "claims": [],
+    "concepts": [
+      "concilium Laodicenum",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e288": {
+    "summary": "Supports it by the Canons of the Apostles, approved in Trullo, which leave out Tobit, Judith and Ecclesiasticus.",
+    "claims": [],
+    "concepts": [
+      "canones apostolorum",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e306": {
+    "summary": "Supports it by the Synagogue, which was then the Church, could not err in faith, and did not receive these books.",
+    "claims": [],
+    "concepts": [
+      "synagoga",
+      "infallibilitas ecclesiae",
+      "canon Hebraeorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e332": {
+    "summary": "Third argument, against both conclusions: learned and pious Catholics, such as Driedo, Lyra, Tostado, Antoninus and Cajetan, denied these books after the supposed definitions, and no one protested. It would be an insult to them and to all believers to say that they departed from a definition of faith.",
+    "claims": [],
+    "concepts": [
+      "definitio",
+      "theologi catholici",
+      "dissensus",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e118",
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e383": {
+    "summary": "Fourth argument, against the books of Maccabees in particular: Gelasius, Gregory, Eusebius, Richard and Ockham reject one or both, and Augustine says that they were received without certainty.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e414": {
+    "summary": "First reason against Maccabees: its date for the reign of Antiochus differs from the Greek annals, and it applies Daniel's abomination to the idol of Antiochus.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "chronologia",
+      "prophetia Danielis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e436": {
+    "summary": "Second reason: the author asks his readers' pardon, which does not suit words of the Holy Spirit, as Calvin argues.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "inspiratio",
+      "Calvinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e449": {
+    "summary": "Third reason: the date given in the first letter for the second does not agree with the date of the second letter.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e465": {
+    "summary": "Fourth reason: the second letter presents Judas as alive when he was already dead.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e449"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e481": {
+    "summary": "Fifth reason: the book gives two different accounts of the death of Antiochus.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "contradictio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e491": {
+    "summary": "Sixth reason: it reports of Jeremiah apocryphal stories about the ark that disagree with his own book.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e507": {
+    "summary": "Last reason: the Maccabees, who were of the tribe of Levi, ruled Judah, which seems contrary to Jacob's prophecy that the sceptre would not depart from Judah. Taken together these reasons could influence even learned readers.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "prophetia Iacob",
+      "sceptrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e546": {
+    "summary": "Fifth main argument, against the proofs used: Carthage and Innocent count five books of Solomon, although Wisdom and Ecclesiasticus are agreed not to be his. So they erred, or were giving an opinion and not defining the faith, and nothing certain follows from them.",
+    "claims": [],
+    "concepts": [
+      "definitio",
+      "opinio",
+      "libri Salomonis",
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e577": {
+    "summary": "Sixth argument: 'canonical' can mean a rule of faith or a rule of conduct, and the popes and councils might mean only the second. The Fathers, too, cite 4 Esdras with as much respect, although it is certainly not canonical.",
+    "claims": [],
+    "concepts": [
+      "canon fidei",
+      "canon morum",
+      "liber canonicus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e619": {
+    "summary": "Seventh argument, against Hebrews: Jerome is uncertain about it and says that the Latins do not receive it as Paul's.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e309"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e648": {
+    "summary": "Adds reasons to the authority of Jerome, beginning with Luther's, that the letter denies repentance to those who sin after baptism, against all the Gospels and Paul.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "poenitentia",
+      "Lutherus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e671": {
+    "summary": "Second and third reasons against Hebrews. If Paul had written it, it would have been in Hebrew, but it explains Hebrew names, quotes the Septuagint, and no Hebrew text exists. And it proves Christ's sonship from a text that literally concerns Solomon, a weak argument unworthy of an apostle.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "septuaginta",
+      "sensus litteralis",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e732": {
+    "summary": "Fourth reason: the author says that he was confirmed in the Gospel by those who heard the Lord, whereas Paul claims to have it by revelation alone.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "revelatio",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e745": {
+    "summary": "Fifth reason: the author treats a covenant as if it were a testament, and so applies Exodus wrongly.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "testamentum",
+      "pactum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e763": {
+    "summary": "Last reason: the letter places the jar of manna and Aaron's rod in the ark, against 1 Kings. Such are the arguments by which Erasmus, followed by Cajetan, attacks the third conclusion.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "Erasmus",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e783": {
+    "summary": "Transition to the arguments against the fourth conclusion.",
+    "claims": [],
+    "concepts": [
+      "epistolae catholicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e362"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e790": {
+    "summary": "Eighth argument, against James: its greeting is secular and not apostolic, and Eusebius reports that some do not receive it. Luther's objection that it ascribes justification to works is set aside.",
+    "claims": [],
+    "concepts": [
+      "epistola Iacobi",
+      "iustificatio",
+      "opera"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e362"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e826": {
+    "summary": "Ninth argument, against 2 Peter: its style differs from that of the first letter.",
+    "claims": [],
+    "concepts": [
+      "epistola secunda Petri",
+      "stilus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e458"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e848": {
+    "summary": "Tenth argument, against 2 and 3 John: Eusebius ascribes them to John the Elder, as the greeting suggests, and Jerome seems to agree.",
+    "claims": [],
+    "concepts": [
+      "epistolae Ioannis",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e458"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e870": {
+    "summary": "Eleventh argument, against Jude: it cites the apocryphal book of Enoch.",
+    "claims": [],
+    "concepts": [
+      "epistola Iudae",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e458"
+      ]
+    }
+  },
+  "Z4Yt34-d1e214-d1e883": {
+    "summary": "Last argument, against Revelation. Erasmus gives nine conjectures against the evangelist's authorship, from ancient doubts, silence, style and title. Luther denies that the book is apostolic or prophetic, because no one can understand it. Cano remarks that such arguments may attack the truth of faith but cannot defeat it.",
+    "claims": [],
+    "concepts": [
+      "Apocalypsis",
+      "Erasmus",
+      "Lutherus",
+      "obscuritas scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e496"
+      ]
+    }
+  }
+}

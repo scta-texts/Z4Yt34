@@ -1,0 +1,72 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:57Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e376.xml"
+  },
+  "Z4Yt34-d1e376": {
+    "summary": "Book 3, chapter 6 establishes tradition as a place of certain theological argument. Paul's practice, the Fathers, the Second Council of Nicaea and Trent all give apostolic traditions the same force as Scripture. The decisive reason is that Scripture itself is received by tradition, so that to weaken the one is to weaken the other.",
+    "claims": [
+      "Apostolic traditions have the same authority as Scripture.",
+      "The authority of Scripture is itself known through tradition."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "certitudo",
+      "auctoritas scripturae",
+      "concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e376-d1e109",
+        "Z4Yt34-d1e376-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e376-d1e109": {
+    "summary": "Printed title of the chapter: on the firmness and certainty of the apostolic traditions.",
+    "claims": [],
+    "concepts": [
+      "certitudo",
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e376"
+      ]
+    }
+  },
+  "Z4Yt34-d1e376-d1e116": {
+    "summary": "Draws the main conclusion: apostolic traditions give most certain arguments, both for the Church's customs and for doctrines of faith. Paul himself turned to the custom of the churches against the contentious, Origen defines the heretic by departure from tradition, and Basil gives unwritten and written doctrines equal force. Since Scripture is itself received on the Church's authority, arguments from its other traditions are equally firm. The Fathers refuted heretics by tradition, and those who despised it were condemned. The Second Council of Nicaea and Trent confirm the point, Trent receiving traditions with the same devotion and reverence as the sacred books.",
+    "claims": [
+      "Apostolic traditions provide certain arguments in matters of faith and morals.",
+      "Written and unwritten apostolic doctrines have equal force.",
+      "Whoever obstinately rejects apostolic tradition is a heretic."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "certitudo",
+      "argumentum theologicum",
+      "concilium Tridentinum",
+      "consuetudo ecclesiae",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e123",
+        "Z4Yt34-d1e342-d1e553"
+      ]
+    }
+  }
+}

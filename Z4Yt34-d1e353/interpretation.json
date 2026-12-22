@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:57Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e353.xml"
+  },
+  "Z4Yt34-d1e353": {
+    "summary": "Book 3, chapter 4 gives the theologian four ways of identifying an apostolic tradition: universal and immemorial observance not instituted by a council; the constant agreement of the Fathers on a doctrine not found in Scripture; the Church's common use of a power beyond human capacity; and the unanimous testimony of writers to apostolic origin. Behind the second lies the principle that the Church has no new revelations.",
+    "claims": [
+      "Apostolic traditions can be identified with certainty by four criteria.",
+      "The Church has no new revelations in matters of faith."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "criterium",
+      "consuetudo universalis",
+      "consensus patrum",
+      "revelatio nova"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e353-d1e109",
+        "Z4Yt34-d1e353-d1e118",
+        "Z4Yt34-d1e353-d1e160",
+        "Z4Yt34-d1e353-d1e336",
+        "Z4Yt34-d1e353-d1e486"
+      ]
+    }
+  },
+  "Z4Yt34-d1e353-d1e109": {
+    "summary": "Printed title of the chapter: where ways are prepared for tracing the traditions of Christ and the apostles.",
+    "claims": [],
+    "concepts": [
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e353"
+      ]
+    }
+  },
+  "Z4Yt34-d1e353-d1e118": {
+    "summary": "States the central problem: how a theologian can establish that a given doctrine or practice comes from the apostles. Human and divine traditions must not be confused, least of all in matters of faith. Four ways are announced.",
+    "claims": [
+      "Divine traditions must be carefully distinguished from human ones."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "traditio humana",
+      "criterium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e353-d1e160": {
+    "summary": "First way, from Augustine: what the whole Church has always held, and no council instituted, comes from the apostles; minor orders and Lent are examples. Second way: a doctrine that the Fathers have held in agreement from the beginning, rejecting the contrary as heretical, but which is not in Scripture, comes from apostolic tradition. The Church has no new revelations in matters of faith but keeps those that the apostles left.",
+    "claims": [
+      "What the universal Church has always held without conciliar institution is of apostolic origin.",
+      "A doctrine held by the constant agreement of the Fathers, and not found in Scripture, comes from the apostles.",
+      "The Church receives no new revelations of faith."
+    ],
+    "concepts": [
+      "consuetudo universalis",
+      "consensus patrum",
+      "revelatio nova",
+      "depositum fidei",
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e353-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e353-d1e336": {
+    "summary": "Third way: what is approved by the common agreement of the faithful, but exceeds human power, must come from the apostles. Examples are the dispensing of vows and oaths and the dissolution of an unconsummated marriage by solemn vows. The Church cannot have usurped such a power without grave error in morals, and in this it cannot err. Cano explains why he departs from Alexander III's reasoning without opposing the pope.",
+    "claims": [
+      "A power that the Church exercises beyond human capacity must have been received from Christ through the apostles.",
+      "To give a different answer to an argument is not to contradict the pope."
+    ],
+    "concepts": [
+      "potestas ecclesiae",
+      "ius naturae",
+      "votum",
+      "matrimonium ratum",
+      "infallibilitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e353-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e353-d1e486": {
+    "summary": "Fourth and easiest way: the unanimous testimony of ecclesiastical writers that something comes from the apostles, as with images and the Creed.",
+    "claims": [
+      "The unanimous testimony of the Church's writers proves that a tradition is apostolic."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "symbolum fidei",
+      "imagines"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e353-d1e118"
+      ]
+    }
+  }
+}

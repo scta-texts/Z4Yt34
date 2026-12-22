@@ -1,0 +1,244 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e169.xml"
+  },
+  "Z4Yt34-d1e169": {
+    "summary": "Book 2, chapter 6 sets out the Protestant arguments that Scripture does not need the Church's approval. From Scripture they argue that believers have God's testimony, the anointing and the Spirit within them, and can recognize God's voice. From reason they argue that an inferior cannot judge a superior's law, that the Church is itself founded on apostolic teaching, and that faith would otherwise be resolved into human authority and its formal ground would not be divine.",
+    "claims": [
+      "The Protestants hold that Scripture is evident of itself to those who have the Spirit.",
+      "They argue that dependence on the Church would resolve faith into human authority."
+    ],
+    "concepts": [
+      "evidentia scripturae",
+      "approbatio ecclesiae",
+      "resolutio fidei",
+      "testimonium internum",
+      "ratio formalis fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e169-d1e109",
+        "Z4Yt34-d1e169-d1e122",
+        "Z4Yt34-d1e169-d1e194",
+        "Z4Yt34-d1e169-d1e210",
+        "Z4Yt34-d1e169-d1e213",
+        "Z4Yt34-d1e169-d1e264",
+        "Z4Yt34-d1e169-d1e287",
+        "Z4Yt34-d1e169-d1e263",
+        "Z4Yt34-d1e169-d1e293",
+        "Z4Yt34-d1e169-d1e311",
+        "Z4Yt34-d1e169-d1e346",
+        "Z4Yt34-d1e169-d1e366"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e109": {
+    "summary": "Printed title of the chapter: containing the arguments of those who claim that Scripture does not need the Church's approval.",
+    "claims": [],
+    "concepts": [
+      "approbatio ecclesiae",
+      "sacra scriptura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e122": {
+    "summary": "Reports the Lutheran position that Scripture needs no approval by the Church. To those who have the Spirit and the light of faith it is evident of itself, as light is distinguished from darkness and sweet from bitter, and like the common notions of philosophy it proves other things without being proved. Cano traces the error to the Wycliffites. The first argument is Christ's saying that he does not receive testimony from man, whereas pope, council and Church are all human.",
+    "claims": [
+      "The Lutherans hold that Scripture is evident of itself to those who have the light of faith.",
+      "The Wycliffites had already held this view."
+    ],
+    "concepts": [
+      "evidentia scripturae",
+      "approbatio ecclesiae",
+      "lumen fidei",
+      "testimonium hominum",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e109"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e194": {
+    "summary": "Second argument: the anointing teaches believers about everything, so that they need no one to teach them (1 John 2).",
+    "claims": [],
+    "concepts": [
+      "unctio",
+      "testimonium spiritus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e210": {
+    "summary": "Third argument: whoever does God's will can tell whether a teaching is from God, and Christ's sheep know his voice. Luther treats this text as decisive, since it seems to give believers the power to discern the Scriptures.",
+    "claims": [
+      "Luther infers from John 10 that believers can discern the Scriptures by themselves."
+    ],
+    "concepts": [
+      "discretio spirituum",
+      "fideles",
+      "evidentia scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e213": {
+    "summary": "Fourth argument: God's testimony is greater than man's, and the believer has it within himself, so in matters of faith one should not turn to outward human testimony.",
+    "claims": [],
+    "concepts": [
+      "testimonium Dei",
+      "testimonium internum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e264": {
+    "summary": "Adds an argument from Deuteronomy 18, where the people are told to recognize a false prophet by the outcome, and not by asking a priest or an assembly.",
+    "claims": [],
+    "concepts": [
+      "propheta",
+      "discretio",
+      "evidentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e287": {
+    "summary": "Adds John's instruction to test the spirits, which is addressed to believers in general.",
+    "claims": [],
+    "concepts": [
+      "discretio spirituum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e263": {
+    "summary": "Adds Paul's statements that the spiritual person judges all things and that whoever is spiritual should recognize his words as the Lord's commands, from which the opponents infer that anyone who has the Spirit may discern God's words. Cano then turns from texts to reasons.",
+    "claims": [],
+    "concepts": [
+      "homo spiritualis",
+      "iudicium",
+      "discretio spirituum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e293": {
+    "summary": "First argument from reason: if the Church judged Scripture, an inferior would be claiming authority over the law of a superior, while a judge ought to judge by the laws and not to judge them.",
+    "claims": [],
+    "concepts": [
+      "iudicium ecclesiae",
+      "lex",
+      "auctoritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e311": {
+    "summary": "Further arguments, partly in Calvin's words. God's promises would be insecure if they rested on human judgment, and faith would be open to suspicion. The Church, moreover, is founded on the teaching of prophets and apostles, and so that teaching must have been approved before the Church existed.",
+    "claims": [
+      "Calvin holds that the certainty of Scripture cannot depend on the Church, which is itself founded on apostolic doctrine."
+    ],
+    "concepts": [
+      "fundamentum ecclesiae",
+      "certitudo scripturae",
+      "Calvinus",
+      "doctrina apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e346": {
+    "summary": "The argument from the resolution of faith. If we know only by the Church's authority that God has revealed something, then faith is finally resolved into human beings and not into God, and its formal ground would be a human truth.",
+    "claims": [
+      "If the fact of revelation were held on the Church's authority, faith would be resolved finally into the Church."
+    ],
+    "concepts": [
+      "resolutio fidei",
+      "ratio formalis fidei",
+      "revelatio",
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e169-d1e366": {
+    "summary": "Last argument, from Aristotle's rule that the cause of a quality has it in a higher degree: if Scripture were approved by the Church, we would believe men more than God. Cano calls these arguments plausible but not convincing, and restricts the present answer to the question of the canon, as the Church's authority in general is treated later.",
+    "claims": [],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "auctoritas divina",
+      "propter quod unumquodque"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e346"
+      ]
+    }
+  }
+}

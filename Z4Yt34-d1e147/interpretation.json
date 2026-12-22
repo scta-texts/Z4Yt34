@@ -1,0 +1,149 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e147.xml"
+  },
+  "Z4Yt34-d1e147": {
+    "summary": "Book 2, chapter 4 answers the arguments that God deceives. The biblical deceptions are explained as true in a prophetic sense, as threats with an implied condition, as permissions or as lawful acts. God is not the author of error or sin even when they are punishments. He is said to harden and blind through the withdrawal of grace, through Satan, or by occasion, and he concurs in the act as a natural and not a moral cause. The chapter ends by defending the discussion of a first principle of faith: theology has a part that lays its foundations, and there its principles may be confirmed even by reason.",
+    "claims": [
+      "God neither deceives nor causes sin in the proper sense.",
+      "God is the natural but not the moral cause of sinful acts.",
+      "Theology may confirm its own first principles in the part that lays its foundations."
+    ],
+    "concepts": [
+      "veracitas Dei",
+      "permissio divina",
+      "induratio",
+      "causa moralis",
+      "principia theologiae",
+      "methodus theologiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e147-d1e109",
+        "Z4Yt34-d1e147-d1e116",
+        "Z4Yt34-d1e147-d1e372",
+        "Z4Yt34-d1e147-d1e1157",
+        "Z4Yt34-d1e147-d1e1359"
+      ]
+    }
+  },
+  "Z4Yt34-d1e147-d1e109": {
+    "summary": "Printed title of the chapter: where the arguments of chapter 2 are answered.",
+    "claims": [],
+    "concepts": [
+      "veracitas Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e147"
+      ]
+    }
+  },
+  "Z4Yt34-d1e147-d1e116": {
+    "summary": "Answers the first two cases. Abraham spoke against his own mind, but what he said was a true prophecy that he did not understand. Jacob is defended from the charge of lying, against those who say that he lied without sin at the Holy Spirit's prompting. The Fathers constantly deny that he lied, and must have had grave reasons for doing so against the plain sense. What is false or wicked cannot, as such, be a figure of truth, and mystical senses are therefore kept within limits. Jacob had the right of the firstborn and prefigured the Gentiles, so his words were true.",
+    "claims": [
+      "Jacob did not lie, because he had the right of the firstborn and spoke as a figure of the Gentiles.",
+      "A lie as such cannot be a figure of truth.",
+      "The agreement of the Fathers against the apparent sense of a text implies grave reasons."
+    ],
+    "concepts": [
+      "mendacium",
+      "sensus mysticus",
+      "typus",
+      "allegoria",
+      "consensus patrum",
+      "prophetia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e124-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e147-d1e372": {
+    "summary": "Answers the next arguments and enters the question of God's causality in sin. Warnings such as Isaiah's contain an unspoken condition. God's command to the lying spirit is a permission. The Israelites took the Egyptian goods as wages due or as spoils of a just war. In one deed the punishment suffered can come from God and the guilt from Satan. This does not work where a later sin punishes an earlier one, for then nothing in the act is good, and so Cano rejects Cajetan's formula that God is author of the sin as punishment. The Fathers speak only of permission; Cano adds something to that, without making God the proper cause. God is said to blind and harden improperly and in three ways: by withdrawing light and grace, by using Satan as his minister, and because the same light or miracle softens one person and hardens another.",
+    "claims": [
+      "Prophetic threats contain an implied condition.",
+      "God is the author of punishment only where the punishment is not itself a fault.",
+      "God is not the author of a sin even when it punishes an earlier sin, against Cajetan.",
+      "God is said to blind and harden by withdrawing grace, by using Satan as minister and by occasion."
+    ],
+    "concepts": [
+      "prophetia comminatoria",
+      "permissio divina",
+      "poena peccati",
+      "induratio",
+      "excaecatio",
+      "causa peccati",
+      "actio et passio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e124-d1e123",
+        "Z4Yt34-d1e147-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e147-d1e1157": {
+    "summary": "Extends the three ways to the remaining texts, where 'command' can mean permission, order or ordained punishment. To the argument from causality Cano replies by separating natural from moral causes. God concurs as natural cause in every motion, but a moral cause is one who commands, advises or persuades, and in that sense he causes neither error nor sin. Lastly, he denies that lying is not evil by nature: it can never be justified, and Joseph's words to his brothers were no lie.",
+    "claims": [
+      "God concurs in every motion as natural cause but is not the moral cause of error or sin.",
+      "Lying is evil by its nature and can never be justified."
+    ],
+    "concepts": [
+      "causa naturalis",
+      "causa moralis",
+      "concursus divinus",
+      "mendacium",
+      "praeceptum",
+      "permissio divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e147-d1e372",
+        "Z4Yt34-d1e124-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e147-d1e1359": {
+    "summary": "Finishes the replies and answers a methodological objection. It seems absurd to debate God's truthfulness, the first principle of faith and theology, and to support it by philosophy, since a science does not prove its principles. Cano answers that he does so for the sake of the unlearned, whom reading recent theologians may mislead. Principles, moreover, are not all alike: some are so plain that whoever denies them needs punishment and not argument, while others can be denied through ignorance and shown from what is better known to us. Every discipline has a part that lays its foundations and a part that draws conclusions from them, and in the first, to which this book belongs, principles may be explained and confirmed.",
+    "claims": [
+      "Not every principle of a discipline is beyond doubt or incapable of confirmation.",
+      "A discipline has one part that establishes its principles and another that draws conclusions from them.",
+      "Theology may confirm its principles, including God's truthfulness, by what is better known to us."
+    ],
+    "concepts": [
+      "principia theologiae",
+      "veracitas Dei",
+      "ratio naturalis",
+      "notiora nobis",
+      "fides",
+      "methodus theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e147-d1e1157",
+        "Z4Yt34-d1e75-d1e116"
+      ]
+    }
+  }
+}

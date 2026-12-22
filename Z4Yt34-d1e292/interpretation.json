@@ -1,0 +1,91 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:07:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e292.xml"
+  },
+  "Z4Yt34-d1e292": {
+    "summary": "Book 2, chapter 17 defends the inspiration of every part of the canonical books. If the writers could err even in small matters, the certainty of the whole would be lost, since no rule could separate small things from great ones, or the human parts from the divine. All of Scripture was therefore written with the Spirit's assistance and at his dictation.",
+    "claims": [
+      "Every part of Scripture was written with the assistance of the Holy Spirit.",
+      "To admit error in small matters destroys the authority of Scripture."
+    ],
+    "concepts": [
+      "inspiratio",
+      "inerrantia",
+      "certitudo scripturae",
+      "assistentia Spiritus sancti"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e292-d1e109",
+        "Z4Yt34-d1e292-d1e118",
+        "Z4Yt34-d1e292-d1e214"
+      ]
+    }
+  },
+  "Z4Yt34-d1e292-d1e109": {
+    "summary": "Printed title of the chapter: showing that every part of the canonical books was written with the assistance of the Holy Spirit.",
+    "claims": [],
+    "concepts": [
+      "inspiratio",
+      "assistentia Spiritus sancti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e292"
+      ]
+    }
+  },
+  "Z4Yt34-d1e292-d1e118": {
+    "summary": "Rejects the opinion, of which Erasmus is also accused, as impious. By Augustine's principle, one falsehood admitted in a sacred book destroys the certainty of the whole. Opponents reply that the writers could slip in small matters without failing in great ones, as serious theologians say of the Church itself. Cano answers with a question: what could they say to someone who claimed that the evangelists invented miracles to do honour to Christ, as Xenophon or Plato used fiction?",
+    "claims": [
+      "Any falsehood admitted in Scripture destroys the certainty of the whole.",
+      "A distinction between small and great matters does not protect the authority of Scripture."
+    ],
+    "concepts": [
+      "inerrantia",
+      "certitudo scripturae",
+      "res leves",
+      "Erasmus",
+      "infallibilitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e292-d1e214": {
+    "summary": "Continues the proof. Everyone would judge for himself what is small, and some would count the Trinity or the resurrection on the third day among small things. Readers could never tell what in the histories came from God and what from man. No sensible writer would insert falsehoods about recent and well-known events. The Spirit who guided the apostles' sudden speeches guided still more their lasting writings, so that not even a stroke was not supplied by him. To quote Scripture against these opponents is useless, since they can always say that the verse is merely human. Everything, great or small, was therefore written at the Spirit's dictation, as the Fathers, the sense of the faithful and the Church teach.",
+    "claims": [
+      "If some parts were merely human, no one could tell which parts are divine.",
+      "Everything in Scripture, great or small, was written at the dictation of the Holy Spirit."
+    ],
+    "concepts": [
+      "inspiratio",
+      "dictante Spiritu sancto",
+      "inerrantia",
+      "certitudo fidei",
+      "sensus fidelium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e292-d1e118"
+      ]
+    }
+  }
+}

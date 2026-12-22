@@ -1,0 +1,105 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:07:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e281.xml"
+  },
+  "Z4Yt34-d1e281": {
+    "summary": "Book 2, chapter 16 sets out the case for limiting inspiration: some matters are trivial or were naturally known, Paul separates his own words from the Lord's, several Fathers seem to agree, a pope has dispensed from an apostolic rule, and the text contains apparent errors. A counter-argument is noted at the end, that a merely human part could contain falsehood.",
+    "claims": [
+      "Some hold that the sacred writers did not always write by the Holy Spirit."
+    ],
+    "concepts": [
+      "inspiratio",
+      "revelatio",
+      "error in scriptura",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e281-d1e109",
+        "Z4Yt34-d1e281-d1e118",
+        "Z4Yt34-d1e281-d1e183",
+        "Z4Yt34-d1e281-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e281-d1e109": {
+    "summary": "Printed title of the chapter: setting out the arguments of those who think that the sacred writers did not always speak by the divine Spirit in the canonical books.",
+    "claims": [],
+    "concepts": [
+      "inspiratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281"
+      ]
+    }
+  },
+  "Z4Yt34-d1e281-d1e118": {
+    "summary": "States the fourth question, whether the sacred writers sometimes speak by a human spirit without supernatural revelation, and gives the first argument for it. Trivial matters such as the cloak left at Troas do not seem worthy of the Spirit; only in Christ did the Spirit remain always; and God does nothing superfluous, whereas what the writers had seen and touched needed no revelation.",
+    "claims": [
+      "On this view what the sacred writers knew naturally was written without divine revelation."
+    ],
+    "concepts": [
+      "inspiratio",
+      "revelatio",
+      "cognitio naturalis",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e113-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e281-d1e183": {
+    "summary": "Second argument: Paul distinguishes the Lord's commands from his own, saying 'I say, not the Lord', which he would not have done if he wrote everything by revelation.",
+    "claims": [],
+    "concepts": [
+      "praeceptum Domini",
+      "consilium",
+      "inspiratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e281-d1e207": {
+    "summary": "Supports the second argument by Basil, Origen and Ambrose, who seem to allow that prophets and apostles sometimes speak for themselves, and adds others. Paul regretted a letter, spoke 'in foolishness' and corrected himself. His rule that a bishop be the husband of one wife has been dispensed by the pope, so it was not divine. The evangelists seem to err in memory, in the hour of the crucifixion and in the genealogy, and Stephen's speech contains several mistakes about Genesis. Against this stands the consideration that if anything in Scripture were written in a human way it could contain falsehood, and then no one would believe that the Spirit is its author.",
+    "claims": [
+      "Apparent errors in the Gospels and Acts are cited as evidence that not all of Scripture is inspired.",
+      "If any part of Scripture were merely human, falsehood could be found in it."
+    ],
+    "concepts": [
+      "inspiratio",
+      "error in scriptura",
+      "dispensatio",
+      "ius divinum",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e118",
+        "Z4Yt34-d1e281-d1e183"
+      ]
+    }
+  }
+}

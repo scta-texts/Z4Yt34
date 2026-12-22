@@ -1,0 +1,356 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:06:35Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e247.xml"
+  },
+  "Z4Yt34-d1e247": {
+    "summary": "Book 2, chapter 13 defends the Vulgate in four conclusions: it is to be held in all that concerns faith and morals, disputes are to be settled by it, one should not now appeal from it to the Hebrew or Greek, and it is not to be corrected from them in such matters. The main argument, drawn from Trent's decree, is ecclesiological: if the text that the Church has long proposed as Scripture were false in faith or morals, the Church's authority would fall, and with it the work of the scholastics and the security of ordinary believers. Cano adds that the present Hebrew and Greek copies are corrupted and disagree, and that a single received text protects unity.",
+    "claims": [
+      "The Vulgate is authentic in matters of faith and morals.",
+      "Hebrew and Greek copies are not now a court of appeal in disputes of faith.",
+      "An error of faith in the Vulgate would destroy the Church's authority in proposing the faith."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "editio authentica",
+      "concilium Tridentinum",
+      "fides et mores",
+      "corruptio textus",
+      "unitas ecclesiae",
+      "propositio fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e247-d1e109",
+        "Z4Yt34-d1e247-d1e120",
+        "Z4Yt34-d1e247-d1e133",
+        "Z4Yt34-d1e247-d1e153",
+        "Z4Yt34-d1e247-d1e187",
+        "Z4Yt34-d1e247-d1e196",
+        "Z4Yt34-d1e247-d1e268",
+        "Z4Yt34-d1e247-d1e307",
+        "Z4Yt34-d1e247-d1e346",
+        "Z4Yt34-d1e247-d1e440",
+        "Z4Yt34-d1e247-d1e474",
+        "Z4Yt34-d1e247-d1e511",
+        "Z4Yt34-d1e247-d1e524",
+        "Z4Yt34-d1e247-d1e698",
+        "Z4Yt34-d1e247-d1e1097",
+        "Z4Yt34-d1e247-d1e1128"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e109": {
+    "summary": "Printed title of the chapter: showing the authority of the old Vulgate edition, and that one should not now go back to the Hebrew and Greek.",
+    "claims": [],
+    "concepts": [
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e120": {
+    "summary": "First and principal conclusion: the old Latin edition, used by the Latin Church since Jerome's time, is to be kept by the faithful in everything that concerns faith and morals.",
+    "claims": [
+      "The Vulgate is to be held in all that concerns faith and morals."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "fides et mores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e564"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e133": {
+    "summary": "Second conclusion: disputes about faith and morals among Catholics are to be settled by this Latin edition. Third conclusion: in such disputes one should not now appeal to Hebrew or Greek copies, or rest certainty on them.",
+    "claims": [
+      "Disputes about faith and morals are to be settled by the Vulgate.",
+      "In matters of faith and morals one may not now appeal to the Hebrew and Greek copies."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "quaestio fidei",
+      "provocatio ad fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e153": {
+    "summary": "Fourth conclusion: in what concerns faith and morals the Latin copies are not to be corrected from the Hebrew and Greek. The proof of the first conclusion then begins with Trent's decree that the Vulgate is to be held as authentic in public readings, disputations, preaching and exposition.",
+    "claims": [
+      "In faith and morals the Latin is not to be corrected from the Hebrew or Greek.",
+      "Trent declares the Vulgate authentic for public use."
+    ],
+    "concepts": [
+      "editio authentica",
+      "concilium Tridentinum",
+      "correctio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e120",
+        "Z4Yt34-d1e247-d1e133"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e187": {
+    "summary": "Announces reasons for the council's decision, so that opponents are not overwhelmed by authority alone.",
+    "claims": [
+      "The council had reasons for its decree."
+    ],
+    "concepts": [
+      "concilium Tridentinum",
+      "ratio",
+      "auctoritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e153"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e196": {
+    "summary": "First reason: if the Vulgate contained falsehood in faith or morals, the Roman Church, in which alone the Catholic faith now survives, would be proposing falsehood as revealed by the Holy Spirit, and would lose its credit in everything else it proposes. The story of the adulteress is an example: if it could be denied against the agreement of the whole Latin Church, that Church's authority would be broken. So Trent rightly requires all the books to be received with all their parts as they are read in the Church.",
+    "claims": [
+      "If the Vulgate erred in faith or morals, the Church would propose falsehood as revealed and lose its authority.",
+      "The canonical books are to be received with all their parts as found in the Vulgate."
+    ],
+    "concepts": [
+      "infallibilitas ecclesiae",
+      "editio vulgata",
+      "propositio fidei",
+      "partes librorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e153"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e268": {
+    "summary": "Second reason: for about four hundred years the scholastics used only the Latin in confirming doctrine and refuting heresy, with the Church's approval. Either they achieved nothing certain or this edition is safe.",
+    "claims": [
+      "The certainty of scholastic theology presupposes the reliability of the Vulgate."
+    ],
+    "concepts": [
+      "theologi scholastici",
+      "editio vulgata",
+      "certitudo"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e196"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e307": {
+    "summary": "Third reason: inquisitors need the Latin, since they do not know the languages, and it would be absurd to refer judgments of faith to Jews and schismatics. Cano grants that clever opponents will mock these dilemmas; he means to persuade modest theologians and not to convince heretics.",
+    "claims": [
+      "Judgments about faith cannot depend on languages known chiefly to those outside the Church."
+    ],
+    "concepts": [
+      "inquisitores",
+      "iudicium fidei",
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e196"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e346": {
+    "summary": "Fourth reason: to weaken the Vulgate is secretly to favour heretics, for it leads to contempt of inquisitors, of the scholastics and of most of the Fathers, who knew no Hebrew. Cano adds Titelmans's argument that the truth of Scripture has moved with the true faith, from the Jews to the Greeks and from the Greeks to the Latins, so that the Latin Church must have received a stable text of its own.",
+    "claims": [
+      "To weaken the Vulgate undermines the Fathers, the scholastics and the Church's judges.",
+      "The truth of Scripture has always been joined to the right faith and has passed to the Latin Church with it."
+    ],
+    "concepts": [
+      "translatio veritatis",
+      "ecclesia Latina",
+      "editio vulgata",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e196"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e440": {
+    "summary": "Fifth reason: if certainty had to come from elsewhere, Latin readers would never know whether their text agreed with the Greek and Hebrew, and their faith would waver at every passage. The same arguments prove the second conclusion, which follows from the first.",
+    "claims": [
+      "Without a reliable Latin text the faith of Latin readers would waver everywhere."
+    ],
+    "concepts": [
+      "certitudo fidei",
+      "editio vulgata",
+      "fideles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e120",
+        "Z4Yt34-d1e247-d1e133"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e474": {
+    "summary": "First proof of the third conclusion: passages would be lost that are missing in present Greek or Hebrew copies, such as Susanna, the adulteress, the end of Mark and the text on the three heavenly witnesses, although Trent and the Church receive them.",
+    "claims": [
+      "To rely on present Greek and Hebrew copies would remove passages that the Church receives."
+    ],
+    "concepts": [
+      "comma Ioanneum",
+      "partes librorum",
+      "exemplaria Graeca",
+      "concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e133",
+        "Z4Yt34-d1e247-d1e196"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e511": {
+    "summary": "Second proof: eight verses of Psalm 13 are missing in Hebrew, though Paul's authority supports them.",
+    "claims": [],
+    "concepts": [
+      "Psalmus 13",
+      "exemplaria Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e133"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e524": {
+    "summary": "Adds that the Church has kept those verses in spite of Origen and Jerome, and gives a third proof: Jews and Greeks have corrupted the texts. Cano collects testimony of falsified Scripture, Fathers and conciliar acts. Jerome thought it unlikely that the Jews had done so, but would not say so of later times. Those who follow the Hebrew must also follow the rabbis, whereas Christian truth is to be sought from the Church and not from the Synagogue.",
+    "claims": [
+      "Hebrew and Greek copies have been corrupted by Jews and heretics.",
+      "Christian truth is to be sought from the teachers of the Church and not from rabbis."
+    ],
+    "concepts": [
+      "corruptio textus",
+      "exemplaria Hebraica",
+      "exemplaria Graeca",
+      "synagoga",
+      "rabbini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e133",
+        "Z4Yt34-d1e247-d1e511"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e698": {
+    "summary": "Continues with the raven of Noah: our text and all the Fathers say that it did not return, and the present Hebrew says that it did. If a Catholic may not follow the Hebrew here, then the Hebrew copies have no force in settling questions of theology. Cajetan and Steuco are blamed for siding with it. The next proof is variety: the Greek copies and the modern translators disagree with one another and even with themselves. Novelty and variety are dangerous to religion and to unity, which the Church has enjoyed since Damasus and Jerome gave it a single text; even Luther once foresaw that diversity of interpretation would make councils necessary again. The same reasons prove the fourth conclusion.",
+    "claims": [
+      "The present Hebrew copies have no authority to settle theological questions.",
+      "The variety of texts and translations threatens the unity of faith.",
+      "A single received text is needed for the Church's constancy and unity."
+    ],
+    "concepts": [
+      "varietas exemplarium",
+      "unitas ecclesiae",
+      "novitas",
+      "editio vulgata",
+      "consensus patrum",
+      "Caietanus",
+      "Lutherus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e133",
+        "Z4Yt34-d1e247-d1e153",
+        "Z4Yt34-d1e247-d1e524"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e1097": {
+    "summary": "First example that the Latin can be better than the Greek: at Romans 12 'serving the Lord' is to be preferred to 'serving the time', as Chrysostom, Origen and Jerome show.",
+    "claims": [
+      "In some places the Vulgate preserves a better reading than present Greek copies."
+    ],
+    "concepts": [
+      "critica textus",
+      "veritas Graeca",
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e698"
+      ]
+    }
+  },
+  "Z4Yt34-d1e247-d1e1128": {
+    "summary": "Second example, 1 Corinthians 7, where Jerome rejects the reading adopted by the moderns. Age and beauty do not make a manuscript correct. Cano criticizes Isidoro Chiari, who published a new version under the name of a corrected Vulgate, and Cajetan's word-for-word Psalms, which are useless for the Church and against Jerome's rule of translating sense for sense.",
+    "claims": [
+      "The age and beauty of a manuscript do not prove that it is correct.",
+      "A good translator renders sense for sense and not word for word."
+    ],
+    "concepts": [
+      "critica textus",
+      "ratio interpretandi",
+      "sensus ad sensum",
+      "Isidorus Clarius",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e247-d1e1097"
+      ]
+    }
+  }
+}

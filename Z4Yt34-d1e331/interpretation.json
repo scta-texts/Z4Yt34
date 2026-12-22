@@ -1,0 +1,112 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:04Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e331.xml"
+  },
+  "Z4Yt34-d1e331": {
+    "summary": "Book 3, chapter 2 explains why Cano writes for Catholics and not against the Lutherans, who by denying every rule of interpretation leave no common principle to argue from. Their claim that Scripture is plain to everyone is refuted by Scripture and by their own disagreements. Private judgment would leave the faith without any certain judge, and so the Church's tradition is needed above all for the exposition of Scripture.",
+    "claims": [
+      "Theological argument requires agreed principles.",
+      "Private interpretation destroys the certainty of faith.",
+      "Church tradition is necessary for expounding Scripture."
+    ],
+    "concepts": [
+      "principia theologiae",
+      "interpretatio scripturae",
+      "iudicium privatum",
+      "traditio ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e331-d1e109",
+        "Z4Yt34-d1e331-d1e118",
+        "Z4Yt34-d1e331-d1e196",
+        "Z4Yt34-d1e331-d1e222"
+      ]
+    }
+  },
+  "Z4Yt34-d1e331-d1e109": {
+    "summary": "Printed title of the chapter: saying that it seems useless to dispute with the Lutherans on this or any other place.",
+    "claims": [],
+    "concepts": [
+      "methodus disputandi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e331"
+      ]
+    }
+  },
+  "Z4Yt34-d1e331-d1e118": {
+    "summary": "Argues that no disputation with the Lutherans is possible, since they remove all the principles of theology. They admit only the words of Scripture and reserve the interpretation to themselves, and to take Scripture without a rule of interpretation is to have no fixed principle. By the scholastic maxim, one does not dispute with someone who denies the principles.",
+    "claims": [
+      "There is no disputing with those who deny the principles.",
+      "Scripture interpreted at each person's will provides no fixed principle of argument."
+    ],
+    "concepts": [
+      "principia theologiae",
+      "contra negantem principia",
+      "interpretatio scripturae",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e331-d1e196": {
+    "summary": "Second reason: their paradoxes contradict common sense, and to argue against them would make certain things doubtful, since the premises would have to be better known than the conclusion.",
+    "claims": [
+      "Premises must be better known than the conclusion, so what is evident should not be argued for."
+    ],
+    "concepts": [
+      "syllogismus",
+      "evidentia",
+      "paradoxa"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e331-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e331-d1e222": {
+    "summary": "Illustrates this by the claim that Scripture has one plain sense, open to everyone. Peter, Paul, the sealed book and the Ethiopian eunuch show the contrary, and so do the disputes among the Lutherans themselves. If each may interpret for himself, either everyone's opinion is certain, which Aristotle refuted, or no one's is, and there will be no certain judgment of faith. The apostles were believed because of miracles, which the new interpreters lack. Cano concludes for Catholic readers that no place is more necessary for expounding Scripture than the Church's tradition, and announces the foundations of the treatment.",
+    "claims": [
+      "Scripture is in many places obscure and is not open to everyone without a teacher.",
+      "If everyone interprets Scripture for himself, there can be no certain judgment of faith.",
+      "The tradition of the Church is the place most necessary for expounding Scripture."
+    ],
+    "concepts": [
+      "obscuritas scripturae",
+      "interpretatio scripturae",
+      "iudicium privatum",
+      "certitudo fidei",
+      "traditio ecclesiae",
+      "miraculum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e331-d1e118",
+        "Z4Yt34-d1e180-d1e109"
+      ]
+    }
+  }
+}

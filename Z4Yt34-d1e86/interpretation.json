@@ -1,0 +1,224 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e86.xml"
+  },
+  "Z4Yt34-d1e86": {
+    "summary": "Book 1, chapter 3 defines a theological place as a seat of arguments and lists ten: Scripture, the traditions of Christ and the apostles, the Church, councils, the Roman Church, the Fathers, the scholastic theologians with the canonists, natural reason, the philosophers with the jurists, and human history. The first seven rest on authority and belong to theology; the last three are borrowed.",
+    "claims": [
+      "There are ten theological places.",
+      "The first seven are proper to theology and the last three are borrowed from outside it."
+    ],
+    "concepts": [
+      "loci theologici",
+      "auctoritas",
+      "ratio",
+      "loci proprii",
+      "loci ascriptitii"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e86-d1e109",
+        "Z4Yt34-d1e86-d1e120",
+        "Z4Yt34-d1e86-d1e196",
+        "Z4Yt34-d1e86-d1e216",
+        "Z4Yt34-d1e86-d1e226",
+        "Z4Yt34-d1e86-d1e233",
+        "Z4Yt34-d1e86-d1e246",
+        "Z4Yt34-d1e86-d1e253",
+        "Z4Yt34-d1e86-d1e264",
+        "Z4Yt34-d1e86-d1e275"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e109": {
+    "summary": "Printed title of the chapter: on the number and order of the theological places.",
+    "claims": [],
+    "concepts": [
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e120": {
+    "summary": "Explains what is meant by a theological place. It is not a commonplace in the sense of a head of doctrine, such as justification, grace or faith, the usage of Melanchthon and Calvin. As Aristotle's topics are the seats of arguments for any subject, so these are the dwellings of all theological arguments, from which theologians draw proofs and refutations. Cano counts ten, and does not mind if others count fewer or more, provided that none is superfluous and no necessary one is left out.",
+    "claims": [
+      "A theological place is a seat of arguments proper to theology and not a head of doctrine.",
+      "The number of the places matters less than that none is superfluous or missing."
+    ],
+    "concepts": [
+      "loci theologici",
+      "loci communes",
+      "topica",
+      "sedes argumentorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e109"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e196": {
+    "summary": "Lists the first two places: the authority of Scripture, contained in the canonical books, and that of the traditions of Christ and the apostles, which may be called oracles of the living voice because they came down unwritten.",
+    "claims": [
+      "Scripture is the first theological place and the traditions of Christ and the apostles the second."
+    ],
+    "concepts": [
+      "sacra scriptura",
+      "traditiones",
+      "viva vox"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e216": {
+    "summary": "Lists the third and fourth places: the authority of the Catholic Church, and that of councils, above all general councils, in which the Church's authority resides.",
+    "claims": [
+      "The Church is the third theological place and the councils the fourth."
+    ],
+    "concepts": [
+      "ecclesia catholica",
+      "concilia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e226": {
+    "summary": "Lists the fifth place: the authority of the Roman Church, which by divine privilege both is and is called apostolic.",
+    "claims": [
+      "The Roman Church is the fifth theological place and is apostolic by divine privilege."
+    ],
+    "concepts": [
+      "ecclesia Romana",
+      "sedes apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e233": {
+    "summary": "Lists the sixth and seventh places: the authority of the ancient saints, and that of the scholastic theologians, to whom experts in canon law are joined because that discipline corresponds to scholastic theology.",
+    "claims": [
+      "The Fathers are the sixth theological place and the scholastic theologians and canonists the seventh."
+    ],
+    "concepts": [
+      "sancti patres",
+      "theologi scholastici",
+      "ius pontificium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e246": {
+    "summary": "Lists the eighth place: natural reason, which extends through all the sciences discovered by the natural light.",
+    "claims": [
+      "Natural reason is the eighth theological place."
+    ],
+    "concepts": [
+      "ratio naturalis",
+      "lumen naturale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e253": {
+    "summary": "Lists the ninth place: the authority of the philosophers who take nature as their guide, including the Roman jurists, who profess a true philosophy.",
+    "claims": [
+      "The authority of the philosophers, with that of the civil jurists, is the ninth theological place."
+    ],
+    "concepts": [
+      "philosophi",
+      "iurisconsulti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e264": {
+    "summary": "Lists the last place: the authority of human history, whether written by trustworthy authors or handed down among peoples by serious and consistent report.",
+    "claims": [
+      "Human history is the tenth theological place."
+    ],
+    "concepts": [
+      "historia humana",
+      "fides humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e86-d1e275": {
+    "summary": "Divides the ten places. Arguments from the first seven are proper to theology, and those from the last three are added and as it were borrowed, since argument by authority belongs to the theologian and argument by reason to the philosopher. The theologian turns to reason where authority is not available, though the two may sometimes be used together. The paragraph closes Book 1 and also contains the printed heading of Book 2 and its preface.",
+    "claims": [
+      "The first seven places are proper to theology and the last three are borrowed.",
+      "The theologian uses reason when authority is not available, and may sometimes combine them."
+    ],
+    "concepts": [
+      "loci proprii",
+      "loci ascriptitii",
+      "auctoritas",
+      "ratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e86-d1e196",
+        "Z4Yt34-d1e86-d1e216",
+        "Z4Yt34-d1e86-d1e226",
+        "Z4Yt34-d1e86-d1e233",
+        "Z4Yt34-d1e86-d1e246",
+        "Z4Yt34-d1e86-d1e253",
+        "Z4Yt34-d1e86-d1e264",
+        "Z4Yt34-d1e75-d1e116"
+      ]
+    }
+  }
+}

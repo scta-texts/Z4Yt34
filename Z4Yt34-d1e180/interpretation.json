@@ -1,0 +1,434 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:04:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e180.xml"
+  },
+  "Z4Yt34-d1e180": {
+    "summary": "Book 2, chapter 7 establishes who judges the canon, in five propositions. It is not Scripture itself, which is a mute judge, nor the private believer, but the Church, and chiefly a general council and the pope. Only what the apostles approved is canonical, but the present Church, which cannot err in faith, can define doubtful cases. It does so not by new revelation but by inquiry into Scripture and tradition. Each generation believes proximately through the one before it, and finally through the apostles and Christ.",
+    "claims": [
+      "Neither Scripture itself nor private judgment can determine the canon.",
+      "The present Church can define with certainty which books are canonical, but cannot make them so.",
+      "The Church defines by inquiry and not by new revelation."
+    ],
+    "concepts": [
+      "canon",
+      "auctoritas ecclesiae",
+      "iudex vivus",
+      "traditio apostolica",
+      "concilium generale",
+      "summus pontifex",
+      "principium proximum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e180-d1e109",
+        "Z4Yt34-d1e180-d1e116",
+        "Z4Yt34-d1e180-d1e253",
+        "Z4Yt34-d1e180-d1e300",
+        "Z4Yt34-d1e180-d1e355",
+        "Z4Yt34-d1e180-d1e374",
+        "Z4Yt34-d1e180-d1e400",
+        "Z4Yt34-d1e180-d1e563",
+        "Z4Yt34-d1e180-d1e633",
+        "Z4Yt34-d1e180-d1e646",
+        "Z4Yt34-d1e180-d1e670",
+        "Z4Yt34-d1e180-d1e704",
+        "Z4Yt34-d1e180-d1e717",
+        "Z4Yt34-d1e180-d1e730",
+        "Z4Yt34-d1e180-d1e789",
+        "Z4Yt34-d1e180-d1e826",
+        "Z4Yt34-d1e180-d1e900",
+        "Z4Yt34-d1e180-d1e975",
+        "Z4Yt34-d1e180-d1e999",
+        "Z4Yt34-d1e180-d1e1012"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e109": {
+    "summary": "Printed title of the chapter: showing whose authority it is to judge about the canonical books.",
+    "claims": [],
+    "concepts": [
+      "canon",
+      "iudicium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e116": {
+    "summary": "First proposition: Scripture cannot be judged by Scripture itself. Nothing in the Bible proves that Ruth, Esther or Job is canonical, and if both Testaments were in dispute neither could settle the matter. Heretics have invented prophets and rejected Gospels, Paul or Moses, and no text can answer them once living judges are removed. Scripture is a mute judge that can neither hear the parties nor pronounce, and a state governed by documents alone would have no end of lawsuits. The Christians of Antioch did not appeal to Scripture but to the apostles.",
+    "claims": [
+      "Scripture cannot establish its own canon.",
+      "Controversies of faith require a living judge.",
+      "Scripture by itself is a mute judge that cannot settle disputes about it."
+    ],
+    "concepts": [
+      "canon",
+      "iudex vivus",
+      "sufficientia scripturae",
+      "sacra scriptura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e253": {
+    "summary": "Second proposition: the judgment does not belong to private persons. Each side would claim the same right, and disputes would never end. A private person has no certain authority among other believers, so faith in Scripture would rest on a weak foundation. Even very learned men have disagreed about Hebrews and Revelation.",
+    "claims": [
+      "The judgment about the canon does not belong to private believers.",
+      "Private revelation or opinion cannot give the Church certainty in matters of faith."
+    ],
+    "concepts": [
+      "iudicium privatum",
+      "canon",
+      "revelatio privata",
+      "certitudo fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e300": {
+    "summary": "Third proposition: it belongs to the Church to determine which books are canonical, and its authority is a certain rule for receiving or rejecting them. The witnesses are Irenaeus and Augustine, above all his saying that he would not believe the Gospel unless the authority of the Church moved him.",
+    "claims": [
+      "The Church's authority is a certain rule for determining the canon."
+    ],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "canon",
+      "regula fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e116",
+        "Z4Yt34-d1e180-d1e253"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e355": {
+    "summary": "Confirms the third proposition by the First Council of Toledo, and concludes that the Church's authority provides a certain argument about the sacred books.",
+    "claims": [
+      "The Church's authority gives a certain argument for receiving or rejecting sacred books."
+    ],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "canon",
+      "concilium Toletanum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e300"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e374": {
+    "summary": "First reason: as neither Scripture nor private opinion can decide, the judgment must come from the Church, the pillar and ground of truth, whose decree is the touchstone of what is canonical.",
+    "claims": [
+      "Since neither Scripture nor private opinion can decide the canon, the Church must."
+    ],
+    "concepts": [
+      "columna veritatis",
+      "auctoritas ecclesiae",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e116",
+        "Z4Yt34-d1e180-d1e253"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e400": {
+    "summary": "Second reason, from Augustine: we know who wrote secular books only from the continuous testimony of earlier generations, and the same holds for the sacred books. The Church attests John's Gospel, and Paul himself compared his gospel with that of the apostles, without whose confirmation the Church would not have believed him. So a teaching does not show by itself that it is divine. Even the Lutherans granted this at Augsburg, and Luther allows the Church a sense for discerning God's word, though not as its judge; Cano does not wish to quarrel over the word.",
+    "claims": [
+      "The authorship of books is known by the continuous testimony of earlier generations.",
+      "Even Paul's gospel needed the approval of the apostles to be believed by the Church.",
+      "The Lutherans concede that the Church can distinguish God's word from human words."
+    ],
+    "concepts": [
+      "testimonium ecclesiae",
+      "traditio",
+      "approbatio ecclesiae",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e300"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e563": {
+    "summary": "Asks which Church is meant. Durand and Gerson hold that the power to approve sacred books belonged to the Church of the apostles' time; Driedo and Netter ascribe it to the whole succession of Fathers and faithful since the apostles; others extend it to the Church of the present, which has the same Spirit.",
+    "claims": [
+      "Theologians disagree whether the authority over the canon belongs to the apostolic Church, to the whole succession of the faithful, or to the present Church as well."
+    ],
+    "concepts": [
+      "ecclesia primitiva",
+      "ecclesia praesens",
+      "successio",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e355"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e633": {
+    "summary": "Cano's own view begins: it belonged to the apostles to approve the sacred books, and no book is canonical that they did not approve and hand on to the Church.",
+    "claims": [
+      "Only books approved and handed on by the apostles are canonical."
+    ],
+    "concepts": [
+      "apostoli",
+      "canon",
+      "traditio apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e563"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e646": {
+    "summary": "This apostolic tradition is best known through the Fathers and doctors who succeeded the apostles, as other traditions are.",
+    "claims": [
+      "The apostolic tradition about the canon is known through the Fathers and doctors."
+    ],
+    "concepts": [
+      "traditio apostolica",
+      "sancti patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e633"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e670": {
+    "summary": "The present Church cannot write a canonical book, but it can define whether a disputed book is canonical. Doubts that arise now need a living judge now, and whether a book is canonical is plainly a matter of faith.",
+    "claims": [
+      "The present Church cannot make a book canonical but can define that it is.",
+      "New doubts about faith require a judge in the present Church."
+    ],
+    "concepts": [
+      "ecclesia praesens",
+      "definitio",
+      "canon",
+      "iudex vivus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e563"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e704": {
+    "summary": "Confirms this from history: in Jerome's time a Catholic could doubt whether Revelation was canonical, and now he cannot, so the Church has had the authority to settle the question since then.",
+    "claims": [
+      "The Church has settled questions of the canon since Jerome's time."
+    ],
+    "concepts": [
+      "ecclesia praesens",
+      "canon",
+      "definitio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e670"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e717": {
+    "summary": "Applies the conclusion to the books now in doubt: the judgment of the present Church can decide about Baruch, Maccabees and the rest.",
+    "claims": [
+      "The present Church can settle the present doubts about the canon."
+    ],
+    "concepts": [
+      "ecclesia praesens",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e670",
+        "Z4Yt34-d1e180-d1e704"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e730": {
+    "summary": "Second reason: the present Church cannot err in faith, so its belief gives a firm argument. The faith of each generation rests immediately on the one before, and so back to the apostles and to Christ. Cano compares this with the two kinds of principle in a science, remote and proximate, both of which prove with certainty: the present Church gives a certain argument, although its own faith goes back to the teaching of Christ and the apostles.",
+    "claims": [
+      "The present Church cannot err in faith and so gives a certain argument.",
+      "The present Church is a proximate principle of belief and Christ and the apostles the first."
+    ],
+    "concepts": [
+      "infallibilitas ecclesiae",
+      "principium proximum",
+      "principium remotum",
+      "successio",
+      "fundamentum fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e670"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e789": {
+    "summary": "Corrects Netter by distinguishing what the Church can define from the means by which it arrives at a definition. No new revelations are to be expected from pope, council or Church. They must consult earlier documents, apostolic traditions and Scripture, as the apostles did at Jerusalem after much inquiry.",
+    "claims": [
+      "The Church's definitions do not rest on new revelation but on inquiry into Scripture and tradition."
+    ],
+    "concepts": [
+      "definitio",
+      "revelatio nova",
+      "inquisitio",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e730",
+        "Z4Yt34-d1e180-d1e563"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e826": {
+    "summary": "Corrects Netter again on the testimony of the laity. Some truths are believed explicitly by all, and others explicitly by the leaders and only implicitly by the people. On the first, one might consult the people, but not on the second, to which the number of canonical books belongs. There the testimony of the doctors suffices, and their agreement has the force of the whole Church.",
+    "claims": [
+      "The people's testimony counts only for truths that all must believe explicitly.",
+      "The agreement of all the doctors about the canon has the force of the whole Church's testimony."
+    ],
+    "concepts": [
+      "fides explicita",
+      "fides implicita",
+      "maiores et minores",
+      "consensus doctorum",
+      "sensus fidelium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e789"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e900": {
+    "summary": "Fourth proposition: the definition belongs chiefly to a general council, against some Catholics as well as heretics. Teaching the faith is the office of its pastors and not of the whole body, which could not be assembled for judgment. A council, moreover, is a certain rule in matters of faith.",
+    "claims": [
+      "It belongs chiefly to a general council to define the canon.",
+      "The Church judges matters of faith through its bishops and not by the assembly of all the faithful."
+    ],
+    "concepts": [
+      "concilium generale",
+      "pastores ecclesiae",
+      "canon",
+      "iudicium ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e300"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e975": {
+    "summary": "Fifth proposition: it belongs to the pope to define which books are canonical, since the Church's greater causes are referred to him, and since a council may be divided and would need a judge.",
+    "claims": [
+      "It belongs to the pope to define the canon."
+    ],
+    "concepts": [
+      "summus pontifex",
+      "causae maiores",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e900"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e999": {
+    "summary": "Adds that the pope cannot err when he pronounces on the faith, as will be shown later, and so his testimony proves with certainty which books are canonical.",
+    "claims": [
+      "The pope cannot err when he pronounces on faith."
+    ],
+    "concepts": [
+      "infallibilitas pontificis",
+      "summus pontifex"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e975"
+      ]
+    }
+  },
+  "Z4Yt34-d1e180-d1e1012": {
+    "summary": "Confirms the fifth proposition by history: what the apostolic see approved has been received and what it rejected has failed. Peter's authority confirmed Paul's preaching and Mark's Gospel, and his successor has the same power. The chapter ends by postponing fuller proof of the authority of Church, council and pope to later books.",
+    "claims": [
+      "What the apostolic see has approved or rejected has been so received by the Church.",
+      "Peter's successor has the same power in whatever the Church needs."
+    ],
+    "concepts": [
+      "sedes apostolica",
+      "successio Petri",
+      "approbatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e180-d1e975"
+      ]
+    }
+  }
+}

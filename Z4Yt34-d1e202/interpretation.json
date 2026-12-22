@@ -1,0 +1,424 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:05:55Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e202.xml"
+  },
+  "Z4Yt34-d1e202": {
+    "summary": "Book 2, chapter 9 proves in five conclusions that the fourteen disputed books are canonical, and grades the opposite opinions. To reject Baruch is erroneous; to reject the other six Old Testament books is more so; to reject Hebrews, James, the other disputed letters or Revelation is heretical. The proofs are the definitions of popes and councils, the agreement of the Fathers and the public reading of the books in the Church, whose failure would destroy the people's trust in those who propose the faith to them.",
+    "claims": [
+      "The fourteen disputed books are canonical.",
+      "To deny the disputed New Testament books is heretical.",
+      "The Church's public use of a book as Scripture is proof that it is canonical."
+    ],
+    "concepts": [
+      "canon",
+      "censura theologica",
+      "usus ecclesiae",
+      "consensus patrum",
+      "concilia",
+      "decreta pontificum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e202-d1e109",
+        "Z4Yt34-d1e202-d1e118",
+        "Z4Yt34-d1e202-d1e144",
+        "Z4Yt34-d1e202-d1e155",
+        "Z4Yt34-d1e202-d1e172",
+        "Z4Yt34-d1e202-d1e216",
+        "Z4Yt34-d1e202-d1e247",
+        "Z4Yt34-d1e202-d1e258",
+        "Z4Yt34-d1e202-d1e269",
+        "Z4Yt34-d1e202-d1e299",
+        "Z4Yt34-d1e202-d1e309",
+        "Z4Yt34-d1e202-d1e327",
+        "Z4Yt34-d1e202-d1e362",
+        "Z4Yt34-d1e202-d1e427",
+        "Z4Yt34-d1e202-d1e458",
+        "Z4Yt34-d1e202-d1e471",
+        "Z4Yt34-d1e202-d1e496",
+        "Z4Yt34-d1e202-d1e566",
+        "Z4Yt34-d1e202-d1e579",
+        "Z4Yt34-d1e202-d1e588",
+        "Z4Yt34-d1e202-d1e606"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e109": {
+    "summary": "Printed title of the chapter: which shows that the disputed books are to be held as canonical without doubt.",
+    "claims": [],
+    "concepts": [
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e118": {
+    "summary": "Opens the second part of the controversy with its first conclusion: to remove Baruch from the canon is not only rash but erroneous. By this word Cano means what comes close to heresy without daring to call it heresy.",
+    "claims": [
+      "To deny that Baruch is canonical is erroneous, though not clearly heretical."
+    ],
+    "concepts": [
+      "canon",
+      "Baruch",
+      "censura theologica",
+      "error in fide"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e109",
+        "Z4Yt34-d1e158-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e144": {
+    "summary": "First proof of the first conclusion: the Council of Florence lists Baruch among the prophets.",
+    "claims": [
+      "The Council of Florence counts Baruch among the sacred authors."
+    ],
+    "concepts": [
+      "concilium Florentinum",
+      "Baruch",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e155": {
+    "summary": "Second proof: Trent places Baruch in the canon, and Eusebius and Clement of Alexandria treat it as divine.",
+    "claims": [
+      "The Council of Trent lists Baruch as canonical."
+    ],
+    "concepts": [
+      "concilium Tridentinum",
+      "Baruch",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e172": {
+    "summary": "Third proof, from the liturgy. Baruch is read to the people as a prophet on the vigil of Pentecost throughout the Church. If the Church were deceived in this, the people would no longer have reason to believe their priests when they propose prophecies or Gospels, and their faith would have nothing firm to stand on. God would not have allowed Christians to be misled for so many centuries.",
+    "claims": [
+      "The Church's liturgical use of a book as Scripture is evidence that it is canonical.",
+      "If the Church erred in proposing Scripture to the people, their whole faith would be shaken."
+    ],
+    "concepts": [
+      "usus ecclesiae",
+      "liturgia",
+      "propositio fidei",
+      "providentia",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e216": {
+    "summary": "Second conclusion: it is much more erroneous, not to say heretical, to reject Tobit, Judith, Wisdom, Ecclesiasticus and the two books of Maccabees. Augustine lists them, and Isidore says that the Church honours them though the Jews do not receive them.",
+    "claims": [
+      "To reject Tobit, Judith, Wisdom, Ecclesiasticus and Maccabees is more than erroneous."
+    ],
+    "concepts": [
+      "canon",
+      "libri deuterocanonici",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e247": {
+    "summary": "Proof of the second conclusion from Innocent I's letter to Exsuperius of Toulouse.",
+    "claims": [],
+    "concepts": [
+      "canon",
+      "decreta pontificum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e258": {
+    "summary": "Proof of the second conclusion from Pope Gelasius and his council of seventy bishops.",
+    "claims": [],
+    "concepts": [
+      "canon",
+      "decreta pontificum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e269": {
+    "summary": "Proof of the second conclusion from the Third Council of Carthage, which though provincial was confirmed by Leo IV and by the Council in Trullo. Cano discusses which collection of Carthaginian canons the Trullan council had in view.",
+    "claims": [
+      "A provincial council gains authority when it is confirmed by a pope or a wider council."
+    ],
+    "concepts": [
+      "concilium Carthaginense",
+      "concilium provinciale",
+      "confirmatio",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e299": {
+    "summary": "Proof of the second conclusion from the general councils of Florence and Trent.",
+    "claims": [],
+    "concepts": [
+      "concilium Florentinum",
+      "concilium Tridentinum",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e309": {
+    "summary": "Third conclusion: it is heretical not to count Hebrews among the canonical books. It would contradict the definitions of all the popes and councils that list the sacred books.",
+    "claims": [
+      "It is heretical to deny that Hebrews is canonical."
+    ],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "canon",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e216"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e327": {
+    "summary": "Further proofs of the third conclusion: Nicaea received the letter, as Aquinas reports, and Ephesus based an anathema on it, calling it divine Scripture.",
+    "claims": [
+      "The Council of Ephesus cites Hebrews as divine Scripture in a definition."
+    ],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "concilium Ephesinum",
+      "concilium Nicaenum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e309"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e362": {
+    "summary": "Adds the common consent of the Fathers, Greek and Latin, for Hebrews, with Jerome to be discussed later, and asks whether the whole Church can have been in error for a thousand years. The paragraph then states the fourth conclusion, that it is heretical not to count James among the canonical books, since Jerome says that it gradually gained authority.",
+    "claims": [
+      "The common consent of the saints is a weighty argument for the canonicity of Hebrews.",
+      "It is heretical to deny that James is canonical."
+    ],
+    "concepts": [
+      "consensus patrum",
+      "epistola ad Hebraeos",
+      "epistola Iacobi",
+      "haeresis",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e309"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e427": {
+    "summary": "Proves the fourth conclusion from popes and councils, the ancient Fathers, the scholastics and the use of the Church, against Luther, who trusts only himself as a witness.",
+    "claims": [
+      "James is shown to be canonical by popes, councils, theologians and the use of the Church."
+    ],
+    "concepts": [
+      "epistola Iacobi",
+      "canon",
+      "usus ecclesiae",
+      "Lutherus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e362"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e458": {
+    "summary": "Extends the fourth conclusion to 2 Peter, 2 and 3 John and Jude: the contrary is heretical, for the same reasons.",
+    "claims": [
+      "It is heretical to deny that 2 Peter, 2 and 3 John and Jude are canonical."
+    ],
+    "concepts": [
+      "epistolae catholicae",
+      "canon",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e427"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e471": {
+    "summary": "First two proofs for these letters: the Fathers cite them as divine, and popes and councils agree in listing them.",
+    "claims": [],
+    "concepts": [
+      "epistolae catholicae",
+      "consensus patrum",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e458"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e496": {
+    "summary": "Last proof for these letters: the universal Church reads them under the names of apostles, and if the people were deceived in this they could no longer trust their pastors. The paragraph then states the fifth conclusion, that it is heretical to exclude Revelation, and lists the Fathers who receive it.",
+    "claims": [
+      "It is heretical to deny that Revelation is canonical.",
+      "An error in the Church's public reading of Scripture would destroy the people's trust in their pastors."
+    ],
+    "concepts": [
+      "Apocalypsis",
+      "canon",
+      "usus ecclesiae",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e458",
+        "Z4Yt34-d1e202-d1e172"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e566": {
+    "summary": "Adds Tertullian's testimony that the succession of bishops from the apostles ascribes Revelation to John.",
+    "claims": [],
+    "concepts": [
+      "Apocalypsis",
+      "successio episcoporum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e496"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e579": {
+    "summary": "Adds the definitions of popes and councils for Revelation.",
+    "claims": [],
+    "concepts": [
+      "Apocalypsis",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e496"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e588": {
+    "summary": "Adds the Fourth Council of Toledo, which excommunicates those who do not receive Revelation.",
+    "claims": [],
+    "concepts": [
+      "Apocalypsis",
+      "concilium Toletanum",
+      "excommunicatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e496"
+      ]
+    }
+  },
+  "Z4Yt34-d1e202-d1e606": {
+    "summary": "Adds the use of the Church, and concludes that all fourteen disputed books are to be honoured as canonical.",
+    "claims": [
+      "All fourteen disputed books are canonical."
+    ],
+    "concepts": [
+      "Apocalypsis",
+      "usus ecclesiae",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e202-d1e496"
+      ]
+    }
+  }
+}

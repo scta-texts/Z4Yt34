@@ -1,0 +1,281 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:57Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e387.xml"
+  },
+  "Z4Yt34-d1e387": {
+    "summary": "Book 3, chapter 7 answers the case against tradition. Providence preserves tradition no less than Scripture; Scripture is sufficient because it sends us to the Church; and apostolic traditions are God's own word, the completion of Scripture and not an addition to it. They are not secret in the heretics' manner, since the deposit is publicly entrusted to those who govern and teach. An individual's claim to a tradition, however, is not to be accepted without examination.",
+    "claims": [
+      "Tradition and Scripture are preserved by the same providence.",
+      "Apostolic traditions complete and explain Scripture.",
+      "The deposit of faith is public and is to be kept, not invented."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "depositum fidei",
+      "sufficientia scripturae",
+      "providentia",
+      "verbum Dei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e387-d1e109",
+        "Z4Yt34-d1e387-d1e116",
+        "Z4Yt34-d1e387-d1e350",
+        "Z4Yt34-d1e387-d1e474",
+        "Z4Yt34-d1e387-d1e627",
+        "Z4Yt34-d1e387-d1e651",
+        "Z4Yt34-d1e387-d1e749",
+        "Z4Yt34-d1e387-d1e784",
+        "Z4Yt34-d1e387-d1e938",
+        "Z4Yt34-d1e387-d1e967",
+        "Z4Yt34-d1e387-d1e1031",
+        "Z4Yt34-d1e387-d1e1036",
+        "Z4Yt34-d1e387-d1e1041",
+        "Z4Yt34-d1e387-d1e1046"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e109": {
+    "summary": "Printed title of the chapter: in which the arguments of the first chapter are refuted.",
+    "claims": [],
+    "concepts": [
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e387"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e116": {
+    "summary": "Answers the argument that oral tradition is unreliable. Without God's providence neither tradition nor Scripture would be safe, for books also perish; given that providence, both are. Paul's 'guard the deposit' refers to doctrine and not, as Cajetan thought, to the flock. Vincent of Lérins explains it: a deposit is something received and not invented, of which one is the guardian and not the author.",
+    "claims": [
+      "Scripture and tradition are both preserved by God's providence.",
+      "The deposit entrusted to Timothy is doctrine, to be kept and not invented."
+    ],
+    "concepts": [
+      "providentia",
+      "depositum fidei",
+      "novitas",
+      "traditio",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e350": {
+    "summary": "Answers the argument from the sufficiency of Scripture. Augustine means that the evangelists wrote enough of Christ's deeds and words, not that nothing else is needed, and elsewhere he sends those in doubt to the Church, which Scripture commends. Paul's 'man of God' is the teacher, whom Scripture equips for his office; and Scripture gives general instruction, including the command to keep unwritten traditions.",
+    "claims": [
+      "Scripture is sufficient in the sense that it also directs us to the Church and its traditions."
+    ],
+    "concepts": [
+      "sufficientia scripturae",
+      "auctoritas ecclesiae",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e474": {
+    "summary": "Answers the texts from Deuteronomy, Calvin's charge of adding to God's word, and the examples of Papias and Irenaeus. The law is also what is written in the heart. Apostolic traditions are themselves God's word, and are not additions to Scripture but its completion and commentary. The Church in teaching builds on the apostles' foundation and does not lay a new one. One man's claim to a tradition need not be believed at once, since Papias misunderstood what he heard and could mislead Irenaeus.",
+    "claims": [
+      "Apostolic traditions are the word of God and not additions to it.",
+      "The Church's teaching develops the apostolic foundation without laying a new one.",
+      "A single witness's claim to a tradition does not compel belief."
+    ],
+    "concepts": [
+      "verbum Dei",
+      "additio",
+      "complementum scripturae",
+      "incrementum doctrinae",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e627": {
+    "summary": "Answers Theophilus, Jerome and Origen: they reject human inventions and apocryphal stories, not apostolic tradition, which Jerome himself uses in argument.",
+    "claims": [],
+    "concepts": [
+      "apocrypha",
+      "traditio",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e651": {
+    "summary": "Answers Calvin's argument from Constantine's speech. Scripture instructs us fully because it commends the Church's teaching and tradition; councils commonly pass over incidental remarks; and even if the dispute were conducted from Scripture, its sense would have to be taken from living tradition.",
+    "claims": [
+      "The sense of Scripture must be taken from living tradition.",
+      "The silence of a council does not amount to approval."
+    ],
+    "concepts": [
+      "concilium Nicaenum",
+      "silentium concilii",
+      "sensus scripturae",
+      "viva vox"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e749": {
+    "summary": "Answers the charge that traditions are human doctrines: apostolic traditions are divine, and Christ blamed only those that were contrary to God's commands or idle.",
+    "claims": [
+      "Apostolic traditions are divine and not human."
+    ],
+    "concepts": [
+      "traditio divina",
+      "traditio humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e784": {
+    "summary": "Answers the objection from secrecy. Heretics tell their mysteries to the simple and hide them from the learned and the bishops. Catholics do the opposite: the deposit is entrusted openly, before witnesses, to the Church's officers, and so is public. The command to preach from the housetops concerned what belongs to all the faithful.",
+    "claims": [
+      "The deposit of doctrine is public because it is entrusted to the Church's officers.",
+      "Not everything taught in the Church should be made known to everyone."
+    ],
+    "concepts": [
+      "traditio occulta",
+      "traditio publica",
+      "depositum fidei",
+      "magistratus ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e414"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e938": {
+    "summary": "Defers to Book 13 the objection that other religions rest on ancestral tradition, noting only that Christians have God for their teacher and not mere human persuasion.",
+    "claims": [
+      "Christian faith rests on God as teacher and not on human persuasion."
+    ],
+    "concepts": [
+      "persuasio humana",
+      "Deus auctor fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e414"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e967": {
+    "summary": "Answers the last objection, that Christian teaching would be like that of Pythagoras. As Gregory of Nazianzus told Julian, it is reasonable to believe men inspired by God, whose word is stronger than any reasoning. The objection would in any case tell equally against written doctrine. The conclusion of the book begins here and runs on through the next paragraphs.",
+    "claims": [
+      "The word of those inspired by God is stronger than any demonstration."
+    ],
+    "concepts": [
+      "fides",
+      "auctoritas divina",
+      "ratio",
+      "Pythagorici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e414"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e1031": {
+    "summary": "Continuation of the closing sentence: the remaining eight places offer very wide matter for discussion.",
+    "claims": [],
+    "concepts": [
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e387-d1e967"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e1036": {
+    "summary": "Continuation of the closing sentence, promising brevity.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e387-d1e1031"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e1041": {
+    "summary": "Continuation of the closing sentence, promising brevity.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e387-d1e1036"
+      ]
+    }
+  },
+  "Z4Yt34-d1e387-d1e1046": {
+    "summary": "Last word of the closing sentence, followed by the printed note marking the end of the third book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e387-d1e1041"
+      ]
+    }
+  }
+}

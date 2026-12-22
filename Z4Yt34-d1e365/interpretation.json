@@ -1,0 +1,69 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:57Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e365.xml"
+  },
+  "Z4Yt34-d1e365": {
+    "summary": "Book 3, chapter 5 distinguishes traditions as temporary or perpetual, and as received from Christ or instituted by the apostles as pastors. Only the latter can be dispensed or abolished, and only where they concern government. Doctrines of faith handed down in either way are unchangeable.",
+    "claims": [
+      "Traditions from Christ are beyond the Church's power, whereas apostolic ordinances are not.",
+      "Traditions of doctrine are unchangeable."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "dispensatio",
+      "ius divinum",
+      "immutabilitas fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e365-d1e109",
+        "Z4Yt34-d1e365-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e365-d1e109": {
+    "summary": "Printed title of the chapter: on the various kinds of apostolic traditions.",
+    "claims": [],
+    "concepts": [
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e365"
+      ]
+    }
+  },
+  "Z4Yt34-d1e365-d1e120": {
+    "summary": "Classifies traditions. Some were temporary and others perpetual. Some the apostles received from Christ, such as the matter and form of certain sacraments, and the Church can neither dispense from these nor abolish them by custom. Others the apostles made as pastors at the Spirit's prompting, such as Lent and triple immersion, and in these the pope can dispense and contrary custom can prevail. The distinction applies only to rules of government: doctrines of faith cannot be changed, whether revealed by Christ himself or by the Spirit after the Ascension.",
+    "claims": [
+      "The Church cannot dispense from traditions received from Christ.",
+      "The pope can dispense from traditions that the apostles instituted as pastors, and custom can abolish them.",
+      "Doctrines of faith cannot be changed, however they were revealed to the apostles."
+    ],
+    "concepts": [
+      "traditio divina",
+      "traditio apostolica",
+      "dispensatio",
+      "consuetudo",
+      "immutabilitas fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e303-d1e389"
+      ]
+    }
+  }
+}

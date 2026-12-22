@@ -1,0 +1,64 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e158.xml"
+  },
+  "Z4Yt34-d1e158": {
+    "summary": "Book 2, chapter 5 names the fourteen disputed books and divides the question of the canon into four parts, beginning with the authority that defines it.",
+    "claims": [
+      "Fourteen books have been disputed even among Catholics."
+    ],
+    "concepts": [
+      "canon",
+      "libri canonici"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e158-d1e109",
+        "Z4Yt34-d1e158-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e158-d1e109": {
+    "summary": "Printed title of the chapter: listing fourteen books of the Bible that some doubt to be canonical or exclude from the canon.",
+    "claims": [],
+    "concepts": [
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e158"
+      ]
+    }
+  },
+  "Z4Yt34-d1e158-d1e118": {
+    "summary": "Opens the second controversy. Seven Old Testament books (Baruch, Tobit, Judith, Wisdom, Ecclesiasticus and two of Maccabees) and seven of the New (Hebrews, James, 2 Peter, 2 and 3 John, Jude and Revelation) have been doubted by serious theologians, ancient and recent. Cano divides the question into four: who has the authority to define a book as canonical; proof that the disputed books are sacred; the arguments that misled learned and pious people; and the reply to them.",
+    "claims": [
+      "Fourteen books of the Bible have been disputed among Catholics.",
+      "The first question is who has authority to define which books are canonical."
+    ],
+    "concepts": [
+      "canon",
+      "libri canonici",
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e158-d1e109",
+        "Z4Yt34-d1e113-d1e120"
+      ]
+    }
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:04:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e191.xml"
+  },
+  "Z4Yt34-d1e191": {
+    "summary": "Book 2, chapter 8 answers the Protestant arguments and in doing so gives Cano's account of the resolution of faith. The Spirit within teaches each believer what he needs for salvation, but does not settle the common questions of the Church. Human proposal and persuasion are needed for faith but are not its sufficient cause, which is God's special help. Nor is the Church's authority the formal ground of faith, or infused faith founded on an acquired belief that the Church is truthful. The object's formal ground is the divine truth revealing, and that God has revealed is believed immediately under his inner motion, so that faith is finally resolved into God. The Church is a condition without which we would not believe, and its own infallibility is one of the truths believed.",
+    "claims": [
+      "Faith is finally resolved into God, who reveals and inwardly moves to assent, and not into the Church.",
+      "Infused faith does not rest on acquired faith.",
+      "The Church's proposal is a necessary condition of faith.",
+      "That God has revealed is believed immediately."
+    ],
+    "concepts": [
+      "resolutio fidei",
+      "ratio formalis fidei",
+      "lumen fidei",
+      "fides infusa",
+      "fides acquisita",
+      "auctoritas ecclesiae",
+      "incitamenta fidei",
+      "conditio sine qua non"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e191-d1e109",
+        "Z4Yt34-d1e191-d1e116",
+        "Z4Yt34-d1e191-d1e155",
+        "Z4Yt34-d1e191-d1e290",
+        "Z4Yt34-d1e191-d1e421",
+        "Z4Yt34-d1e191-d1e505",
+        "Z4Yt34-d1e191-d1e513",
+        "Z4Yt34-d1e191-d1e649",
+        "Z4Yt34-d1e191-d1e699",
+        "Z4Yt34-d1e191-d1e700",
+        "Z4Yt34-d1e191-d1e726",
+        "Z4Yt34-d1e191-d1e739",
+        "Z4Yt34-d1e191-d1e761",
+        "Z4Yt34-d1e191-d1e781",
+        "Z4Yt34-d1e191-d1e928",
+        "Z4Yt34-d1e191-d1e1204"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e109": {
+    "summary": "Printed title of the chapter: where the arguments of chapter 6 are refuted.",
+    "claims": [],
+    "concepts": [
+      "approbatio ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e116": {
+    "summary": "Answers the first argument. Christ himself has no need of human testimony, but he accepts it for our sake, as he accepted that of John the Baptist and sent the apostles as witnesses.",
+    "claims": [
+      "Christ accepts human testimony for our benefit and not from need."
+    ],
+    "concepts": [
+      "testimonium hominum",
+      "testimonium Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e155": {
+    "summary": "Answers the second argument, from the anointing. John was writing to the instructed, and others also need outward teaching. The anointing teaches each person what is necessary to him, but not matters that concern the Church as a whole, such as the canon. And what was granted to some in the early Church should not be claimed for everyone always; otherwise there would be no need for preaching or books. Paul was sent to Ananias and Cornelius to Peter.",
+    "claims": [
+      "The inner anointing teaches each believer what is necessary for his own salvation and not what concerns the Church in common.",
+      "Inner teaching does not make outward teachers unnecessary."
+    ],
+    "concepts": [
+      "unctio",
+      "testimonium internum",
+      "doctrina externa",
+      "fides explicita",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e194"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e290": {
+    "summary": "Answers the third argument, from Christ's sheep. A good disposition enables a person to tell the doctrine needed for his salvation from error, as healthy taste tells flavours apart, but it does not settle questions that belong to the Church. Christ's meaning, moreover, is that good hearers will accept the teaching when a fitting teacher proposes it with sound authority. He was speaking of himself, whose teaching was confirmed by miracles, so that no one could refuse it without sin.",
+    "claims": [
+      "A good will lets a person recognize saving doctrine but not decide the Church's common questions.",
+      "Believers recognize true doctrine when it is suitably proposed by a teacher."
+    ],
+    "concepts": [
+      "dispositio voluntatis",
+      "discretio",
+      "propositio fidei",
+      "miracula"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e210",
+        "Z4Yt34-d1e191-d1e155"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e421": {
+    "summary": "Announces some preliminary points about belief, which will answer the fourth argument and the others that follow.",
+    "claims": [],
+    "concepts": [
+      "resolutio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e213"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e505": {
+    "summary": "First point: in the ordinary course some outward and human inducements are needed to lead us to faith. The truths must be proposed by a human teacher, as principles are to a pupil, and also supported by some persuasion, as a teacher of geometry explains and recommends its principles. The miracles and testimonies of the New Testament served this purpose.",
+    "claims": [
+      "By the ordinary law, faith requires that its truths be proposed by human beings.",
+      "Outward persuasion and signs are also needed to lead to faith."
+    ],
+    "concepts": [
+      "incitamenta fidei",
+      "propositio fidei",
+      "miracula",
+      "persuasio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e421"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e513": {
+    "summary": "Second point: these inducements are not sufficient causes of the belief we are bound to have. An inner efficient cause is needed as well, the special help of God moving us to believe, a divine light and inner eyes. Many saw Christ's miracles and did not believe, and Peter's confession is ascribed to revelation from the Father and not to what he had seen and heard.",
+    "claims": [
+      "Outward inducements are not sufficient to produce faith.",
+      "Faith requires God's special help as its inner efficient cause."
+    ],
+    "concepts": [
+      "auxilium speciale",
+      "lumen fidei",
+      "causa efficiens",
+      "incitamenta fidei",
+      "gratia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e505"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e649": {
+    "summary": "Third point: the Church's authority is not the formal ground of faith, and faith is not finally resolved into the Church's testimony. Cano rejects those who reduce faith to the belief that the Church is truthful, a belief they say is held first by acquired faith. In that case the first formal ground of infused faith would be a created and not the uncreated truth; and since a conclusion is no more certain than its principles, we could be no more certain that God is triune than of a truth held on human inducements.",
+    "claims": [
+      "The Church's authority is not the formal ground of faith.",
+      "Infused faith cannot rest on acquired faith, since a conclusion is no more certain than its principle."
+    ],
+    "concepts": [
+      "ratio formalis fidei",
+      "resolutio fidei",
+      "fides acquisita",
+      "fides infusa",
+      "veritas increata",
+      "certitudo fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e505",
+        "Z4Yt34-d1e191-d1e513",
+        "Z4Yt34-d1e169-d1e346"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e699": {
+    "summary": "Adds that acquired faith in any human being always leaves some fear that he may be deceived or deceive, so faith that depended on it could not be firm.",
+    "claims": [
+      "Acquired faith always leaves a fear of error and cannot ground Catholic faith."
+    ],
+    "concepts": [
+      "fides acquisita",
+      "formido",
+      "certitudo fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e649"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e700": {
+    "summary": "Adds that my faith would not be shaken if all who taught me, or even angels, were to assert the contrary, as Paul says to the Galatians. So it does not rest on human causes, and the authority of Scripture must be sought higher than human reason or authority.",
+    "claims": [
+      "Faith would remain firm even if those who taught it denied it."
+    ],
+    "concepts": [
+      "certitudo fidei",
+      "incitamenta fidei",
+      "auctoritas divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e649"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e726": {
+    "summary": "Argues from the apostles and prophets, who resolved their faith into God's authority. Our faith is the same as theirs, with the same object and formal ground, and so it is not resolved into the Church either.",
+    "claims": [
+      "Our faith has the same formal ground as that of the prophets and apostles."
+    ],
+    "concepts": [
+      "unitas fidei",
+      "ratio formalis fidei",
+      "apostoli",
+      "prophetae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e649"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e739": {
+    "summary": "Confirms this by a rule about habits: what is accidental to an object does not change its formal character, and it is accidental to the articles that they are proposed by these or those people. Otherwise faith would not be a theological virtue.",
+    "claims": [
+      "Who proposes the articles is accidental to the formal object of faith.",
+      "If faith rested on the Church's truthfulness it would not be a theological virtue."
+    ],
+    "concepts": [
+      "obiectum formale",
+      "propositio fidei",
+      "virtus theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e726"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e761": {
+    "summary": "Confirms the third point from Scripture: the people believed God and Moses, in that order, and the Thessalonians received Paul's preaching not as a human word but as the word of God.",
+    "claims": [
+      "Those who believe a human preacher believe the word as God's."
+    ],
+    "concepts": [
+      "verbum Dei",
+      "ratio formalis fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e649"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e781": {
+    "summary": "Draws the conclusion of the three points: the final resolution of faith is into the inner efficient cause, God moving us to believe. I believe that God is triune, and that the Church cannot err, because God has revealed it, and that God has revealed it I believe immediately, moved by a special instinct. On the side of the object the formal ground is the divine truth revealing, but this does not move without the inner cause. The habit of faith stands to theology as the habit of understanding does to the human sciences. A teacher's explanations are only conditions for grasping the principles of geometry, while the formal ground of assent is the natural light; in the same way miracles, persuasion and proposal are conditions, and the ground of assent is the light of faith.",
+    "claims": [
+      "Faith is finally resolved into God, who moves us inwardly to believe.",
+      "That God has revealed something is believed immediately by a special divine instinct.",
+      "On the side of the object the formal ground of faith is the divine truth revealing.",
+      "Persuasion, miracles and proposal are conditions of faith and not its ground.",
+      "Faith stands to theology as the understanding of principles stands to the other sciences."
+    ],
+    "concepts": [
+      "resolutio fidei",
+      "ratio formalis fidei",
+      "lumen fidei",
+      "veritas revelans",
+      "instinctus specialis",
+      "habitus principiorum",
+      "conditio sine qua non",
+      "principia theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e505",
+        "Z4Yt34-d1e191-d1e513",
+        "Z4Yt34-d1e191-d1e649"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e928": {
+    "summary": "Applies this to the last arguments. To someone who rejects a book we prove it by the Church's authority, but this is an argument from what is better known to us and not the formal ground of belief, as one shows from an eclipse that the earth lies between sun and moon, though the position causes the eclipse. Scripture and Church are connected, and each can be proved from the other to one who accepts it. But a believer cannot appeal to the Church for why he holds that what he believes is revealed, since the Church's inability to err is itself one of the things revealed; and he does not hold it on human conjectures, as Muslims and Jews hold to their teachers, but by the light infused by the Spirit. The Church's proposal is a cause without which we would not believe, not what moves us to believe. Augustine's saying describes the way by which unbelievers and beginners come to the sacred books, not the foundation of faith in them.",
+    "claims": [
+      "The Church's authority proves Scripture as something better known to us and not as the formal ground of belief.",
+      "That the Church cannot err is itself a revealed truth, held by the infused light.",
+      "The Church's proposal is a necessary condition of faith and not its motive.",
+      "Augustine's saying about the Gospel concerns the way to faith and not its foundation."
+    ],
+    "concepts": [
+      "resolutio fidei",
+      "auctoritas ecclesiae",
+      "conditio sine qua non",
+      "demonstratio quia",
+      "lumen infusum",
+      "fides acquisita",
+      "circulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e191-d1e649",
+        "Z4Yt34-d1e191-d1e781",
+        "Z4Yt34-d1e169-d1e346",
+        "Z4Yt34-d1e169-d1e366",
+        "Z4Yt34-d1e180-d1e300"
+      ]
+    }
+  },
+  "Z4Yt34-d1e191-d1e1204": {
+    "summary": "Answers the remaining texts and the first argument from reason. The test of prophets in Deuteronomy does not exclude the judgment of priests. The spiritual person who judges all things is one with an apostolic gift, and even he does not know everything, as the ignorance of Elisha, Job and the apostles shows; he judges all that is needed for salvation. When the Church is said to judge Scripture, 'judge' does not mean that it is superior to it, but that it distinguishes the divine from the human and the true from the false, a power it has from Christ.",
+    "claims": [
+      "The spiritual person judges what is needed for salvation and not everything without exception.",
+      "The Church judges Scripture by discerning what is divine and not as its superior."
+    ],
+    "concepts": [
+      "homo spiritualis",
+      "iudicium ecclesiae",
+      "discretio",
+      "prophetia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e169-d1e264",
+        "Z4Yt34-d1e169-d1e287",
+        "Z4Yt34-d1e169-d1e263",
+        "Z4Yt34-d1e169-d1e293"
+      ]
+    }
+  }
+}

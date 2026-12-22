@@ -1,0 +1,96 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e135.xml"
+  },
+  "Z4Yt34-d1e135": {
+    "summary": "Book 2, chapter 3 proves that God can neither lie nor deceive, whether by himself or through others, by his ordained power or his absolute power. The decisive argument is that the certainty of faith would otherwise vanish, because any assurance that God does not deceive would itself rest on a revelation that might deceive. Cano adds that falsehood is contrary to the first truth, and that this can be known by nature.",
+    "claims": [
+      "God cannot deceive by himself or through another, even by absolute power.",
+      "If he could, no revelation would be certain, not even the one that says he does not."
+    ],
+    "concepts": [
+      "prima veritas",
+      "veracitas Dei",
+      "potentia absoluta",
+      "potentia ordinata",
+      "certitudo scripturae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e135-d1e109",
+        "Z4Yt34-d1e135-d1e116",
+        "Z4Yt34-d1e135-d1e227"
+      ]
+    }
+  },
+  "Z4Yt34-d1e135-d1e109": {
+    "summary": "Printed title of the chapter: which shows that God can never deceive, either by himself or through another.",
+    "claims": [],
+    "concepts": [
+      "veracitas Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e135"
+      ]
+    }
+  },
+  "Z4Yt34-d1e135-d1e116": {
+    "summary": "Lays down definitions and proves two conclusions. God's absolute power extends to whatever involves no contradiction, his ordained power to what agrees with the order he has set. To lie is to assert what is false with the intention of deceiving, and only one who asserts a falsehood deceives in the proper sense. The first conclusion is that it is heretical to say that God can lie by his ordained power. The second is that whoever holds that he can do so through a minister errs shamefully in faith, though it is for the Church to call it heresy: whoever commands an evil is its cause, and God speaks as himself through his ministers.",
+    "claims": [
+      "It is heretical to say that God can lie by his ordained power.",
+      "It is an error in faith to say that God can deceive through a minister by his ordained power.",
+      "Only one who asserts a falsehood deceives in the proper sense."
+    ],
+    "concepts": [
+      "potentia absoluta",
+      "potentia ordinata",
+      "mendacium",
+      "veracitas Dei",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e135-d1e109",
+        "Z4Yt34-d1e124-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e135-d1e227": {
+    "summary": "Presses the second conclusion and adds a third. As God speaks in Scripture almost always through men and angels, the opinion would destroy the certainty of Scripture and of every promise, and Cano does not doubt that the Church would condemn it if consulted. The third conclusion is that God cannot lie even by his absolute power, either by himself or through another. To make falsehood is as contrary to the first truth as to do evil is to the first goodness. If he could lie by absolute power, we could not be sure that he had not done so in the very revelation that tells us he does not, and Scripture would lose its certainty. The philosophers too know by nature that God is wholly truthful.",
+    "claims": [
+      "If God could deceive through his ministers, the certainty of Scripture would be destroyed.",
+      "God cannot lie or deceive even by absolute power, either by himself or through another.",
+      "Falsehood is as opposed to the first truth as evil is to the first goodness.",
+      "Natural reason also knows that God cannot lie."
+    ],
+    "concepts": [
+      "prima veritas",
+      "potentia absoluta",
+      "certitudo scripturae",
+      "veracitas Dei",
+      "revelatio",
+      "mendacium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e135-d1e116"
+      ]
+    }
+  }
+}

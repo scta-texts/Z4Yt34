@@ -1,0 +1,204 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:06:35Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e236.xml"
+  },
+  "Z4Yt34-d1e236": {
+    "summary": "Book 2, chapter 12 sets out the case for returning to the Hebrew and Greek: Jerome's and Augustine's praise of the sources, the revision ordered by Damasus, the errors charged against the Latin, the usefulness of languages and the ordinary rule of consulting an original. Cano notes that many find these arguments sound, and describes how they have led to the demand that the Latin be corrected throughout.",
+    "claims": [
+      "Many hold that Scripture must be understood and corrected from the Hebrew and Greek."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "fontes",
+      "peritia linguarum",
+      "error interpretis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e236-d1e109",
+        "Z4Yt34-d1e236-d1e120",
+        "Z4Yt34-d1e236-d1e144",
+        "Z4Yt34-d1e236-d1e194",
+        "Z4Yt34-d1e236-d1e211",
+        "Z4Yt34-d1e236-d1e437",
+        "Z4Yt34-d1e236-d1e498",
+        "Z4Yt34-d1e236-d1e520",
+        "Z4Yt34-d1e236-d1e531",
+        "Z4Yt34-d1e236-d1e564"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e109": {
+    "summary": "Printed title of the chapter: setting out the arguments of those who hold that one must go back to the Hebrew and Greek sources in order to understand Scripture.",
+    "claims": [],
+    "concepts": [
+      "editio vulgata",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e120": {
+    "summary": "States the third controversy: whether Scripture is to be understood by going back to the Hebrew and Greek, or whether the Latin version has such authority that it neither depends on the original nor needs correction by it.",
+    "claims": [],
+    "concepts": [
+      "editio vulgata",
+      "veritas Hebraica",
+      "veritas Graeca"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e113-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e144": {
+    "summary": "First argument for going back to the sources: Jerome says repeatedly that water is purer at the spring than in the streams and that he takes refuge in the Hebrew truth, and Augustine agrees.",
+    "claims": [],
+    "concepts": [
+      "fontes",
+      "Hieronymus",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e194": {
+    "summary": "Second argument: Damasus had Jerome revise the New Testament from the Greek.",
+    "claims": [],
+    "concepts": [
+      "veritas Graeca",
+      "novum testamentum",
+      "Damasus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e211": {
+    "summary": "Third argument, from errors in the Latin. Jerome himself criticizes the old translator, and Valla, Lefèvre, Erasmus and others charge him with negligence and ignorance. Cano reports only the charges of falsehood, among them the marriage law at the end of Numbers, Micah on Bethlehem, Ecclesiastes 9, which Calvin says is wrongly translated, and Jonah's ivy. If the Latin had to be followed, one would have to accept Susanna, the end of Mark and the woman taken in adultery, all of which are doubted, and believe that everyone will die before rising. The translator, moreover, was a man of learning and not a prophet, and so could err.",
+    "claims": [
+      "Critics charge the Latin version with statements that are false or contrary to the original.",
+      "A translator works by human learning and not by prophetic inspiration, and so can err."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "error interpretis",
+      "interpres et propheta",
+      "critica textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e437": {
+    "summary": "Fourth argument: if one may not leave the Latin, the study of languages is useless. Jerome's skill is no answer, since it is better to see with one's own eyes, since the Seventy also erred, and since it is disputed whether this version is Jerome's at all.",
+    "claims": [],
+    "concepts": [
+      "peritia linguarum",
+      "Hieronymus",
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e498": {
+    "summary": "Fifth argument: the Council of Vienne ordered teachers of the three languages in the universities, which would have been pointless if they were not needed for Scripture.",
+    "claims": [],
+    "concepts": [
+      "concilium Viennense",
+      "peritia linguarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e520": {
+    "summary": "Sixth argument: when a human text is in doubt we turn to the original, and Scripture should not be denied the same.",
+    "claims": [],
+    "concepts": [
+      "archetypum",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e120"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e531": {
+    "summary": "Sums up where these arguments, which many find sound, have led. Lovers of novelty first held that Greek and Hebrew are necessary, then that to follow the Latin is not to expound Scripture but its translator, and finally that the Latin must be corrected throughout by the originals.",
+    "claims": [
+      "Some conclude that the Latin version should be corrected throughout by the Hebrew and Greek."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "correctio",
+      "peritia linguarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e144",
+        "Z4Yt34-d1e236-d1e211",
+        "Z4Yt34-d1e236-d1e437"
+      ]
+    }
+  },
+  "Z4Yt34-d1e236-d1e564": {
+    "summary": "Asks the reader to suspend this widespread belief while Cano argues against it. He protests that he seeks the truth and not a contest, in a matter that concerns the unity of the Church, and will settle it in four conclusions.",
+    "claims": [],
+    "concepts": [
+      "unitas ecclesiae",
+      "methodus disputandi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e531"
+      ]
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:57Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e342.xml"
+  },
+  "Z4Yt34-d1e342": {
+    "summary": "Book 3, chapter 3 lays four foundations for the authority of tradition: the Church and its faith are older than Scripture; not all Christian doctrine is explicit in Scripture; some of it, including the canon, is not there at all; and the apostles had good reasons to hand on part of their teaching by word of mouth. The strongest of these reasons is hermeneutical: disputes with heretics turn on the sense of Scripture, which only tradition can settle.",
+    "claims": [
+      "The Church and its faith precede Scripture.",
+      "Not every doctrine of faith is contained in Scripture.",
+      "The sense of Scripture is known with certainty only through the Church's tradition."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "ecclesia antiquior scriptura",
+      "sensus scripturae",
+      "canon",
+      "viva vox"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e342-d1e109",
+        "Z4Yt34-d1e342-d1e118",
+        "Z4Yt34-d1e342-d1e123",
+        "Z4Yt34-d1e342-d1e249",
+        "Z4Yt34-d1e342-d1e287",
+        "Z4Yt34-d1e342-d1e352",
+        "Z4Yt34-d1e342-d1e553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e109": {
+    "summary": "Printed title of the chapter: where four foundations are laid for establishing the traditions of Christ and the apostles.",
+    "claims": [],
+    "concepts": [
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e118": {
+    "summary": "Printed heading of the first foundation.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e123": {
+    "summary": "First foundation: the Church is older than Scripture, so that faith and religion can exist without Scripture. The patriarchs and Israel in Egypt kept the true faith by custom; Christ wrote nothing and commanded preaching, not writing; the apostles taught first by word. In the early Church, then, doctrine did not draw its authority from Scripture, but Scripture from tradition.",
+    "claims": [
+      "The Church is older than Scripture, and the faith can exist without it.",
+      "In the early Church Scripture had its authority from tradition and not the reverse."
+    ],
+    "concepts": [
+      "ecclesia antiquior scriptura",
+      "traditio",
+      "lex evangelica",
+      "praedicatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e249": {
+    "summary": "Second foundation: not everything in Christian doctrine is expressed in Scripture. Mary's perpetual virginity, infant baptism, the conversion of the bread and wine, and the procession of the Spirit from the Son are not explicit there, yet those who deny them are judged heretics. The Church has made explicit through the Spirit what Scripture contains obscurely.",
+    "claims": [
+      "Some doctrines of faith are contained only obscurely in Scripture and are made explicit by the Church."
+    ],
+    "concepts": [
+      "explicatio fidei",
+      "doctrina implicita",
+      "traditio",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e287": {
+    "summary": "Third foundation: many things belong to Christian faith and doctrine that are in Scripture neither clearly nor obscurely, such as words used in consecrating the chalice, the invocation of the saints and the rule that confirmation and orders are not repeated. The canon itself is held firmly but cannot be held on the authority of Scripture.",
+    "claims": [
+      "Some doctrines of faith are not contained in Scripture at all.",
+      "The canon of Scripture cannot be known from Scripture."
+    ],
+    "concepts": [
+      "traditio",
+      "canon",
+      "sacramenta",
+      "sufficientia scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e249"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e352": {
+    "summary": "Fourth foundation: the apostles had weighty reasons for handing on some things in writing and others by word of mouth. Cano begins with parallels. Philosophers, Druids and Egyptians kept their teaching unwritten, and Moses received a secret explanation of the law. The first reason is reverence, since what is open to all is despised.",
+    "claims": [
+      "The apostles deliberately handed on some things by word and not in writing.",
+      "Mysteries are guarded from contempt when they are not made common."
+    ],
+    "concepts": [
+      "traditio oralis",
+      "mysterium",
+      "disciplina arcani",
+      "reverentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e287"
+      ]
+    }
+  },
+  "Z4Yt34-d1e342-d1e553": {
+    "summary": "Completes the reasons for oral tradition. It protects the mysteries from ridicule and contempt; the living voice has greater force and suits a law written in hearts; and it is more effective than Scripture against heretics, who all quote Scripture, so that its true sense can be known only by the Church's tradition. It also preserves the order of teachers and taught and the Church's authority as the touchstone of doctrine. Cano then proves the fact itself from the Fathers and from Scripture, especially Paul's command to keep the traditions received by word or letter, and from apostles who founded churches without writing anything.",
+    "claims": [
+      "Tradition has more force against heretics than Scripture, because the dispute is about the sense of Scripture.",
+      "The true sense of Scripture can be known with certainty only by the tradition of the Church.",
+      "The apostles handed on the doctrine of faith partly in writing and partly by word."
+    ],
+    "concepts": [
+      "traditio",
+      "sensus scripturae",
+      "viva vox",
+      "haeretici",
+      "columna veritatis",
+      "depositum fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e342-d1e352"
+      ]
+    }
+  }
+}

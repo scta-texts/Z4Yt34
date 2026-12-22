@@ -1,0 +1,97 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:04Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e320.xml"
+  },
+  "Z4Yt34-d1e320": {
+    "summary": "Book 3, chapter 1 reports the case against apostolic tradition as a place of theological argument. The main point concerns knowledge: even if Christ and the apostles said more than was written, no one can now know what. It is supported by the unreliability of oral report, texts for the sufficiency of Scripture, examples of false traditions in Papias and Irenaeus, Constantine's words at Nicaea, and the suspicion attached to secret teaching.",
+    "claims": [
+      "Opponents of tradition hold that no doctrine can be proved by it."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "sufficientia scripturae",
+      "sola scriptura",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e320-d1e109",
+        "Z4Yt34-d1e320-d1e125",
+        "Z4Yt34-d1e320-d1e132",
+        "Z4Yt34-d1e320-d1e414"
+      ]
+    }
+  },
+  "Z4Yt34-d1e320-d1e109": {
+    "summary": "Printed title of the third book: on the apostolic traditions, which were put in the second place.",
+    "claims": [],
+    "concepts": [
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e320-d1e125": {
+    "summary": "Printed title of the chapter: reporting the arguments of those who have attacked the apostolic traditions.",
+    "claims": [],
+    "concepts": [
+      "traditiones apostolicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320"
+      ]
+    }
+  },
+  "Z4Yt34-d1e320-d1e132": {
+    "summary": "Turns to the second place, the traditions of the apostles, and sets out the case of the Lutherans, whose error Cano traces back through Wyclif to the Arians and others. They do not deny the authority of Christ's unwritten words, but hold that no one can now prove which words were his. Oral tradition is unreliable; Christ had written down whatever he wished to be certain; Augustine and Paul teach that Scripture is sufficient; Papias and Irenaeus were misled by supposed traditions; Theophilus and Jerome reject what lacks scriptural authority; and Constantine told the bishops at Nicaea to settle questions from Scripture, without objection.",
+    "claims": [
+      "The opponents hold that nothing can now be proved to come from Christ or the apostles except what is written.",
+      "The opponents hold that Scripture contains everything necessary for salvation."
+    ],
+    "concepts": [
+      "traditiones apostolicae",
+      "sufficientia scripturae",
+      "Lutherani",
+      "traditio oralis",
+      "sola scriptura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e320-d1e414": {
+    "summary": "Adds further objections: secret traditions are a mark of heretics, whereas Christ taught openly; and pagans, Jews and Muslims also defend their sects by ancestral tradition.",
+    "claims": [
+      "The opponents object that secret traditions are foreign to Christ's public teaching."
+    ],
+    "concepts": [
+      "traditio occulta",
+      "traditiones apostolicae",
+      "consuetudo maiorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e320-d1e132"
+      ]
+    }
+  }
+}

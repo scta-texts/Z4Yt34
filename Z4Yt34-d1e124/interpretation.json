@@ -1,0 +1,85 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e124.xml"
+  },
+  "Z4Yt34-d1e124": {
+    "summary": "Book 2, chapter 2 assembles the arguments for the opinion of some recent theologians that God can deceive through others. They come from scriptural episodes of deceit, from texts that ascribe blindness and error to God, and from reasoning about punishment, divine causality and the nature of lying.",
+    "claims": [
+      "Some recent theologians hold that God can deceive through his ministers."
+    ],
+    "concepts": [
+      "deceptio divina",
+      "veracitas Dei",
+      "mendacium",
+      "induratio"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e124-d1e109",
+        "Z4Yt34-d1e124-d1e116",
+        "Z4Yt34-d1e124-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e124-d1e109": {
+    "summary": "Printed title of the chapter: where the arguments are reported of those who hold that God can sometimes deceive.",
+    "claims": [],
+    "concepts": [
+      "deceptio divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e124"
+      ]
+    }
+  },
+  "Z4Yt34-d1e124-d1e116": {
+    "summary": "Opening words of the first controversy, which is the easiest but the basis of the others. The sentence continues in the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "veracitas Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e124-d1e123"
+      ]
+    }
+  },
+  "Z4Yt34-d1e124-d1e123": {
+    "summary": "Reports the opinion of a few recent theologians that God, though he cannot deceive by himself, can do so through men or angels, and builds the case for it. Cases are cited from Scripture: Abraham's words to his servants, Jacob's claim to be Esau, Isaiah's warning to Hezekiah, the lying spirit sent to Ahab, and the spoiling of the Egyptians. Harder texts say that God deceives a prophet, hardens or blinds, and sends the working of error. Three arguments follow: error is a punishment, and God is the author of punishments; every motion, and so that of the person who errs, has God as its cause; and lying is not evil by its nature. Cano supplies these arguments himself, and keeps silent about those the authors actually use so as not to bring the schools into discredit. He calls the view impious in advance.",
+    "claims": [
+      "Some recent theologians hold that God can deceive through human or angelic ministers.",
+      "The strongest texts for this view are those that ascribe deception, hardening and error to God."
+    ],
+    "concepts": [
+      "deceptio divina",
+      "veracitas Dei",
+      "mendacium",
+      "induratio",
+      "poena peccati",
+      "concursus divinus",
+      "theologi iuniores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e124-d1e109",
+        "Z4Yt34-d1e124-d1e116"
+      ]
+    }
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:05:55Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e225.xml"
+  },
+  "Z4Yt34-d1e225": {
+    "summary": "Book 2, chapter 11 answers the arguments against the disputed books. Cano's leading principle is historical: books were received by the Church gradually, and what the Fathers could once doubt can no longer be doubted once it is defined, so that omission from an early list is not rejection. Jerome is not the rule of the canon. Against Cajetan, 'canonical' has one sense, sacred and divine, and a distinction between a canon for faith and one for conduct would leave no book secure. Human authorship is as such not a matter of faith, though it may be rash or erroneous to deny it, and a council can follow an opinion about it without erring about the canon. The difficulties of Maccabees, Hebrews and the Catholic letters are solved by chronology, philology and the senses of Scripture.",
+    "claims": [
+      "The canon was received gradually, and earlier doubts do not count against a later definition.",
+      "'Canonical' means sacred and divine without distinction.",
+      "A book can be certainly canonical while its human author is uncertain.",
+      "Popes and councils cannot err about the canon even if they follow opinion on authorship."
+    ],
+    "concepts": [
+      "canon",
+      "receptio",
+      "definitio",
+      "auctor sacer",
+      "canon fidei",
+      "canon morum",
+      "Caietanus",
+      "Erasmus",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e225-d1e109",
+        "Z4Yt34-d1e225-d1e116",
+        "Z4Yt34-d1e225-d1e147",
+        "Z4Yt34-d1e225-d1e232",
+        "Z4Yt34-d1e225-d1e292",
+        "Z4Yt34-d1e225-d1e383",
+        "Z4Yt34-d1e225-d1e401",
+        "Z4Yt34-d1e225-d1e549",
+        "Z4Yt34-d1e225-d1e597",
+        "Z4Yt34-d1e225-d1e699",
+        "Z4Yt34-d1e225-d1e787",
+        "Z4Yt34-d1e225-d1e800",
+        "Z4Yt34-d1e225-d1e842",
+        "Z4Yt34-d1e225-d1e862",
+        "Z4Yt34-d1e225-d1e906",
+        "Z4Yt34-d1e225-d1e1002",
+        "Z4Yt34-d1e225-d1e1021",
+        "Z4Yt34-d1e225-d1e1030",
+        "Z4Yt34-d1e225-d1e1137",
+        "Z4Yt34-d1e225-d1e1189",
+        "Z4Yt34-d1e225-d1e1226",
+        "Z4Yt34-d1e225-d1e1255",
+        "Z4Yt34-d1e225-d1e1298",
+        "Z4Yt34-d1e225-d1e1383",
+        "Z4Yt34-d1e225-d1e1396",
+        "Z4Yt34-d1e225-d1e1448",
+        "Z4Yt34-d1e225-d1e1459",
+        "Z4Yt34-d1e225-d1e1550",
+        "Z4Yt34-d1e225-d1e1582",
+        "Z4Yt34-d1e225-d1e1654",
+        "Z4Yt34-d1e225-d1e1663",
+        "Z4Yt34-d1e225-d1e1698",
+        "Z4Yt34-d1e225-d1e1714",
+        "Z4Yt34-d1e225-d1e1756",
+        "Z4Yt34-d1e225-d1e1783",
+        "Z4Yt34-d1e225-d1e1861",
+        "Z4Yt34-d1e225-d1e1887",
+        "Z4Yt34-d1e225-d1e1942",
+        "Z4Yt34-d1e225-d1e1975",
+        "Z4Yt34-d1e225-d1e2014",
+        "Z4Yt34-d1e225-d1e2052",
+        "Z4Yt34-d1e225-d1e2124",
+        "Z4Yt34-d1e225-d1e2163",
+        "Z4Yt34-d1e225-d1e2205",
+        "Z4Yt34-d1e225-d1e2223",
+        "Z4Yt34-d1e225-d1e2334",
+        "Z4Yt34-d1e225-d1e2424"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e109": {
+    "summary": "Printed title of the chapter: where the arguments just set out are refuted.",
+    "claims": [],
+    "concepts": [
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e116": {
+    "summary": "Explains why the opposing arguments were given in full. To pass over them would let the inexperienced think them stronger than they are.",
+    "claims": [],
+    "concepts": [
+      "methodus disputandi",
+      "haeretici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e147": {
+    "summary": "Answers the first argument. The books of the canon were not all received at once, but a truer answer is that the ancients counted Baruch as part of Jeremiah. Many Fathers and popes cite it under Jeremiah's name.",
+    "claims": [
+      "The ancient lists do not name Baruch because they counted it as part of Jeremiah."
+    ],
+    "concepts": [
+      "Baruch",
+      "canon",
+      "consensus patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e166"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e232": {
+    "summary": "Answers the confirmation and the second argument. What is certain now was not so certain in Jerome's day, as books gradually gained authority. Nor is Jerome the Church's rule for the canon, as Cajetan wrongly and harmfully thought: he followed Josephus and the Jews, while Augustine followed the Christians. Gelasius approved Jerome's judgment about certain authors, not about the canon.",
+    "claims": [
+      "Books that were once doubtful can come to be received with certainty by the Church.",
+      "Jerome is not the Church's rule for the canon, against Cajetan."
+    ],
+    "concepts": [
+      "canon",
+      "Hieronymus",
+      "Caietanus",
+      "receptio",
+      "columna veritatis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e188",
+        "Z4Yt34-d1e214-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e292": {
+    "summary": "Answers the patristic authorities. The commentary on the Creed is by Rufinus and not Cyprian, and he was mistaken about the tradition, since many Fathers and councils cite these books as divine. Those who doubted did so before the matter was defined. Aquinas was only quoting Augustine, whose real view is clear.",
+    "claims": [
+      "Those who doubted these books are excused because the matter had not yet been defined."
+    ],
+    "concepts": [
+      "patres",
+      "libri deuterocanonici",
+      "definitio",
+      "consensus patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e231"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e383": {
+    "summary": "Answers the argument from Laodicea: the council does not deny that the books are canonical, but leaves them out because the matter was not yet clear.",
+    "claims": [
+      "The omission of a book from a list is not a denial that it is canonical."
+    ],
+    "concepts": [
+      "concilium Laodicenum",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e277"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e401": {
+    "summary": "Answers the remaining confirmations and the third argument. The Canons of the Apostles themselves include Maccabees, may not record all that the apostles handed on, and may have been added to. The Synagogue did not reject the books but only did not receive them; that it could not err is, moreover, less certain than of the Church. As for the learned Catholics who dissented, the question had been less clear and the councils less read, so they erred from ignorance and not from rashness. To receive false books as sacred would harm the Church more than to doubt true ones, so that if these books were not canonical, popes and councils would have misled us disastrously.",
+    "claims": [
+      "Not to receive a book is different from rejecting it.",
+      "Catholic theologians who denied these books erred through ignorance of the definitions.",
+      "It is more harmful to receive a false book as sacred than to doubt a true one."
+    ],
+    "concepts": [
+      "canones apostolorum",
+      "synagoga",
+      "ignorantia",
+      "definitio",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e288",
+        "Z4Yt34-d1e214-d1e306",
+        "Z4Yt34-d1e214-d1e332"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e549": {
+    "summary": "Answers the fourth argument: Gelasius may have counted both books of Maccabees as one, or have had doubts about the second. What Gregory and Eusebius were once free to doubt may no longer be doubted.",
+    "claims": [
+      "What could once be doubted about the canon cannot be doubted after the Church has settled it."
+    ],
+    "concepts": [
+      "libri Machabaeorum",
+      "canon",
+      "definitio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e383"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e597": {
+    "summary": "Answers the first reason, on chronology. Cano finds it unlikely that Josephus corrupted the text with the whole Church asleep, as Annius suggests, and prefers Eusebius: the book counts the Greek kingdom from Seleucus and the Greeks from Alexander, so that the difference of sixteen years is one of words.",
+    "claims": [
+      "The dates of Maccabees differ from the Greek annals because they count from a different beginning."
+    ],
+    "concepts": [
+      "chronologia",
+      "libri Machabaeorum",
+      "corruptio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e414"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e699": {
+    "summary": "Answers the charge that the author misread Daniel, criticizing Cajetan while also mocking Catharinus's attack on him. The author wrote under the Spirit's inspiration; using a prophet's words is not the same as interpreting them; and one text can refer to Antiochus, to Nebuchadnezzar and to Antichrist. The answer to the second reason begins: the Spirit may assist a writer who speaks modestly in a human way, as Paul does.",
+    "claims": [
+      "Using the words of Scripture is not the same as interpreting them.",
+      "One passage of Scripture can refer to several things.",
+      "Inspiration is compatible with an author's human and modest way of speaking."
+    ],
+    "concepts": [
+      "prophetia Danielis",
+      "sensus scripturae",
+      "inspiratio",
+      "Caietanus",
+      "Catharinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e414",
+        "Z4Yt34-d1e214-d1e436"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e787": {
+    "summary": "Second answer to the second reason: the author asks pardon for his style and not for any falsehood in the history.",
+    "claims": [
+      "The author's apology concerns expression and not truth."
+    ],
+    "concepts": [
+      "inspiratio",
+      "interpres",
+      "elocutio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e699"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e800": {
+    "summary": "Answers the third reason: the two letters need not be the ones referred to, or else the date belongs to the end of the first letter and not to the beginning of the second, through a copyist's mistake in punctuation.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "mendum librariorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e449"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e842": {
+    "summary": "First answer to the fourth reason: the letter may not be the one mentioned, since the compiler may have put together whatever letters he found, without order.",
+    "claims": [],
+    "concepts": [
+      "libri Machabaeorum",
+      "compilator"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e465"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e862": {
+    "summary": "Second answer to the fourth reason: if it is the same letter, its date follows the Greek reckoning, and on that reckoning Judas died in the year in which he wrote it.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "libri Machabaeorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e842",
+        "Z4Yt34-d1e225-d1e597"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e906": {
+    "summary": "Answers the fifth reason. After reviewing several ways of reconciling the accounts, Cano prefers the simplest, supported by the historians: two different kings named Antiochus are meant.",
+    "claims": [
+      "The two accounts of the death of Antiochus concern two different kings."
+    ],
+    "concepts": [
+      "libri Machabaeorum",
+      "historia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e481"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1002": {
+    "summary": "Answers the sixth reason: the miracle of the ark either took place when the Jews returned or may still take place at their conversion before the last judgment.",
+    "claims": [],
+    "concepts": [
+      "arca testamenti",
+      "miraculum",
+      "conversio Iudaeorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e491"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1021": {
+    "summary": "Adds that God's promise should not be weakened by our conjectures, since God is truthful.",
+    "claims": [],
+    "concepts": [
+      "veracitas Dei",
+      "promissio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1002"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1030": {
+    "summary": "Answers the last reason, on Jacob's prophecy. After listing other solutions, Cano holds that the people gave the Maccabees the leadership as a trust, until the one expected from Judah should come, and so the sceptre was not taken from that tribe. He also dismisses Cajetan's argument from Matthew 24 again.",
+    "claims": [
+      "The Maccabees held power as a trust and did not take the sceptre from Judah."
+    ],
+    "concepts": [
+      "prophetia Iacob",
+      "sceptrum",
+      "ducatus Machabaeorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e507"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1137": {
+    "summary": "Answers the fifth argument, on the books of Solomon. Many Fathers and popes, and not only Carthage and Innocent, ascribe Wisdom to Solomon.",
+    "claims": [],
+    "concepts": [
+      "liber Sapientiae",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e546"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1189": {
+    "summary": "Lists the authorities who ascribe Ecclesiasticus to Solomon.",
+    "claims": [],
+    "concepts": [
+      "Ecclesiasticus",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1137"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1226": {
+    "summary": "Second answer: who wrote a book matters little to faith, so long as the Holy Spirit is believed to be its author. The council and the pope could therefore follow the common opinion about authorship, which is not a matter of faith, without being able to err in listing the canon, which is.",
+    "claims": [
+      "The human author of a sacred book is not in itself a matter of faith.",
+      "Popes and councils can follow an opinion on what is not of faith and still be unable to err about the canon."
+    ],
+    "concepts": [
+      "auctor sacer",
+      "Spiritus sanctus auctor",
+      "obiectum infallibilitatis",
+      "definitio",
+      "opinio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1137"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1255": {
+    "summary": "Third and best answer: the sayings in the wisdom books come from Solomon but were collected by others, so that all these books can rightly be given his name.",
+    "claims": [
+      "The wisdom books contain Solomon's sayings, collected by others."
+    ],
+    "concepts": [
+      "libri Salomonis",
+      "compilator"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1226"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1298": {
+    "summary": "Answers the sixth argument, that of Cajetan, whom Cano is ashamed to see evade the proof by a newly invented distinction. No one before him used 'canonical' in any sense but sacred and divine; the councils themselves explain the word so, and they list all the books together without distinction. Once the distinction is admitted, no book could be shown to be sacred by councils and popes, for heretics could say the same of any. Cajetan spoiled his fame by following Erasmus in this.",
+    "claims": [
+      "'Canonical' means sacred and divine and is not to be divided into canonical for faith and canonical for conduct.",
+      "If Cajetan's distinction were admitted, no council could establish any book as sacred."
+    ],
+    "concepts": [
+      "liber canonicus",
+      "canon fidei",
+      "canon morum",
+      "Caietanus",
+      "Erasmus",
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e577"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1383": {
+    "summary": "Answers the confirmation: the Fathers do cite 3 and 4 Esdras, but not as inspired by God.",
+    "claims": [],
+    "concepts": [
+      "liber Esdrae",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e577"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1396": {
+    "summary": "Answers the seventh argument, on Hebrews. It is wrong to infer that the letter is not canonical if Paul did not write it: a book of uncertain author can certainly be canonical. To deny that it is canonical is heretical, and to doubt that Paul wrote it is rash. Origen's testimony is quoted.",
+    "claims": [
+      "A book can be certainly canonical although its human author is uncertain.",
+      "It is rash to doubt that Paul is the author of Hebrews."
+    ],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "auctor sacer",
+      "canon",
+      "censura theologica",
+      "temeritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1448": {
+    "summary": "Adds the testimony of Clement of Alexandria: Paul wrote it in Hebrew and Luke translated it.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "interpres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1396"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1459": {
+    "summary": "Adds Eusebius and a long list of Greek and Latin Fathers, popes and councils who ascribe Hebrews to Paul, and the reading of the Church over fifteen centuries. It ends by turning to the witness of Peter, in a sentence completed in the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "consensus patrum",
+      "usus ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1396",
+        "Z4Yt34-d1e225-d1e1550"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1550": {
+    "summary": "Argues from 2 Peter, which was written to the Hebrews and says that Paul also wrote to them.",
+    "claims": [
+      "Peter himself testifies that Paul wrote to the Hebrews."
+    ],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "epistola secunda Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1459"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1582": {
+    "summary": "Answers the appeal to Jerome. Even his doubt could not make our faith doubtful, but he did not in fact doubt: his letter to Dardanus receives both Hebrews and Revelation on the authority of ancient writers and not by the custom of his time.",
+    "claims": [
+      "The doubt of one Father cannot make the Church's faith uncertain.",
+      "Jerome receives Hebrews as canonical."
+    ],
+    "concepts": [
+      "Hieronymus",
+      "epistola ad Hebraeos",
+      "certitudo fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e619"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1654": {
+    "summary": "Refers the first reason, on repentance, to his lecture on penance.",
+    "claims": [],
+    "concepts": [
+      "poenitentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e648"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1663": {
+    "summary": "Begins the answer to the second reason, that the letter was not written in Hebrew. The explanations of names could have been marginal notes that a copyist put into the text, as Lyra observes in another case.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "glossa marginalis",
+      "mendum librariorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e671"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1698": {
+    "summary": "Second possible explanation: some words were Chaldean or Syriac and could be translated into Hebrew.",
+    "claims": [],
+    "concepts": [
+      "lingua Hebraica",
+      "interpretatio nominum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1663"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1714": {
+    "summary": "Shows that Cajetan's argument proves too much, since Genesis and Exodus also explain Hebrew names, and adds that compound names can be explained in the same language.",
+    "claims": [],
+    "concepts": [
+      "interpretatio nominum",
+      "lingua Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1663"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1756": {
+    "summary": "The best explanation: the translator, who had to keep some Hebrew words, added their meaning, as he was entitled to do.",
+    "claims": [],
+    "concepts": [
+      "interpres",
+      "interpretatio nominum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1663"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1783": {
+    "summary": "Answers the objection that such additions would not be Scripture. What a translator adds to preserve grammar or sense is not foreign to Scripture, and Jerome calls it Scripture. This holds especially of Hebrews, whose translator, Luke or Clement, probably worked under Paul's eyes. The use of the Septuagint is due to him as well.",
+    "claims": [
+      "What a translator adds for the sake of sense or grammar is not foreign to Scripture."
+    ],
+    "concepts": [
+      "interpres",
+      "sacra scriptura",
+      "septuaginta",
+      "versio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1756"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1861": {
+    "summary": "Answers the argument from the missing Hebrew text: it was probably lost through the Jews, like the Hebrew Matthew. A Jew had told Cano that both still exist.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "lingua Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e671"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1887": {
+    "summary": "Answers the third reason. God's promise about Solomon also refers to Christ literally, since one text can have several literal senses, as Aquinas and Augustine teach.",
+    "claims": [
+      "One passage of Scripture can have several literal senses."
+    ],
+    "concepts": [
+      "sensus litteralis",
+      "prophetia de Christo",
+      "Salomon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e671"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1942": {
+    "summary": "Second answer: Paul may argue from the allegorical sense as he does elsewhere. That sense does not give a certain proof, but no learned person denies that it can give a probable one, and the Hebrews already understood that the promise would be fulfilled in Christ.",
+    "claims": [
+      "The allegorical sense gives probable but not certain arguments."
+    ],
+    "concepts": [
+      "sensus allegoricus",
+      "argumentum probabile",
+      "argumentum certum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e1887"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e1975": {
+    "summary": "Answers the fourth reason by repunctuating the verse, or by taking 'us' to mean the Jews in general, and adds that Paul received confirmation, not doctrine, from the apostles.",
+    "claims": [],
+    "concepts": [
+      "epistola ad Hebraeos",
+      "revelatio",
+      "interpunctio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e732"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2014": {
+    "summary": "Begins the answer to the fifth reason: in Latin and in Greek the word for testament can also mean covenant or promise.",
+    "claims": [],
+    "concepts": [
+      "testamentum",
+      "pactum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e745"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2052": {
+    "summary": "Completes the answer with the Hebrew word, which can also mean testament. Paul could move from one sense to the other, and the comparison is apt: if the old and imperfect covenant was confirmed by blood, so much more the new.",
+    "claims": [],
+    "concepts": [
+      "testamentum",
+      "berith",
+      "figura",
+      "sanguis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e225-d1e2014"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2124": {
+    "summary": "Answers the last reason, on the contents of the ark: the jar and the rod may have been kept at its side, or put inside at a later time, as Paul knew from Jewish tradition.",
+    "claims": [],
+    "concepts": [
+      "arca testamenti",
+      "traditio Hebraeorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e763"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2163": {
+    "summary": "Answers the eighth argument. Many popes and councils and the use of the Church ascribe the letter to the apostle James, so it is rash, if not erroneous, to weaken its certainty because of its author or greeting.",
+    "claims": [
+      "It is rash to doubt the authority of James because of its author or style."
+    ],
+    "concepts": [
+      "epistola Iacobi",
+      "temeritas",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e790"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2205": {
+    "summary": "Answers the ninth argument: to deny that Peter wrote the second letter is erroneous, if not heretical, since Fathers, popes, councils and the Church's use are against it.",
+    "claims": [
+      "To deny Peter's authorship of 2 Peter is at least erroneous."
+    ],
+    "concepts": [
+      "epistola secunda Petri",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e826"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2223": {
+    "summary": "Adds that the letter would contain a falsehood if Peter were not its author, since the writer says that he was on the holy mountain. A difference of style proves nothing, for one author can write in different styles, and Jerome explains it by different interpreters. The tenth argument is answered as well: if 2 and 3 John belonged to John the Elder they would not be canonical, and as they are canonical they are the evangelist's.",
+    "claims": [
+      "Difference of style does not prove difference of author.",
+      "2 and 3 John are by the evangelist, since no one held John the Elder to be a sacred author."
+    ],
+    "concepts": [
+      "stilus",
+      "auctor sacer",
+      "epistolae Ioannis",
+      "interpres",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e826",
+        "Z4Yt34-d1e214-d1e848"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2334": {
+    "summary": "Answers the eleventh argument, on Jude, and rejects Cajetan's statement that this letter has less authority than those that are certainly Scripture, which implies that it is not certainly Scripture. Citing an apocryphal book is no fault, since Paul cites pagan poets; and that the passage is a true prophecy is guaranteed by Jude's own authority.",
+    "claims": [
+      "It is erroneous to give Jude less authority than other Scripture.",
+      "A sacred author can cite an apocryphal book, and his authority guarantees what he cites as prophecy."
+    ],
+    "concepts": [
+      "epistola Iudae",
+      "apocrypha",
+      "Caietanus",
+      "auctoritas scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e870"
+      ]
+    }
+  },
+  "Z4Yt34-d1e225-d1e2424": {
+    "summary": "Leaves the last argument, on Revelation, to what has already been said and to a special work by Titelmans.",
+    "claims": [],
+    "concepts": [
+      "Apocalypsis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e214-d1e883"
+      ]
+    }
+  }
+}

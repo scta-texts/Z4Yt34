@@ -1,0 +1,186 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:07:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e269.xml"
+  },
+  "Z4Yt34-d1e269": {
+    "summary": "Book 2, chapter 15 balances the defence of the Vulgate with an account of what Hebrew and Greek are good for: disputing with unbelievers, the force of words, multiple senses, idiom, the correction of copyists' errors, obscure or ambiguous passages, and foreign words. These uses serve the received text and give no warrant for replacing it, or for adorning Scripture with an elegance foreign to it.",
+    "claims": [
+      "Hebrew and Greek are useful for understanding and correcting the Latin text.",
+      "Their use does not justify replacing the received version."
+    ],
+    "concepts": [
+      "peritia linguarum",
+      "editio vulgata",
+      "correctio",
+      "idiotismus",
+      "simplicitas scripturae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e269-d1e109",
+        "Z4Yt34-d1e269-d1e116",
+        "Z4Yt34-d1e269-d1e242",
+        "Z4Yt34-d1e269-d1e413",
+        "Z4Yt34-d1e269-d1e484",
+        "Z4Yt34-d1e269-d1e759",
+        "Z4Yt34-d1e269-d1e805",
+        "Z4Yt34-d1e269-d1e877"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e109": {
+    "summary": "Printed title of the chapter: on the usefulness of the Hebrew and Greek languages.",
+    "claims": [],
+    "concepts": [
+      "peritia linguarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e116": {
+    "summary": "First use of the languages: disputing with unbelievers and instructing them, which is the reason for the decree of Vienne. Second use: explaining words whose force the Latin cannot convey. Erasmus's Annotations could have helped theologians greatly here, had he not filled them with errors.",
+    "claims": [
+      "Languages are needed for disputing with and teaching unbelievers.",
+      "The original languages bring out a force in words that Latin cannot express."
+    ],
+    "concepts": [
+      "peritia linguarum",
+      "emphasis",
+      "infideles",
+      "Erasmus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e109",
+        "Z4Yt34-d1e236-d1e498"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e242": {
+    "summary": "Third use: finding several Catholic senses in one passage where the original word is ambiguous, since a translator could give only one meaning. Fourth use: recognizing foreign idioms and proverbs, of which examples are given.",
+    "claims": [
+      "Ambiguous words in the original can yield several Catholic senses.",
+      "Knowledge of idiom prevents misinterpretation."
+    ],
+    "concepts": [
+      "aequivocatio",
+      "multiplex sensus",
+      "idiotismus",
+      "proverbium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e413": {
+    "summary": "Continues the fourth use. Proverbs in particular can hardly be explained without Hebrew idiom, and those who do not know it take refuge in allegories or inventions.",
+    "claims": [
+      "Proverbs cannot well be explained without knowledge of Hebrew idiom."
+    ],
+    "concepts": [
+      "idiotismus",
+      "Proverbia",
+      "allegoria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e242"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e484": {
+    "summary": "Fifth use: correcting errors that copyists and printers have brought into the Latin. Many examples follow, including Genesis 3, where 'ipse' and not 'ipsa' should be read; in some places the Latin proves sound. The Hebrew and Greek copies contain similar errors. Such corrections call for weighty reason and prudence, against the present rashness in altering the sacred text.",
+    "claims": [
+      "Knowledge of the originals serves to correct copyists' errors in the Latin.",
+      "Corrections of the sacred text require weighty reasons and prudence."
+    ],
+    "concepts": [
+      "mendum librariorum",
+      "correctio",
+      "critica textus",
+      "temeritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e759": {
+    "summary": "Sixth use: understanding passages that the translator could have put more clearly, or that cannot be explained without the languages, such as the number of the beast.",
+    "claims": [],
+    "concepts": [
+      "interpretatio",
+      "peritia linguarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e805": {
+    "summary": "Seventh use: avoiding mistakes that come from ambiguities in the Latin, such as the gender in 'son of man' or the meaning of 'what remains' in Luke 11.",
+    "claims": [],
+    "concepts": [
+      "amphibologia",
+      "filius hominis",
+      "peritia linguarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e269-d1e877": {
+    "summary": "Last use: understanding the Hebrew and Greek words left in the Latin. Cano then sets limits. The usefulness of languages must not become an excuse for replacing the old version by more elegant ones, nor does he approve elegant paraphrases of Scripture. The plain style of Scripture has a strength that ornament would destroy: let Christ and Paul keep their own tongue.",
+    "claims": [
+      "The old version should not be replaced by a more elegant one.",
+      "The simplicity of Scripture's style belongs to its majesty."
+    ],
+    "concepts": [
+      "simplicitas scripturae",
+      "eloquentia",
+      "novitas",
+      "editio vulgata",
+      "paraphrasis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e269-d1e116",
+        "Z4Yt34-d1e103-d1e109"
+      ]
+    }
+  }
+}

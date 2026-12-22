@@ -1,0 +1,196 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:08:04Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e303.xml"
+  },
+  "Z4Yt34-d1e303": {
+    "summary": "Book 2, chapter 18 defends the inspiration of the whole of Scripture against the arguments of chapter 16. Its key distinction is between revelation, which only some matters needed, and the Spirit's special direction in writing, which extended to everything and excluded all error. A second distinction, between precepts received from Christ and those made by the apostles as rulers, explains papal dispensations. The apparent errors of the evangelists are solved case by case, and an error is allowed only in Stephen, whose words Luke reports. This completes the treatment of the first place, Scripture.",
+    "claims": [
+      "All Scripture was written under the special direction of the Holy Spirit, though not all of it by revelation.",
+      "Sacred writers are free from error even in small matters and lapses of memory.",
+      "Popes and councils do not enjoy the same privilege as the sacred writers in small matters."
+    ],
+    "concepts": [
+      "inspiratio",
+      "revelatio",
+      "inerrantia",
+      "directio Spiritus sancti",
+      "dispensatio",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e303-d1e109",
+        "Z4Yt34-d1e303-d1e116",
+        "Z4Yt34-d1e303-d1e389",
+        "Z4Yt34-d1e303-d1e647",
+        "Z4Yt34-d1e303-d1e1404",
+        "Z4Yt34-d1e303-d1e1647",
+        "Z4Yt34-d1e303-d1e1936",
+        "Z4Yt34-d1e303-d1e1945"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e109": {
+    "summary": "Printed title of the chapter: where the arguments of chapter 16 are refuted.",
+    "claims": [],
+    "concepts": [
+      "inspiratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e303"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e116": {
+    "summary": "Answers the first three arguments and their confirmations with a distinction that governs the whole question. Not every part of Scripture needed an express revelation, but every part was written by a special prompting of the Holy Spirit. What the writers knew by nature, by sight or from others, as Luke and Mark did, needed no new revelation, but it did need the Spirit's particular direction, so that it was written without any error. Paul's 'I, not the Lord' separates what Christ commanded with his own mouth from what Paul counsels by the Spirit; his regret was sorrow and not repentance; and his 'foolishness' was only apparent.",
+    "claims": [
+      "Not all of Scripture required express revelation, but all of it was written by a special instinct of the Holy Spirit.",
+      "What the sacred writers knew naturally was written with the Spirit's special direction and without error.",
+      "The gift belonged to the writers while they wrote and not throughout their lives."
+    ],
+    "concepts": [
+      "inspiratio",
+      "revelatio",
+      "directio Spiritus sancti",
+      "cognitio naturalis",
+      "inerrantia",
+      "auctor sacer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e118",
+        "Z4Yt34-d1e281-d1e183",
+        "Z4Yt34-d1e281-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e389": {
+    "summary": "Answers the fourth argument, from the dispensation of the twice-married. Cano prefers a distinction of precepts to a plain appeal to the Church's power over Scripture. Some precepts of Scripture were temporary; others are perpetual. Of the apostles' precepts, some were received from Christ and belong to the new law, and the Church can no more relax these than the natural law; others the apostles gave as rulers of the Church, and although the Spirit guided them and they could not err, these remain human and ecclesiastical, so that the pope can dispense from them. Later prelates have that special presence of the Spirit only when gathered in general councils.",
+    "claims": [
+      "Precepts that the apostles received from Christ cannot be relaxed by the Church.",
+      "Precepts that the apostles made as rulers of the Church are ecclesiastical, though inspired, and the pope can dispense from them.",
+      "No apostle could err in his precepts, whereas later prelates have such assistance only in general councils."
+    ],
+    "concepts": [
+      "dispensatio",
+      "praeceptum divinum",
+      "praeceptum ecclesiasticum",
+      "potestas ecclesiae",
+      "ius divinum",
+      "concilium generale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e647": {
+    "summary": "Answers the fifth and sixth arguments, on apparent errors of the evangelists. 'Jeremiah' for Zechariah may be a copyist's error, a lost text or a deliberate choice of the Spirit. Mark's quotation from Isaiah adds an explanation from another prophet. The third hour is best explained as a copyist's confusion of two Greek numerals. On Cainan, absent from the Hebrew genealogy, Cano rejects Cajetan's suggestion that Luke followed an error of the Seventy: to follow an error is to err. Either our Old Testament text is incomplete here, though not false, or the Seventy truly added what Moses left out for the sake of a mystery.",
+    "claims": [
+      "An evangelist who followed another's error would himself err, and so cannot have done so.",
+      "Some apparent contradictions in the Gospels come from copyists.",
+      "The Vulgate is free from falsehood but not from every imperfection."
+    ],
+    "concepts": [
+      "inerrantia",
+      "mendum librariorum",
+      "genealogia Christi",
+      "septuaginta",
+      "editio vulgata",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e1404": {
+    "summary": "Begins the answer to the last argument, on Stephen's speech, with the number of those who entered Egypt. Cano rejects Steuco's appeal to corrupted copies, which would allow any difficulty to be explained away, and his suggestion that Luke knew no Hebrew: what was written by the Spirit's counsel cannot come from ignorance. The Seventy counted Joseph's descendants by anticipation, and Luke rightly used their version. In Scripture the sense is to be considered and not the words.",
+    "claims": [
+      "No part of Scripture can come from its writer's ignorance, since the Spirit guided his mind and hand.",
+      "To blame copyists without evidence for every difficulty is not a legitimate method."
+    ],
+    "concepts": [
+      "inspiratio",
+      "prolepsis",
+      "septuaginta",
+      "mendum librariorum",
+      "sensus et verba"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e1647": {
+    "summary": "Continues with Stephen's other statements. The patriarchs were indeed buried in Shechem. On Abraham's purchase of the tomb, Cano again rejects emendation and follows Bede: Stephen, speaking at length and without preparation, mixed two stories, and Luke faithfully reported what he said. Only the evangelist must be free from error. The Spirit speaks in one way in Christ, in another in prophets and apostles, and in another in Stephen, the Fathers, pastors and even councils, who can slip in small things. The sacred writers cannot err in writing, nor the apostles in teaching. Cano ends by defending Jerome and Augustine against Erasmus's claim that they allowed the evangelists lapses of memory.",
+    "claims": [
+      "Stephen may have erred in a detail, but Luke recorded his words truthfully.",
+      "It is the privilege of sacred writers that none of them errs in writing, and of the apostles that none of them errs in teaching.",
+      "A lapse of memory in an evangelist would be a falsehood as much as a deliberate lie."
+    ],
+    "concepts": [
+      "inerrantia",
+      "privilegium auctorum sacrorum",
+      "lapsus memoriae",
+      "assistentia Spiritus sancti",
+      "Erasmus",
+      "Stephanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e281-d1e207"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e1936": {
+    "summary": "End of the closing sentence of the preceding paragraph: the first place is concluded, so that Scripture's authority may stand firm against human rashness and the attacks of heretics.",
+    "claims": [],
+    "concepts": [
+      "auctoritas scripturae",
+      "locus theologicus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e303-d1e1647"
+      ]
+    }
+  },
+  "Z4Yt34-d1e303-d1e1945": {
+    "summary": "Printed note marking the end of the second book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

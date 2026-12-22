@@ -1,0 +1,235 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:07:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e258.xml"
+  },
+  "Z4Yt34-d1e258": {
+    "summary": "Book 2, chapter 14 answers the case for the originals. Going back to the sources was right in Jerome's time, when the Latin copies varied and the sources were clearer, but not now. The charges of falsehood fail when the Latin is properly interpreted, and a translator may give sense for sense. Where the doctors have left a reading open, the Vulgate does not bind. In reply to the argument that a translator can err, Cano ascribes to the translator a special gift of the Spirit, close to prophecy and given for the Church's sake. He denies any hostility to languages.",
+    "claims": [
+      "The Vulgate contains no falsehood in faith or morals when rightly interpreted.",
+      "The translator had a special gift of the Spirit for the Church's benefit.",
+      "The Vulgate does not settle a reading that Catholic doctors have left open."
+    ],
+    "concepts": [
+      "editio vulgata",
+      "donum interpretationis",
+      "varia lectio",
+      "ratio interpretandi",
+      "peritia linguarum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e258-d1e109",
+        "Z4Yt34-d1e258-d1e120",
+        "Z4Yt34-d1e258-d1e309",
+        "Z4Yt34-d1e258-d1e396",
+        "Z4Yt34-d1e258-d1e462",
+        "Z4Yt34-d1e258-d1e534",
+        "Z4Yt34-d1e258-d1e846",
+        "Z4Yt34-d1e258-d1e935",
+        "Z4Yt34-d1e258-d1e1011",
+        "Z4Yt34-d1e258-d1e1209"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e109": {
+    "summary": "Printed title of the chapter: where the arguments of chapter 12 are refuted.",
+    "claims": [],
+    "concepts": [
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e258"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e120": {
+    "summary": "Answers the arguments from Jerome, Augustine and Damasus. In Jerome's day the sources were less muddied and the Latin copies disagreed, so it was right to go back to the originals. Now that there is one agreed Latin text, the varying Greek should rather be corrected by it. An allegory of Isaac's wells follows: Jews, heretics and lovers of novelty claim the wells that the Church has dug. The old translator, moreover, is often wrongly blamed; Jerome himself withdrew some criticisms, and Titelmans has answered Valla, Lefèvre and Erasmus.",
+    "claims": [
+      "Jerome's appeal to the sources was justified by conditions that no longer hold.",
+      "The varying Greek copies should now be corrected by the agreed Latin text."
+    ],
+    "concepts": [
+      "fontes",
+      "editio vulgata",
+      "Hieronymus",
+      "varietas exemplarium",
+      "columna veritatis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e144",
+        "Z4Yt34-d1e236-d1e194",
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e309": {
+    "summary": "Answers Osiander's charge about the marriage law in Numbers. The law must be understood by its purpose, which was to keep inheritances within the tribe, and so it bound only women who inherited for want of brothers. The Latin is therefore not false but needs a sound interpretation. This also explains why Joseph's genealogy shows Mary's descent.",
+    "claims": [
+      "A law is to be interpreted by its purpose.",
+      "The Vulgate's marriage law in Numbers is not false when it is understood of heiresses."
+    ],
+    "concepts": [
+      "ratio legis",
+      "finis legis",
+      "genealogia Christi",
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e396": {
+    "summary": "Answers Osiander on Micah's words about Bethlehem. The Hebrew allows either a causal or an adversative connection, and it matters little which is chosen, since all the ancient versions agree with Jerome.",
+    "claims": [],
+    "concepts": [
+      "prophetia Michaeae",
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e462": {
+    "summary": "Answers two more charges. The verse in Psalm 7 was originally a question. Calvin's objection to Ecclesiastes 9 fails in three ways: Solomon is speaking of predestination, or of what ordinarily holds, or in the person of someone arguing and not in his own.",
+    "claims": [
+      "Ecclesiastes 9 can be taken of predestination, of the common law or as spoken in another's person."
+    ],
+    "concepts": [
+      "incertitudo gratiae",
+      "praedestinatio",
+      "persona loquentis",
+      "editio vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e534": {
+    "summary": "Answers the charges about lightning in Matthew 24 and the ivy in Jonah. Scripture speaks as things appear to the senses and adapts itself to simple people. Translators of the Bible weighed words and did not count them, and for plants and animals unknown in Latin or Greek they could rightly put similar ones, since in a comparison only the sense must be kept. The objection to Susanna drawn from a Greek play on words is answered in the same way.",
+    "claims": [
+      "Scripture speaks according to appearances and the understanding of ordinary people.",
+      "A translator may replace an unknown thing by a similar one if the sense remains the same."
+    ],
+    "concepts": [
+      "sensus ad sensum",
+      "accommodatio",
+      "modus loquendi scripturae",
+      "ratio interpretandi",
+      "historia Susannae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e846": {
+    "summary": "Passes over easier objections, such as that of Lefèvre, and defends Susanna: the Church's use and Trent have approved it, and Jerome explained that he was reporting what the Jews said and not his own opinion.",
+    "claims": [
+      "Susanna is to be received because the Church's use and Trent have approved it."
+    ],
+    "concepts": [
+      "historia Susannae",
+      "usus ecclesiae",
+      "concilium Tridentinum",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e935": {
+    "summary": "Answers the argument from 1 Corinthians 15. The Greek has two readings, and neither has been rejected or adopted as certain by the doctors, so neither has to be accepted. Where the doctors agree on one reading, however, the Latin may not be questioned. Even so, Cano blames Erasmus, Lefèvre and Cajetan for preferring the newer reading where the matter is open.",
+    "claims": [
+      "Where Catholic doctors have left a reading open, neither side has to be accepted.",
+      "Where they agree on one reading, the Vulgate may not be called into question."
+    ],
+    "concepts": [
+      "varia lectio",
+      "consensus doctorum",
+      "editio vulgata",
+      "resurrectio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e1011": {
+    "summary": "Answers the objection that the translator was no prophet. Learning and languages come by human effort, but no one can understand Scripture, and so no one can translate it, without a special gift of the Holy Spirit, given for the benefit of the Church. Scripture must be interpreted by the Spirit by which it was written, as Paul, Peter and Jerome teach. Either, then, the old translator had such a gift, or the Latin Church had for centuries the gospel of men and not of God. He was not a prophet, but he had a spirit close to that of prophecy, such as was needed for the Church to have a text that it could follow safely in faith and morals.",
+    "claims": [
+      "Scripture cannot be rightly understood or translated without a special gift of the Holy Spirit.",
+      "The translator of the Vulgate was no prophet but had a gift close to prophecy.",
+      "The gift was given for the Church's sake, so that it might have a text safe in faith and morals."
+    ],
+    "concepts": [
+      "donum interpretationis",
+      "Spiritus sanctus",
+      "interpres",
+      "prophetia",
+      "editio vulgata",
+      "fides et mores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e211"
+      ]
+    }
+  },
+  "Z4Yt34-d1e258-d1e1209": {
+    "summary": "Answers the last argument by granting its conclusion. Cano does not condemn the study of languages, new versions or the comparison of the Latin with the originals, but commends them, and admits that languages have many uses for understanding Scripture.",
+    "claims": [
+      "The study of languages and the comparison of the Latin with the originals are to be commended."
+    ],
+    "concepts": [
+      "peritia linguarum",
+      "collatio exemplarium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e236-d1e437",
+        "Z4Yt34-d1e236-d1e498"
+      ]
+    }
+  }
+}

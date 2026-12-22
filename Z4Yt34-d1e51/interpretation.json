@@ -1,0 +1,68 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e51.xml"
+  },
+  "Z4Yt34-d1e51": {
+    "summary": "The preface to De locis theologicis explains why the work is needed. Ancient learning supplies theology with its matter and scholastic method with its form, but theology also needs places of argument that belong to it, as dialectic has its own. Cano claims to be the first to treat them.",
+    "claims": [
+      "Theology needs places of argument proper to it.",
+      "The work is the first treatment of these places."
+    ],
+    "concepts": [
+      "loci theologici",
+      "ars disserendi",
+      "antiqui et moderni"
+    ],
+    "_metadata": {
+      "level": "preface",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e51-d1e109",
+        "Z4Yt34-d1e51-d1e138"
+      ]
+    }
+  },
+  "Z4Yt34-d1e51-d1e109": {
+    "summary": "Printed title of the work and of its preface. It names Cano as a Dominican, bishop of the Canaries and former holder of the first chair of theology at Salamanca, and announces twelve books on the theological places.",
+    "claims": [],
+    "concepts": [
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e51"
+      ]
+    }
+  },
+  "Z4Yt34-d1e51-d1e138": {
+    "summary": "Cano justifies the work by weighing the ancients against the moderns. The ancients are superior in discovery, but recent scholars rival or surpass them in order, division and clarity, so that a theologian who reads both draws matter from the first and form from the second. This is needed for the double task Paul gives the teacher, to exhort in sound doctrine and to refute opponents. No theologian, he says, has yet treated the subject. Beyond the common art of argument taken from the dialecticians, theology needs places of its own, from which arguments come as its own property and not as something borrowed.",
+    "claims": [
+      "The ancients excel in the discovery of doctrine and the moderns in its order and clarity.",
+      "Theology needs an art of disputing and places of argument of its own, beyond those of dialectic.",
+      "No theologian has previously treated the theological places as a subject."
+    ],
+    "concepts": [
+      "loci theologici",
+      "ars disserendi",
+      "antiqui et moderni",
+      "dialectica",
+      "officium theologi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e51-d1e109"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T14:03:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e75.xml"
+  },
+  "Z4Yt34-d1e75": {
+    "summary": "Book 1, chapter 2 grounds the list of places in a division of all argument into reason and authority. Because theology rests on faith, authority comes first in it and reason serves, though a theologian who could give no reasons would not be able to teach.",
+    "claims": [
+      "In theology authority comes first and reason follows.",
+      "A theologian needs both authority and reason."
+    ],
+    "concepts": [
+      "auctoritas",
+      "ratio",
+      "fides",
+      "theologia"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e75-d1e109",
+        "Z4Yt34-d1e75-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e75-d1e109": {
+    "summary": "Printed title of the chapter: on the two kinds of argument by which every disputation is carried on.",
+    "claims": [],
+    "concepts": [
+      "argumentum",
+      "disputatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e75"
+      ]
+    }
+  },
+  "Z4Yt34-d1e75-d1e116": {
+    "summary": "Every argument comes either from reason or from authority. In other disciplines reason comes first, but theology alone puts authority first, since it rests on faith, and faith cannot even be understood without authority: to want to make things unseen certain by reason would be madness. Reason follows as an attendant. Yet both are needed. Whoever holds the word of faith without giving reasons for it may be a believer but cannot be a teacher of believers. Hence almost all theological arguments come from authority.",
+    "claims": [
+      "Every argument is drawn either from reason or from authority.",
+      "In theology authority holds the first place and reason the last.",
+      "Faith can neither exist nor be understood without authority.",
+      "A theologian needs reason as well as authority in order to teach."
+    ],
+    "concepts": [
+      "auctoritas",
+      "ratio",
+      "fides",
+      "theologia",
+      "magister"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e75-d1e109"
+      ]
+    }
+  }
+}
