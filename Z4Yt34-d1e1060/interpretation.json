@@ -1,0 +1,214 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:03:44Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e1060.xml"
+  },
+  "Z4Yt34-d1e1060": {
+    "summary": "The last chapter of Book 11 answers the remaining arguments against history. Josephus and Africanus are defended, secular history is upheld for the explanation of Scripture, and the objection that human faith can be false is met by the distinction between certain and probable arguments. Theology may use both, and some human testimony is so certain that it can support a firm conclusion. The discussion of the ten loci ends here.",
+    "claims": [
+      "Theology may argue from probable as well as from certain principles.",
+      "Some human testimony is certain enough to support a firm theological argument."
+    ],
+    "concepts": [
+      "fides humana",
+      "argumentum probabile",
+      "certitudo",
+      "Iosephus",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1060-d1e109",
+        "Z4Yt34-d1e1060-d1e116",
+        "Z4Yt34-d1e1060-d1e138",
+        "Z4Yt34-d1e1060-d1e177",
+        "Z4Yt34-d1e1060-d1e222",
+        "Z4Yt34-d1e1060-d1e300",
+        "Z4Yt34-d1e1060-d1e311",
+        "Z4Yt34-d1e1060-d1e372",
+        "Z4Yt34-d1e1060-d1e388",
+        "Z4Yt34-d1e1060-d1e417"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e109": {
+    "summary": "Printed title of the chapter: in which arguments 15, 16, 17 and 18 are refuted.",
+    "claims": [],
+    "concepts": [
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1060"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e116": {
+    "summary": "Begins the reply to the fifteenth argument: Philo's authority is great, but the chronicle and the book of antiquities under his name are not his.",
+    "claims": [
+      "The chronicle attributed to Philo is not his work."
+    ],
+    "concepts": [
+      "Philo",
+      "pseudepigrapha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e658"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e138": {
+    "summary": "Defends Josephus, whose history was praised by Roman emperors and by Hegesippus, Jerome, Eusebius and Sozomen.",
+    "claims": [],
+    "concepts": [
+      "Iosephus",
+      "auctor probatus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e658"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e177": {
+    "summary": "Grants that Josephus made errors, some against Scripture, but they are those of an ignorant man and not a deceiver's lies, and a few blemishes do not spoil the whole. Errors in dates are probably the copyists'. Turns to Africanus's five books, which Cano has not seen.",
+    "claims": [
+      "An error made in ignorance does not destroy a historian's authority."
+    ],
+    "concepts": [
+      "Iosephus",
+      "error et mendacium",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1060-d1e138"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e222": {
+    "summary": "Asks whether Gelasius condemned Julius Africanus. Eusebius and Jerome respect him, and one excusable error about Susanna is not enough for condemnation. The decree's phrase 'of Tertullian or Africanus' probably names one author, with 'or' added by a copyist, or else gives Tertullian's surname.",
+    "claims": [
+      "The Gelasian decree probably condemns Tertullian and not Julius Africanus."
+    ],
+    "concepts": [
+      "Africanus",
+      "decretum Gelasianum",
+      "emendatio textus",
+      "Tertullianus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1060-d1e177"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e300": {
+    "summary": "Refers to the previous chapter for Eusebius and Sozomen.",
+    "claims": [],
+    "concepts": [
+      "Eusebius",
+      "Sozomenus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1060-d1e222"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e311": {
+    "summary": "Answers the sixteenth argument: in approving ecclesiastical histories Innocent did not reject others. Secular histories are of little use in lawsuits, but are needed for explaining Scripture, and councils and judges must not neglect them when such a question arises. At Florence Andreas meant only that the wars of Greeks and Romans did not concern the synod.",
+    "claims": [
+      "Secular history must be used when a question concerns the sense of Scripture."
+    ],
+    "concepts": [
+      "historia profana",
+      "interpretatio scripturae",
+      "concilium Florentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e711"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e372": {
+    "summary": "Refers to chapter 6 for the seventeenth argument and turns to the last.",
+    "claims": [],
+    "concepts": [
+      "historia profana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1060-d1e311"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e388": {
+    "summary": "Begins the answer to the last argument: the theologian uses two kinds of argument, certain and probable. He need not always take certain principles; from probable ones he argues in order to persuade and not to conquer. It is foolish to want every theological syllogism to be necessary, because some questions can only be made likely.",
+    "claims": [
+      "Theology uses probable arguments as well as certain ones.",
+      "It is foolish to require necessary premises in every theological argument."
+    ],
+    "concepts": [
+      "argumentum probabile",
+      "argumentum certum",
+      "persuasio",
+      "demonstratio",
+      "prudentia theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e816"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1060-d1e417": {
+    "summary": "Completes the answer: whoever uses probable human faith may sometimes be mistaken but cannot fairly be blamed; and some things human faith hands down with such certainty that to doubt them is folly, and with these the theologian makes a firm argument. The ten loci announced in Book 1 have now all been treated, and Cano asks others to improve on his work.",
+    "claims": [
+      "Some things are so certain by human faith that to doubt them is folly.",
+      "A theologian who uses such certain human testimony builds a firm argument."
+    ],
+    "concepts": [
+      "fides humana",
+      "certitudo",
+      "argumentum theologicum",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1060-d1e388",
+        "Z4Yt34-d1e1027-d1e314"
+      ]
+    }
+  }
+}

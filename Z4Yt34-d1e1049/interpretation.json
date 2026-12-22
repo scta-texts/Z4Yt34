@@ -1,0 +1,365 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:05:18Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e1049.xml"
+  },
+  "Z4Yt34-d1e1049": {
+    "summary": "Book 11, chapter 6 asks by what rules historians are to be judged. The first part destroys the rules of Annius of Viterbo and shows from contradictions with Scripture, with quoted fragments and with all other historians that his Berosus, Metasthenes and Philo are forgeries. Cano then gives three rules of his own: believe honest men on what they saw or heard from eyewitnesses; otherwise prefer authors of severe and prudent judgment; and follow the Church's approval or rejection. On these grounds he criticizes the invented lives of saints more sharply than the pagan historians.",
+    "claims": [
+      "The ancient authors published by Annius of Viterbo are forgeries.",
+      "Historians are to be judged by their honesty, their prudence in selection and the Church's judgment.",
+      "Invented stories of saints destroy belief in true ones."
+    ],
+    "concepts": [
+      "regulae historiae",
+      "auctor probatus",
+      "Annius Viterbiensis",
+      "pseudepigrapha",
+      "probitas auctoris",
+      "prudentia historici",
+      "iudicium ecclesiae",
+      "vitae sanctorum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1049-d1e109",
+        "Z4Yt34-d1e1049-d1e118",
+        "Z4Yt34-d1e1049-d1e218",
+        "Z4Yt34-d1e1049-d1e559",
+        "Z4Yt34-d1e1049-d1e1078",
+        "Z4Yt34-d1e1049-d1e1345",
+        "Z4Yt34-d1e1049-d1e1436",
+        "Z4Yt34-d1e1049-d1e2160",
+        "Z4Yt34-d1e1049-d1e2487",
+        "Z4Yt34-d1e1049-d1e2814",
+        "Z4Yt34-d1e1049-d1e3060",
+        "Z4Yt34-d1e1049-d1e3086",
+        "Z4Yt34-d1e1049-d1e3171",
+        "Z4Yt34-d1e1049-d1e3397",
+        "Z4Yt34-d1e1049-d1e3469"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e109": {
+    "summary": "Printed title of the chapter: asking which authors are of approved trustworthiness and which are not.",
+    "claims": [],
+    "concepts": [
+      "auctor probatus",
+      "fides historica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e118": {
+    "summary": "Returns to a promised question, which historians are to be approved, and asks whether there are rules for testing them. Gives the three rules of Annius of Viterbo: accept all who wrote with public faith; the annals of the four monarchies cannot be rejected; and private authors are to be accepted only if they do not depart from them. By these he prefers Berosus and rejects Herodotus.",
+    "claims": [],
+    "concepts": [
+      "auctor probatus",
+      "regulae historiae",
+      "Annius Viterbiensis",
+      "fides publica",
+      "quattuor monarchiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e658",
+        "Z4Yt34-d1e1015-d1e729"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e218": {
+    "summary": "Reports Annius's judgments on the Persian period, by which Josephus and Eusebius are rejected, and refutes the rules, although Annius belonged to Cano's own order. The Greeks had no public annals, as Josephus and Plutarch say, and the pontifical annals of Rome were interrupted.",
+    "claims": [
+      "Annius's rules for judging historians are useless.",
+      "No public annals of the Greek monarchy ever existed."
+    ],
+    "concepts": [
+      "annales publici",
+      "Annius Viterbiensis",
+      "historia Graeca",
+      "annales maximi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e559": {
+    "summary": "Continues with Rome: Livy had no certain annals and says so. No surviving author follows public annals, and anyone can claim to do so. The book on times under Philo's name cannot be his, since it contradicts Scripture on Solomon's line and makes gross errors in Persian history. For the first two monarchies the annals existed but are lost.",
+    "claims": [
+      "The book on times attributed to Philo is a forgery.",
+      "An author's claim that he follows public annals does not prove that he does."
+    ],
+    "concepts": [
+      "annales publici",
+      "Livius",
+      "Philo",
+      "pseudepigrapha",
+      "argumentum internum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e218"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e1078": {
+    "summary": "Proves that Annius's Berosus is a forgery. It contradicts Scripture on the sons of Noah and disagrees with the genuine Berosus quoted by Josephus, on Semiramis, Abraham and Sennacherib; it writes the history of all nations, though the ancients cite Berosus only for the Chaldeans. Lies about remote antiquity are hard to refute because no witnesses are left. Cano reproves a bishop who said that it does not matter what one holds in history.",
+    "claims": [
+      "The Berosus published by Annius is a forgery.",
+      "It is unworthy of a theologian to hold that truth in history does not matter."
+    ],
+    "concepts": [
+      "Berosus",
+      "pseudepigrapha",
+      "Annius Viterbiensis",
+      "argumentum internum",
+      "Iosephus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e1345": {
+    "summary": "Turns to Annius's Metasthenes and gives his list of Persian kings, which the false Philo repeats almost word for word, a sign that one man made both. Asks who his 'Ahasuerus Priscus' can be, since what is said of him does not fit Cambyses.",
+    "claims": [
+      "The false Metasthenes and the false Philo come from the same forger."
+    ],
+    "concepts": [
+      "Metasthenes",
+      "pseudepigrapha",
+      "reges Persarum",
+      "Assuerus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e1078"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e1436": {
+    "summary": "Refutes the Metasthenes in detail. Cambyses was son of Cyrus and not of Darius; the Nebuchadnezzar of Judith was an Assyrian king before the Persians; and to leave out Darius son of Hystaspes and Xerxes is like denying Constantine. Carion's attempt at harmony is ridiculed, and John Driedo is blamed for trusting Annius. A book that claims great antiquity should be the more suspect. Scripture's references to foreign nations should be explained from pagan histories and not from Jewish inventions. Cano acknowledges his debt to Juan de Vergara.",
+    "claims": [
+      "The Metasthenes published by Annius is a forgery.",
+      "The more antiquity a newly produced book claims, the more it should be suspected.",
+      "Where Scripture touches on foreign nations it should be interpreted from their own histories."
+    ],
+    "concepts": [
+      "Metasthenes",
+      "pseudepigrapha",
+      "reges Persarum",
+      "Ioannes Vergara",
+      "Driedo",
+      "suspicio antiquitatis",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e1345"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e2160": {
+    "summary": "First rule for judging historians: the honesty and integrity of the author, when he reports what he saw or heard from eyewitnesses. To suspect the holy doctors of lying in such reports is a sin, and Erasmus is blamed. Among pagans too some had a natural honesty: Cano says with grief that Diogenes Laertius wrote the lives of philosophers, and Suetonius those of the Caesars, more honestly than Catholics have written the lives of saints. Those who invent miracles to promote devotion take away belief from true ones. Gelasius's decree on the acts of the martyrs is quoted.",
+    "claims": [
+      "The honest author is to be believed when he reports what he saw or heard from eyewitnesses.",
+      "Pagan historians have sometimes been more truthful than Christian writers of saints' lives.",
+      "Lies told in the cause of religion destroy belief in what is true.",
+      "The saints do not need our lies."
+    ],
+    "concepts": [
+      "probitas auctoris",
+      "testis oculatus",
+      "vitae sanctorum",
+      "mendacium pium",
+      "fides historica",
+      "decretum Gelasianum",
+      "Erasmus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e118",
+        "Z4Yt34-d1e1027-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e2487": {
+    "summary": "Continues the first rule from Gelasius: histories without a named author are to be rejected; titles of books can deceive, as with the Lives of the Fathers ascribed to Jerome; and new revelations should not be admired, since contrary ones are now produced on both sides about the Virgin's conception. A worthy history of the saints is still to be written, by a man who dares to say nothing false and to hide nothing true. An author's honesty is known by reputation and by the Church's judgment. Good men are truthful, but it does not follow that all bad men lie.",
+    "claims": [
+      "Histories without a known author should not be accepted.",
+      "New private revelations should not be readily believed.",
+      "The evangelists did not hide the faults of the apostles."
+    ],
+    "concepts": [
+      "probitas auctoris",
+      "anonymi",
+      "revelationes privatae",
+      "immaculata conceptio",
+      "vitae sanctorum",
+      "historia Graeca",
+      "fama"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e2160",
+        "Z4Yt34-d1e672-d1e630"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e2814": {
+    "summary": "Second rule: where the author neither saw the events nor heard of them from eyewitnesses, prefer those who joined severity of mind with prudence in selecting and judging. Cano tells of a priest who believed whatever was printed, and criticizes the circulation of devotional books on the mysteries among the people. Even great men have taken in popular rumours about miracles: the Golden Legend has monsters rather than miracles, Bede and Gregory reported some uncertain ones, and Vincent of Beauvais and Antoninus copied everything without weighing it.",
+    "claims": [
+      "Historians who select and judge with severity and prudence are to be preferred.",
+      "Even holy and learned authors have sometimes reported popular rumours of miracles.",
+      "Vincent of Beauvais and Antoninus did not weigh the sources that they copied."
+    ],
+    "concepts": [
+      "prudentia historici",
+      "iudicium",
+      "credulitas",
+      "miracula",
+      "Legenda aurea",
+      "Vincentius Bellovacensis",
+      "Antoninus Florentinus",
+      "rumor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e2160"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e3060": {
+    "summary": "Third rule: the historian to whom the Church gives authority is to be believed, and the one from whom she takes it is not. Lists those whom Gelasius accepted: Jerome's lives of the hermits, the acts of Silvester, Orosius and Eusebius's chronicle.",
+    "claims": [
+      "The Church's judgment of a historian is a rule for theologians."
+    ],
+    "concepts": [
+      "iudicium ecclesiae",
+      "decretum Gelasianum",
+      "auctor probatus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e2814"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e3086": {
+    "summary": "Lists the works that Gelasius rejected and explains why he both kept and called apocryphal the history of Eusebius: the letter of Jesus to Abgar, the use of Clement of Alexandria and the praise of Origen. The two judgments do not conflict.",
+    "claims": [],
+    "concepts": [
+      "decretum Gelasianum",
+      "apocrypha",
+      "Eusebius",
+      "Origenes",
+      "Abgarus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e3060"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e3171": {
+    "summary": "Adds Eusebius's Arianism, proved from the seventh synod and Jerome, as a reason to distrust him: heretics adapt events as well as doctrines to their sect. For the same reason Carion's history should be rejected. Apart from Abgar and the praise of Origen, Eusebius's history deserves belief, and his chronicle is a work of admirable diligence, though not without errors.",
+    "claims": [
+      "Heretics distort historical events as well as doctrine to support their sect.",
+      "Eusebius's history is trustworthy apart from certain matters in which he favoured Origen and the Arians."
+    ],
+    "concepts": [
+      "Eusebius",
+      "Ariani",
+      "haeretici",
+      "iudicium ecclesiae",
+      "Carion",
+      "chronica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e3086",
+        "Z4Yt34-d1e1038-d1e4896"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e3397": {
+    "summary": "Considers Sozomen, whom Gregory condemns for lying and for praising Theodore of Mopsuestia. The second charge is not borne out by the books now printed; and at the council of Florence Andreas appealed to his history. Announces an answer to this last difficulty.",
+    "claims": [],
+    "concepts": [
+      "Sozomenus",
+      "Theodorus Mopsuestenus",
+      "Gregorius Magnus",
+      "concilium Florentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e3060"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1049-d1e3469": {
+    "summary": "Suggests that Gregory wrote Sozomen by a slip of memory for Theodoret, in whom the praise of Theodore is found. Socrates is also liked less, for favouring Origen and Nestorius. Concludes that these rules are for the less skilled; a sharp judge can often recognize sincerity or deceit in the writing itself, and can see what does not suit the person described, as in the legends of Thomas and John. The rules do not cover every judgment in history.",
+    "claims": [
+      "Gregory probably named Sozomen by mistake for Theodoret.",
+      "A prudent judge can often recognize truth or falsehood from the manner of the writing.",
+      "No set of rules covers every historical judgment."
+    ],
+    "concepts": [
+      "Theodoretus",
+      "Socrates historicus",
+      "argumentum internum",
+      "decorum",
+      "iudicium",
+      "regulae historiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1049-d1e3397"
+      ]
+    }
+  }
+}

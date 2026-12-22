@@ -1,0 +1,103 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:03:44Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e1027.xml"
+  },
+  "Z4Yt34-d1e1027": {
+    "summary": "Book 11, chapter 4 gives Cano's doctrine of historical testimony. Belief in others is natural and necessary to human life. A single historian outside Scripture is never certain; a serious one gives a probable argument; and the agreement of all approved historians gives certainty, strong enough to serve as a premise of theological conclusions such as the Roman bishop's succession to Peter.",
+    "claims": [
+      "Human life depends on belief in the testimony of others.",
+      "A trustworthy historian gives a probable argument.",
+      "The agreement of all approved historians gives a certain argument, on which theological conclusions can rest."
+    ],
+    "concepts": [
+      "fides humana",
+      "testimonium",
+      "consensus historicorum",
+      "certitudo",
+      "argumentum probabile",
+      "praemissa historica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1027-d1e109",
+        "Z4Yt34-d1e1027-d1e116",
+        "Z4Yt34-d1e1027-d1e314"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1027-d1e109": {
+    "summary": "Printed title of the chapter: stating that the authority of human history is sometimes probable and sometimes even certain.",
+    "claims": [],
+    "concepts": [
+      "historia humana",
+      "argumentum probabile",
+      "certitudo"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1027"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1027-d1e116": {
+    "summary": "Lays down as a foundation that men must believe men. Without such trust friendship, family and society would perish, and no art could be learned; faith comes first and knowledge follows, and nature has put into human minds an inclination to believe. First conclusion: apart from the sacred authors no single historian is certain in theology. Second: serious and trustworthy historians give a probable argument, both for confirming theology's own doctrines and for refuting errors. To believe too quickly and to be too slow in believing are both faults, and the second is worse against several approved witnesses.",
+    "claims": [
+      "Human life and learning are impossible unless men believe one another.",
+      "There is a natural inclination in men to believe.",
+      "No single historian outside the sacred authors gives theology a certain argument.",
+      "Trustworthy historians give a probable argument."
+    ],
+    "concepts": [
+      "fides humana",
+      "inclinatio ad credendum",
+      "societas humana",
+      "argumentum probabile",
+      "testimonium",
+      "auctores sacri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e816"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1027-d1e314": {
+    "summary": "Third conclusion: when all approved and serious historians agree on the same event, their authority gives a certain argument, by which even doctrines of theology can be established with firm reasoning. The examples are Peter's see and martyrdom at Rome, from which with other premises it follows that the Roman bishop succeeds him, and the meeting of the council of Nicaea under Silvester, from which it follows that its definitions are certain. What cannot be denied without obstinacy and folly is certain among men, as it is certain that elephants exist to one who has not seen them.",
+    "claims": [
+      "The agreement of all approved historians on an event gives a certain argument.",
+      "Doctrines of theology can be established from a historical premise that is certain in this way.",
+      "What cannot be denied without obstinacy and folly is certain among men."
+    ],
+    "concepts": [
+      "consensus historicorum",
+      "certitudo",
+      "fides humana",
+      "praemissa historica",
+      "successio Petri",
+      "concilium Nicaenum",
+      "conclusio theologica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1027-d1e116",
+        "Z4Yt34-d1e632-d1e1118",
+        "Z4Yt34-d1e632-d1e1245"
+      ]
+    }
+  }
+}

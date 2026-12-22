@@ -1,0 +1,892 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:05:18Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e1038.xml"
+  },
+  "Z4Yt34-d1e1038": {
+    "summary": "Book 11, chapter 5 answers the first fourteen arguments against history, at great length. Its rules matter more than its solutions. Conjectures of interpreters are not historical testimony. Agreement gives certainty only if the first source spoke with certainty. Scripture does not assert popular errors, though it uses popular speech. Copyists have corrupted numbers in the Hebrew, Greek and Latin copies, and whether a given number is corrupt is not a question of faith. A pope who uses a story does not define it. The cases include the genealogy of Christ, the Magi, the seventy years, the 480 years before the temple and the donation of Constantine.",
+    "claims": [
+      "Agreement among historians is certain only if their source is certain.",
+      "Conjectures of interpreters are not historical testimony.",
+      "Numbers in the copies of Scripture may be corrupt, and whether one is so is not a question of faith.",
+      "The use of a story by a pope is not its approval."
+    ],
+    "concepts": [
+      "consensus historicorum",
+      "coniectura",
+      "lex historiae",
+      "error librariorum",
+      "chronologia",
+      "approbatio pontificum",
+      "donatio Constantini",
+      "quaestio fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1038-d1e109",
+        "Z4Yt34-d1e1038-d1e116",
+        "Z4Yt34-d1e1038-d1e149",
+        "Z4Yt34-d1e1038-d1e160",
+        "Z4Yt34-d1e1038-d1e437",
+        "Z4Yt34-d1e1038-d1e641",
+        "Z4Yt34-d1e1038-d1e709",
+        "Z4Yt34-d1e1038-d1e811",
+        "Z4Yt34-d1e1038-d1e846",
+        "Z4Yt34-d1e1038-d1e1113",
+        "Z4Yt34-d1e1038-d1e1314",
+        "Z4Yt34-d1e1038-d1e1577",
+        "Z4Yt34-d1e1038-d1e1725",
+        "Z4Yt34-d1e1038-d1e1803",
+        "Z4Yt34-d1e1038-d1e2150",
+        "Z4Yt34-d1e1038-d1e2231",
+        "Z4Yt34-d1e1038-d1e2315",
+        "Z4Yt34-d1e1038-d1e2532",
+        "Z4Yt34-d1e1038-d1e2790",
+        "Z4Yt34-d1e1038-d1e2834",
+        "Z4Yt34-d1e1038-d1e3205",
+        "Z4Yt34-d1e1038-d1e3387",
+        "Z4Yt34-d1e1038-d1e3438",
+        "Z4Yt34-d1e1038-d1e3510",
+        "Z4Yt34-d1e1038-d1e3740",
+        "Z4Yt34-d1e1038-d1e3920",
+        "Z4Yt34-d1e1038-d1e3968",
+        "Z4Yt34-d1e1038-d1e3979",
+        "Z4Yt34-d1e1038-d1e3991",
+        "Z4Yt34-d1e1038-d1e3998",
+        "Z4Yt34-d1e1038-d1e4005",
+        "Z4Yt34-d1e1038-d1e4023",
+        "Z4Yt34-d1e1038-d1e4030",
+        "Z4Yt34-d1e1038-d1e4037",
+        "Z4Yt34-d1e1038-d1e4051",
+        "Z4Yt34-d1e1038-d1e4067",
+        "Z4Yt34-d1e1038-d1e4083",
+        "Z4Yt34-d1e1038-d1e4092",
+        "Z4Yt34-d1e1038-d1e4099",
+        "Z4Yt34-d1e1038-d1e4329",
+        "Z4Yt34-d1e1038-d1e4519",
+        "Z4Yt34-d1e1038-d1e4613",
+        "Z4Yt34-d1e1038-d1e4756",
+        "Z4Yt34-d1e1038-d1e4839",
+        "Z4Yt34-d1e1038-d1e4896"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e109": {
+    "summary": "Printed title of the chapter: replying to the arguments of chapter 3.",
+    "claims": [],
+    "concepts": [
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e116": {
+    "summary": "Begins the reply to the first argument, on Joseph's two fathers. Not only Osiander but some Catholics call Africanus's account a fiction, and the author of the Questions on the Old and New Testament already found it improbable. Their reasons follow.",
+    "claims": [],
+    "concepts": [
+      "genealogia Christi",
+      "Africanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e206"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e149": {
+    "summary": "First reason of the critics: no example in Hebrew writings shows such a first-born called the son of the dead man.",
+    "claims": [],
+    "concepts": [
+      "lex leviratus",
+      "genealogia Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e160": {
+    "summary": "Second reason: the law binds only brothers of one father living together, and Jacob and Heli were not such. Cano prefers the common opinion, but thinks it also probable that Heli was Joseph's father-in-law, so that Luke gives Mary's line. He answers Osiander from Ruth and Genesis: 'brothers' includes kinsmen. The common account is still not certain, even though all repeat it, because Africanus, from whom they had it, reported it only as hearsay. Agreement of many who depend on one hesitant source adds no certainty.",
+    "claims": [
+      "The agreement of many historians does not give certainty if their common source reported the matter as uncertain.",
+      "It is probable but not certain that Joseph had one father by nature and another by law."
+    ],
+    "concepts": [
+      "genealogia Christi",
+      "lex leviratus",
+      "consensus historicorum",
+      "auditus",
+      "certitudo",
+      "Africanus",
+      "Osiander"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e116",
+        "Z4Yt34-d1e1038-d1e149",
+        "Z4Yt34-d1e1027-d1e314"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e437": {
+    "summary": "Reply to the second argument: that Joseph had children by an earlier wife was a conjecture of interpreters and not a historical report. It was made to reconcile the gospel's 'brothers of the Lord' with Mary's perpetual virginity. Jerome found a better explanation: they were sons of another Mary, the wife of Clopas, and so cousins. Different opinions in interpreting Scripture do not weaken the credit of history.",
+    "claims": [
+      "The Lord's brothers were more probably his cousins, sons of Mary the wife of Clopas.",
+      "A conjecture of interpreters is not historical testimony."
+    ],
+    "concepts": [
+      "fratres Domini",
+      "coniectura",
+      "virginitas Mariae",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e251"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e641": {
+    "summary": "Reply to the third argument: Herodias was the daughter of Aristobulus, as Josephus says. Jerome was misled by an uncertain source or by Rufinus's faulty Latin version of Eusebius, in which the name was wrongly added.",
+    "claims": [
+      "Jerome's mistake about Herodias came from Rufinus's faulty translation of Eusebius."
+    ],
+    "concepts": [
+      "Herodias",
+      "Rufinus",
+      "emendatio textus",
+      "Iosephus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e282"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e709": {
+    "summary": "Reply to the fourth argument: no historian claims to have seen, or heard from witnesses, that the Magi were kings. The opinion rests on probable conjecture from the Psalms and not on history, so that its truth or falsity does not affect history's authority. The people should be left in this probable and old belief.",
+    "claims": [
+      "That the Magi were kings rests on probable conjecture and not on historical testimony.",
+      "It is unwise to disturb the people in an old and probable belief."
+    ],
+    "concepts": [
+      "Magi",
+      "coniectura",
+      "testimonium",
+      "opinio popularis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e315"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e811": {
+    "summary": "Reply to the fifth argument: the Church's old tradition that the Magi came on the thirteenth day has two grounds in the gospel. The first is Matthew's 'when he was born, behold', which would not be said of an event two years later.",
+    "claims": [],
+    "concepts": [
+      "Magi",
+      "traditio ecclesiae",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e374"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e846": {
+    "summary": "Completes the first ground and gives the second, that Christ was not in Bethlehem after the purification. Several lines are damaged. Then answers Epiphanius: Mary's poor offering showed modesty; Herod widened the age as he widened the place, or delayed the killing because of a journey to Rome; the star may have appeared before the birth; and the 'East' may be near enough to be reached in ten days.",
+    "claims": [
+      "The Magi probably came to Christ on the thirteenth day after his birth."
+    ],
+    "concepts": [
+      "Magi",
+      "chronologia",
+      "Epiphanius",
+      "stella",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e811"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e1113": {
+    "summary": "Reply to the sixth argument, on the day of the wedding at Cana. Epiphanius is careless about dates and here gives no evidence. Cano holds with Maximus that the wedding took place a full year after the baptism, and sets out the case against this from John's sequence of days and from the number of Passovers. In probable or doubtful matters he prefers the common belief of the Church's old history.",
+    "claims": [
+      "Epiphanius is an unreliable authority on dates."
+    ],
+    "concepts": [
+      "nuptiae Canae",
+      "chronologia",
+      "Epiphanius",
+      "traditio ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e435"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e1314": {
+    "summary": "Continues the preceding sentence and answers the objections: in the year after his baptism Christ taught privately and not in public; John does not say that few days passed between baptism and wedding; and the feast of John 5 was a winter feast and not a Passover, as Cajetan saw, so that three years of teaching include one private and two public.",
+    "claims": [
+      "Christ taught privately for a year before he began to preach in public."
+    ],
+    "concepts": [
+      "chronologia",
+      "praedicatio Christi",
+      "pascha",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e1113"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e1577": {
+    "summary": "Reply to the seventh argument. Jerome's 'law of history' does not mean that it is enough for an author to report what the people falsely believe; on that rule all of Scripture's history could be denied. Some popular opinions can only be expressed by false words, and sacred authors give these in the people's name. Others use words that are true in some ordinary sense, as when Joseph is called Christ's father, and only here is it the law of history to speak with the people.",
+    "claims": [
+      "Scripture never asserts what is false in accommodation to popular opinion.",
+      "The sacred writers may use popular expressions when these are true in some sense."
+    ],
+    "concepts": [
+      "lex historiae",
+      "opinio vulgi",
+      "veritas scripturae",
+      "mendacium",
+      "modus loquendi",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e435"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e1725": {
+    "summary": "Reply to the eighth argument: Jerome should not have laughed at the tradition of Adam's burial at Calvary. 'Adam' in Joshua 14 is a common and not a proper noun. In avoiding popular credulity excellent men sometimes fall into the opposite fault of disbelief.",
+    "claims": [
+      "To disbelieve where there is no fault in believing is itself a fault.",
+      "It is probable that Adam was buried at Calvary."
+    ],
+    "concepts": [
+      "credulitas",
+      "incredulitas",
+      "sepulchrum Adami",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e496"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e1803": {
+    "summary": "Reply to the ninth argument, a very hard question on the seventy years. Sets out the case for ending them in Cyrus's first year (Jeremiah, Chronicles, Ezra) and for ending them in the second year of Darius (Zechariah; the years of desolation), with the difficulties of Mordecai's age and the conflicting reckonings of Josephus, Berosus and the false Metasthenes.",
+    "claims": [],
+    "concepts": [
+      "septuaginta anni",
+      "chronologia",
+      "Mardochaeus",
+      "Iosephus",
+      "Berosus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e528"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e2150": {
+    "summary": "Continues the survey: Jews and Nicholas of Lyra invent reckonings without evidence; and the authorities differ on whether Belshazzar was son, grandson or great-grandson of Nebuchadnezzar. In so obscure a matter the reader should expect only a probable opinion.",
+    "claims": [],
+    "concepts": [
+      "septuaginta anni",
+      "chronologia",
+      "Balthasar",
+      "opinio probabilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e1803"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e2231": {
+    "summary": "First conclusion: the seventy years must be counted from the desolation in Nebuchadnezzar's nineteenth year, and not from the deportation of Jeconiah, against Cajetan.",
+    "claims": [
+      "The seventy years are to be counted from the destruction of Jerusalem."
+    ],
+    "concepts": [
+      "septuaginta anni",
+      "desolatio",
+      "transmigratio",
+      "Caietanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e1803"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e2315": {
+    "summary": "Second and third conclusions: more than thirty years passed between the desolation and Cyrus, since Nebuchadnezzar alone lived twenty-six more, which refutes Eusebius; and the seventy years were completed in Cyrus's first year. An attempt to reconcile the opinions by two different periods of seventy years fails.",
+    "claims": [
+      "The seventy years of desolation ended in the first year of Cyrus.",
+      "Eusebius's reckoning of thirty years from the desolation to Cyrus is false."
+    ],
+    "concepts": [
+      "septuaginta anni",
+      "chronologia",
+      "Eusebius",
+      "Cyrus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e2231"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e2532": {
+    "summary": "Answers the text of Zechariah: the angel's words are a question or a complaint and not a statement, as other passages of the prophets and of Paul show. That the temple remained unfinished under Darius proves nothing, because the seventy years ended when leave to return was given and not when the building was finished.",
+    "claims": [
+      "The angel in Zechariah complains that the seventy years have passed, and does not say that they end in that year."
+    ],
+    "concepts": [
+      "septuaginta anni",
+      "interrogatio",
+      "interpretatio scripturae",
+      "Zacharias"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e2315"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e2790": {
+    "summary": "Begins the answer about Mordecai's great age: some men may have kept their strength much longer than others of their time.",
+    "claims": [],
+    "concepts": [
+      "Mardochaeus",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e2532"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e2834": {
+    "summary": "Continues with other answers: Mordecai's parents and not he himself may have been deported; or Ahasuerus was Astyages or Cyaxares, before Cyrus. Josephus's inconsistent numbers are copyists' errors. The tenth argument is then answered: Haggai does not say that the foundations were laid in the second year of Darius, but tells the people to consider the time from their laying.",
+    "claims": [
+      "Inconsistent numbers in Josephus are probably due to copyists."
+    ],
+    "concepts": [
+      "Mardochaeus",
+      "Assuerus",
+      "Iosephus",
+      "error librariorum",
+      "templum secundum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e2790",
+        "Z4Yt34-d1e1015-d1e528"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3205": {
+    "summary": "On the eleventh argument, rejects several opinions about the Artaxerxes who ordered the temple to be built: that the name was common to all Persian kings, that he was Xerxes son of Darius, or that he was Darius the Mede.",
+    "claims": [],
+    "concepts": [
+      "Artaxerxes",
+      "templum secundum",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e570"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3387": {
+    "summary": "First solution: Artaxerxes Longimanus is meant, and Scripture speaks by anticipation, since the temple was completed in its ornament and worship under him by Ezra and Nehemiah.",
+    "claims": [],
+    "concepts": [
+      "Artaxerxes",
+      "anticipatio",
+      "templum secundum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3205"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3438": {
+    "summary": "Second solution: the words 'and Artaxerxes' may be a marginal note that entered the text, as has happened elsewhere in the Latin and could happen in the Hebrew. Josephus, who names only Cyrus and Darius, supports this.",
+    "claims": [
+      "A marginal note may have entered the Hebrew text as well as the Latin."
+    ],
+    "concepts": [
+      "glossa marginalis",
+      "error librariorum",
+      "textus Hebraicus",
+      "emendatio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3205"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3510": {
+    "summary": "Begins the reply to the twelfth argument, on the 480 years, with the observation that numbers are very easily corrupted by copyists, in sacred books as well as in profane. Examples are the years of Asa and Baasha, the age of Joachin, Saul's 'one year', and the numbers of captives in Jeremiah 52. The faults are found in Hebrew and Greek copies as well as in Latin.",
+    "claims": [
+      "Numbers in the copies of Scripture have sometimes been corrupted by copyists.",
+      "The Hebrew and Greek copies have such faults as well as the Latin."
+    ],
+    "concepts": [
+      "error librariorum",
+      "numeri scripturae",
+      "textus Hebraicus",
+      "Vulgata",
+      "emendatio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e581"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3740": {
+    "summary": "Continues with the numbers of the three captivities, corrected after Rabanus or explained with Josephus; admits that this has been a digression; and comes to the 480 years between the exodus and the temple, a number found in all copies but open to doubt.",
+    "claims": [],
+    "concepts": [
+      "numeri scripturae",
+      "captivitas Babylonica",
+      "quadringenti octoginta anni"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3510"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3920": {
+    "summary": "First arguments against the number 480: Josephus counts 592 years, and says that the judges alone ruled for more than 500.",
+    "claims": [],
+    "concepts": [
+      "quadringenti octoginta anni",
+      "Iosephus",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3740"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3968": {
+    "summary": "Begins the reckoning from Scripture with Moses's forty years.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "Moyses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3920"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3979": {
+    "summary": "Continues the reckoning: eight years of servitude to the king of Mesopotamia.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "interregnum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3968"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3991": {
+    "summary": "Continues the reckoning: Othniel, forty years.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "iudices"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3979"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e3998": {
+    "summary": "Continues the reckoning: eighteen years of servitude to Moab.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "interregnum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3991"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4005": {
+    "summary": "Continues the reckoning: Ehud, eighty years; servitude to Canaan, twenty; Barak and Deborah, forty.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "iudices"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3998"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4023": {
+    "summary": "Continues the reckoning: seven years under Midian.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "interregnum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4005"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4030": {
+    "summary": "Continues the reckoning: Gideon, forty years.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "iudices"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4023"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4037": {
+    "summary": "Continues the reckoning: Abimelech, Tola, Jair and eighteen years under the Philistines and Ammonites.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "iudices"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4030"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4051": {
+    "summary": "Continues the reckoning: Jephthah, Ibzan, Elon, Abdon and forty years under the Philistines.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "iudices"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4037"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4067": {
+    "summary": "Continues the reckoning: Samson, Eli and Saul.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "iudices",
+      "Saul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4051"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4083": {
+    "summary": "Continues the reckoning: David, forty years.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "David"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4067"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4092": {
+    "summary": "Ends the reckoning with the fourth year of Solomon, when the temple was begun.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "Salomon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4083"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4099": {
+    "summary": "Gives the total as 574 years, without Joshua, Shamgar and Samuel. Paul's 450 years for the judges in the Greek text of Acts give the same total, and Cajetan's wish to correct Acts begs the question. Lyra and Tostado keep 480 only by absurdly counting the years of servitude as years of peace.",
+    "claims": [
+      "The years given in Scripture for the judges and kings add up to more than 480.",
+      "The years of servitude cannot be counted among the years in which the land had rest."
+    ],
+    "concepts": [
+      "quadringenti octoginta anni",
+      "chronologia",
+      "interregnum",
+      "Paulus",
+      "Caietanus",
+      "Abulensis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e3920",
+        "Z4Yt34-d1e1038-d1e4092"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4329": {
+    "summary": "Adds Jephthah's three hundred years, which give the same 574, and a rule: a number reached by several independent ways is most certain. Against this stand all the copies and all authors, though Eusebius, Bede and Cajetan defend 480 only by arbitrary changes. Cano then offers his own view.",
+    "claims": [
+      "A number reached by several independent calculations is to be accepted as true."
+    ],
+    "concepts": [
+      "quadringenti octoginta anni",
+      "chronologia",
+      "Eusebius",
+      "Beda",
+      "consensus codicum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4099"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4519": {
+    "summary": "Cano's solution. Whether the number 480 is a copyist's error is not a question of faith or religion, and whoever says that more than 500 years passed is not to be refuted as if it were. He then proposes that the author of Kings left out the years without a judge and counted only those of leaders, judges and kings. The recorded years leave fifty-eight for Joshua, Shamgar, Samuel and Saul.",
+    "claims": [
+      "Whether a number in the received copies of Scripture is a copyist's error is not a question of faith.",
+      "The author of Kings probably counted only the years of judges and kings, leaving out the interregna."
+    ],
+    "concepts": [
+      "quaestio fidei",
+      "error librariorum",
+      "quadringenti octoginta anni",
+      "interregnum",
+      "numeri scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4329"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4613": {
+    "summary": "Divides the remaining years between Joshua and Samuel. Since Scripture sometimes leaves out small numbers, eight or nine more years may be added, which allows seventeen for Joshua and ten for Samuel. The argument from disagreement among historians does not harm history, since where they differ none of them binds.",
+    "claims": [
+      "Scripture sometimes gives round numbers and leaves out smaller ones.",
+      "Where historians disagree, none of them compels assent."
+    ],
+    "concepts": [
+      "numeri scripturae",
+      "Iosue",
+      "Samuel",
+      "consensus historicorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4519"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4756": {
+    "summary": "Reply to the thirteenth argument: Cano will not defend every story read in church. Some fables are still welcomed by the people and by churchmen, and the bishops need care and prudence. But those who correct the breviary have changed the office so much that little of the old form is left. That some legends are false does not take away belief from all; most are credible and some certain. Mockery of bishops and monks is unworthy.",
+    "claims": [
+      "Not all stories read in the Church's office are true, but this does not discredit all of them.",
+      "The Church's office should not be reformed so far that its ancient form is lost."
+    ],
+    "concepts": [
+      "legendae sanctorum",
+      "officium divinum",
+      "reformatio breviarii",
+      "apocrypha",
+      "Omnia probate"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e603"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4839": {
+    "summary": "Begins the reply to the fourteenth argument with a principle: popes' use of a story in letters and decrees is not an approval of it. To persuade is one office and to define another, and whoever persuades may use what is only likely or commonly believed.",
+    "claims": [
+      "A pope who uses a story in a decree does not thereby approve it by the judgment of the Apostolic See.",
+      "To persuade and to define are different offices."
+    ],
+    "concepts": [
+      "approbatio pontificum",
+      "usurpatio historiae",
+      "definitio",
+      "persuasio",
+      "auctoritas pontificis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e636",
+        "Z4Yt34-d1e632-d1e416"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1038-d1e4896": {
+    "summary": "Applies this to Constantine. On the donation Cano gives the evidence against it, the silence of the ancient historians and the mark of 'Palea' in the canon law, but answers that the pope's right to Rome does not depend on it, since another ruler or long possession could have given it. The leprosy has no approved ancient witness, and to deny it harms neither popes nor historians. On the baptism he sides with the Roman tradition against Eusebius, whom he suspects of inventing the baptism at Nicomedia to favour the Arians.",
+    "claims": [
+      "The pope's right to Rome does not depend on the donation of Constantine.",
+      "No approved ancient author reports Constantine's leprosy.",
+      "Constantine was more probably baptized at Rome by Silvester than at Nicomedia.",
+      "Historians who have broken faith with God lose their authority in human faith."
+    ],
+    "concepts": [
+      "donatio Constantini",
+      "praescriptio",
+      "baptismus Constantini",
+      "Eusebius",
+      "Ariani",
+      "Laurentius Valla",
+      "fides humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1038-d1e4839"
+      ]
+    }
+  }
+}

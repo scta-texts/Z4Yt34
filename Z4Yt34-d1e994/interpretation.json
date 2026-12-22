@@ -1,0 +1,57 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:03:44Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e994.xml"
+  },
+  "Z4Yt34-d1e994": {
+    "summary": "Book 11, chapter 1 is a personal introduction to the last locus. Cano mourns the patron and spiritual father at whose order he wrote, and explains why he goes on.",
+    "claims": [],
+    "concepts": [
+      "dedicatio",
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e994-d1e109",
+        "Z4Yt34-d1e994-d1e129"
+      ]
+    }
+  },
+  "Z4Yt34-d1e994-d1e109": {
+    "summary": "Printed title of Book 11, on the authority of human history, the last of the loci, with the heading of the first chapter.",
+    "claims": [],
+    "concepts": [
+      "historia humana",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e994-d1e129": {
+    "summary": "Personal preface: news of the death at Vienna of the 'father' to whom the work was dedicated interrupted Cano's writing. The work, once a pleasure, became hard; but he resolved to finish the last locus so that what was well begun should not be lost, and still writes for the same man, who now helps him from heaven.",
+    "claims": [],
+    "concepts": [
+      "dedicatio",
+      "luctus",
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e883-d1e143"
+      ]
+    }
+  }
+}

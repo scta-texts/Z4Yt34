@@ -1,0 +1,69 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:03:44Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e1004.xml"
+  },
+  "Z4Yt34-d1e1004": {
+    "summary": "Book 11, chapter 2 argues that history is indispensable to theology: for deciding questions that turn on facts, for explaining Scripture, for answering pagans and for giving examples. Among the errors that Cano attributes to ignorance of history is Sepulveda's argument for war in the New World.",
+    "claims": [
+      "The theologian needs both sacred and secular history."
+    ],
+    "concepts": [
+      "historia humana",
+      "interpretatio scripturae",
+      "utilitas",
+      "bellum iustum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1004-d1e109",
+        "Z4Yt34-d1e1004-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1004-d1e109": {
+    "summary": "Printed title of the chapter: on the usefulness of human history for theology.",
+    "claims": [],
+    "concepts": [
+      "historia humana",
+      "utilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1004"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1004-d1e116": {
+    "summary": "Shows how necessary history is to the theologian. A theological dispute sometimes turns on a past event. Ignorance has led to errors, for example about Trajan's release from hell, the date of John Damascene, and Sepulveda's use of a letter of Gregory to justify war against the peoples of the New World, though the enemies in question were Arians and Donatists hostile to the Church. Pagan history also helps to explain Scripture: Erasmus limited the darkness at the crucifixion to Judea because he did not know Phlegon's testimony. The Fathers used it against pagans, and preachers and disputants need it for examples.",
+    "claims": [
+      "History is necessary to the theologian, because theological questions sometimes depend on a past event.",
+      "Many places of Scripture cannot be explained without a knowledge of human history.",
+      "Gregory's praise of Gennadius does not justify war against the peoples of the New World."
+    ],
+    "concepts": [
+      "historia humana",
+      "interpretatio scripturae",
+      "bellum iustum",
+      "barbari novi orbis",
+      "Ioannes Damascenus",
+      "tenebrae in passione",
+      "exempla"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

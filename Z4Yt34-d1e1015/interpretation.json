@@ -1,0 +1,355 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:03:44Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e1015.xml"
+  },
+  "Z4Yt34-d1e1015": {
+    "summary": "Book 11, chapter 3 sets out eighteen arguments against the authority of history. Most are cases in which respected tradition seems false or disputed, from the genealogy of Christ and the Magi to the donation of Constantine; others attack the historians, sacred and secular, one by one. The last is a matter of principle: human faith can be false, and so cannot support a theological argument.",
+    "claims": [],
+    "concepts": [
+      "historia humana",
+      "fides humana",
+      "certitudo",
+      "traditio",
+      "auctor probatus",
+      "chronologia"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e1015-d1e109",
+        "Z4Yt34-d1e1015-d1e118",
+        "Z4Yt34-d1e1015-d1e188",
+        "Z4Yt34-d1e1015-d1e206",
+        "Z4Yt34-d1e1015-d1e251",
+        "Z4Yt34-d1e1015-d1e282",
+        "Z4Yt34-d1e1015-d1e315",
+        "Z4Yt34-d1e1015-d1e374",
+        "Z4Yt34-d1e1015-d1e435",
+        "Z4Yt34-d1e1015-d1e496",
+        "Z4Yt34-d1e1015-d1e528",
+        "Z4Yt34-d1e1015-d1e570",
+        "Z4Yt34-d1e1015-d1e581",
+        "Z4Yt34-d1e1015-d1e603",
+        "Z4Yt34-d1e1015-d1e636",
+        "Z4Yt34-d1e1015-d1e658",
+        "Z4Yt34-d1e1015-d1e711",
+        "Z4Yt34-d1e1015-d1e729",
+        "Z4Yt34-d1e1015-d1e816"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e109": {
+    "summary": "Printed title of the chapter: containing the arguments against the authority of human history.",
+    "claims": [],
+    "concepts": [
+      "historia humana",
+      "auctoritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e118": {
+    "summary": "Warns that an easy subject contains very hard questions: what authority history has in theology, and which authors are to be believed. The judge should have a perfect memory of antiquity and great prudence, which Cano does not claim.",
+    "claims": [],
+    "concepts": [
+      "historia humana",
+      "auctor probatus",
+      "iudicium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e1015-d1e188": {
+    "summary": "Gives the plan of the book: arguments against history, the kinds of argument drawn from it, which authors are to be approved, and replies.",
+    "claims": [],
+    "concepts": [
+      "divisio",
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e206": {
+    "summary": "First argument: nearly all the Fathers accept Africanus's report that Joseph was son of Jacob by nature and of Heli by law, but Osiander claims to have proved it a fiction.",
+    "claims": [],
+    "concepts": [
+      "genealogia Christi",
+      "Africanus",
+      "Osiander",
+      "lex leviratus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e251": {
+    "summary": "Second argument: Eusebius, Epiphanius, Ambrose and Hilary say that Joseph had sons by an earlier wife, whereas Jerome rejects this as apocryphal raving.",
+    "claims": [],
+    "concepts": [
+      "fratres Domini",
+      "Ioseph",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e282": {
+    "summary": "Third argument: Jerome, Bede and the Latin Eusebius make Herodias daughter of King Aretas, against Josephus. If such reports can be rejected, no human history can create belief.",
+    "claims": [],
+    "concepts": [
+      "Herodias",
+      "Iosephus",
+      "fides historiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e315": {
+    "summary": "Fourth argument: a long line of authors says that the Magi were kings, and yet this common tradition has no authority in the Church and recent writers probably deny it.",
+    "claims": [],
+    "concepts": [
+      "Magi",
+      "traditio communis",
+      "fides historiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e374": {
+    "summary": "Fifth argument: nearly all say that the Magi came on the thirteenth day after Christ's birth, but Epiphanius puts it two years later, with support from the offering of doves, Herod's killing of boys of two years, and the length of the journey.",
+    "claims": [],
+    "concepts": [
+      "Magi",
+      "chronologia",
+      "Epiphanius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e315"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e435": {
+    "summary": "Sixth and seventh arguments: tradition and Epiphanius disagree on the day of the wedding at Cana; and Jerome says that the law of history is to write what the people believe even if it is false, as when Joseph is called the father of Jesus, so that every historical argument is doubtful.",
+    "claims": [],
+    "concepts": [
+      "lex historiae",
+      "opinio vulgi",
+      "nuptiae Canae",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e496": {
+    "summary": "Eighth argument: an old tradition has Adam buried under the place of the cross, but Jerome laughs at it as a fable.",
+    "claims": [],
+    "concepts": [
+      "sepulchrum Adami",
+      "traditio",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e528": {
+    "summary": "Ninth and tenth arguments: great authorities end the seventy years of desolation in the second year of Darius, against Scripture, which ends them with Cyrus; and Jerome says that the temple was begun under Darius, although Zerubbabel laid its foundations under Cyrus.",
+    "claims": [],
+    "concepts": [
+      "septuaginta anni",
+      "chronologia",
+      "templum secundum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e570": {
+    "summary": "Eleventh argument: historians say that Artaxerxes hindered the building of the temple, but Scripture says that he ordered it.",
+    "claims": [],
+    "concepts": [
+      "Artaxerxes",
+      "templum secundum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e528"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e581": {
+    "summary": "Twelfth argument: the years that historians give to Joshua's rule do not fit the 480 years from the exodus to the temple.",
+    "claims": [],
+    "concepts": [
+      "chronologia",
+      "Iosue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e603": {
+    "summary": "Thirteenth argument: stories told by all the churches, such as those of Cyricus and Julitta, Catherine, the eleven thousand virgins, the apostle Thomas, or Martha and Mary Magdalene, deserve no belief.",
+    "claims": [],
+    "concepts": [
+      "legendae sanctorum",
+      "apocrypha",
+      "historia ecclesiastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e636": {
+    "summary": "Fourteenth argument: the donation, leprosy and baptism of Constantine are approved by popes, and many learned men say that they are invented.",
+    "claims": [],
+    "concepts": [
+      "donatio Constantini",
+      "approbatio pontificum",
+      "historia ecclesiastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e603"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e658": {
+    "summary": "Fifteenth argument: no ecclesiastical historian is reliable. Philo's chronicle is full of lies, Josephus contradicts Scripture, Gelasius condemns Africanus and Eusebius, and Gregory condemns Sozomen.",
+    "claims": [],
+    "concepts": [
+      "Iosephus",
+      "Eusebius",
+      "Sozomenus",
+      "decretum Gelasianum",
+      "auctor probatus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e711": {
+    "summary": "Sixteenth argument: Innocent approved only ecclesiastical histories for deciding causes, and the council of Florence excluded Greek and Roman history.",
+    "claims": [],
+    "concepts": [
+      "historia profana",
+      "concilium Florentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e729": {
+    "summary": "Seventeenth argument: pagan history has no authority. The Berosus and Metasthenes published by Annius are forgeries; the Greeks are notorious liars; and the Romans wrote from partisanship.",
+    "claims": [],
+    "concepts": [
+      "Annius Viterbiensis",
+      "Berosus",
+      "historia Graeca",
+      "historia Romana",
+      "mendacium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e711"
+      ]
+    }
+  },
+  "Z4Yt34-d1e1015-d1e816": {
+    "summary": "Last and most general argument: human faith is not an intellectual virtue, since it is open to falsehood as much as to truth. Theology, which consists wholly in truth, cannot join it to its arguments, because a conclusion is no stronger than its weaker part. All men can deceive and be deceived, and no number of historians makes a certain argument.",
+    "claims": [],
+    "concepts": [
+      "fides humana",
+      "fides divina",
+      "virtus intellectualis",
+      "certitudo",
+      "testimonium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e1015-d1e188",
+        "Z4Yt34-d1e632-d1e1118"
+      ]
+    }
+  }
+}
