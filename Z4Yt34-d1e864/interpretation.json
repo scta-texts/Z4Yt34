@@ -1,0 +1,167 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e864.xml"
+  },
+  "Z4Yt34-d1e864": {
+    "summary": "Book 9, chapter 9 answers the arguments of chapter 2 against natural reason. The Fathers and Paul condemned the abuse of philosophy and false philosophy, not the discipline; Ecclesiastes teaches that learning is not man's end; and the apostles had by gift what others must learn. Philosophy adds nothing to the strength of revealed truth but protects it.",
+    "claims": [
+      "Scripture and the Fathers condemn the abuse of philosophy and not philosophy.",
+      "Philosophy defends revealed truth without making it stronger.",
+      "The happiness of this life lies in the love of God."
+    ],
+    "concepts": [
+      "philosophia",
+      "auctoritas et ratio",
+      "felicitas",
+      "vera philosophia",
+      "defensio fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e864-d1e109",
+        "Z4Yt34-d1e864-d1e118",
+        "Z4Yt34-d1e864-d1e342",
+        "Z4Yt34-d1e864-d1e982",
+        "Z4Yt34-d1e864-d1e1033",
+        "Z4Yt34-d1e864-d1e1038",
+        "Z4Yt34-d1e864-d1e1043",
+        "Z4Yt34-d1e864-d1e1048"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e109": {
+    "summary": "Printed number of the ninth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e864-d1e118": {
+    "summary": "Answers the arguments from the Fathers: they condemned not human learning but those who scorn simple believers with a promise of reason, who set philosophers above the gospel, as Cano saw in Italy, or who as priests spend too much time on secular books. Augustine himself says that the Church protects the weak in the fortress of authority and arms the learned with reason. The disciplines are handmaids to be kept in their place, and the Spanish rule that only gifted young men should study them is praised.",
+    "claims": [
+      "The Fathers condemned the abuse of philosophy and not philosophy itself.",
+      "The theologian must rely on both authority and reason.",
+      "Those who know nothing of nature are more to blame than those who study philosophy too much."
+    ],
+    "concepts": [
+      "auctoritas et ratio",
+      "ancilla theologiae",
+      "abusus philosophiae",
+      "patres",
+      "moderatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e342": {
+    "summary": "Answers the arguments from Scripture. Ecclesiastes calls all things vain in the sense that none gives man his end; Solomon thus corrects Aristotle, who placed the happiness of this life in contemplation, whereas it consists in the love of God. Paul condemns the Epicurean philosophy and not the true one, which was given by God. 'Knowledge puffs up' refers to apparent knowledge. The apostles did not learn these disciplines because the Spirit supplied them with all that they needed; we do not have that gift and must study.",
+    "claims": [
+      "Human learning is vain only in the sense that it does not give man his final end.",
+      "The happiness of this life consists in the love of God and not in contemplation.",
+      "Paul condemns false philosophy and not the true.",
+      "Because theologians do not have the apostles' gift, they need human learning."
+    ],
+    "concepts": [
+      "vanitas",
+      "felicitas",
+      "contemplatio",
+      "dilectio Dei",
+      "Aristoteles",
+      "vera philosophia",
+      "apostoli",
+      "scientia inflat"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e205",
+        "Z4Yt34-d1e793-d1e269"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e982": {
+    "summary": "Answers the last argument with Clement: the Saviour's teaching is perfect and needs nothing; philosophy does not make it stronger, but weakens sophistical attacks and is the fence of the vineyard. Faith is like bread, and learning like a relish.",
+    "claims": [
+      "Philosophy does not make the truth of faith stronger, but weakens the arguments against it."
+    ],
+    "concepts": [
+      "philosophia",
+      "perfectio doctrinae Christianae",
+      "defensio fidei",
+      "Clemens Alexandrinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e346"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e1033": {
+    "summary": "Fragment of the closing sentence of the book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e864-d1e982"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e1038": {
+    "summary": "Fragment of the closing sentence of the book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e864-d1e1033"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e1043": {
+    "summary": "Fragment of the closing sentence of the book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e864-d1e1038"
+      ]
+    }
+  },
+  "Z4Yt34-d1e864-d1e1048": {
+    "summary": "End of the closing sentence, with the printed note marking the end of the ninth book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e864-d1e1043"
+      ]
+    }
+  }
+}

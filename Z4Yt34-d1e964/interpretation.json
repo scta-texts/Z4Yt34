@@ -1,0 +1,62 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:51Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e964.xml"
+  },
+  "Z4Yt34-d1e964": {
+    "summary": "Book 10, chapter 9 gives civil law a most probable but not certain authority in theology, because just laws come from God through rulers and are tested by long use. Cano defends it against Vives, but not the pettifogging lawyers of his own time.",
+    "claims": [
+      "Civil law gives the theologian most probable arguments."
+    ],
+    "concepts": [
+      "ius civile",
+      "argumentum probabile",
+      "Ludovicus Vives"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e964-d1e109",
+        "Z4Yt34-d1e964-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e964-d1e109": {
+    "summary": "Printed number of the ninth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e964-d1e114": {
+    "summary": "Judges the strength of the argument from civil law: not certain but most probable, especially when a law has been approved by the use of a Christian state, since God provided the Roman laws through rulers. Vives, who tries to weaken their authority, is better at exposing faults than at restoring the disciplines; he does distinguish the ancient jurists from recent quibblers, whom Cano also excludes. The book ends with the transition to history.",
+    "claims": [
+      "An argument from civil law is most probable but not certain.",
+      "Laws approved by long use in a Christian state have the greater weight."
+    ],
+    "concepts": [
+      "ius civile",
+      "argumentum probabile",
+      "leges Romanae",
+      "Ludovicus Vives",
+      "usus reipublicae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e954-d1e114"
+      ]
+    }
+  }
+}

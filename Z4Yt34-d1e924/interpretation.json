@@ -1,0 +1,172 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:51Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e924.xml"
+  },
+  "Z4Yt34-d1e924": {
+    "summary": "Book 10, chapter 5 considers the authority of single philosophers, which is only probable. Cano prefers Aristotle to Plato, with Aquinas and the universities, but objects to interpreters who force him into agreement with the faith. He lists places in which Aristotle erred, on dreams, fortune, the incorruptible, God as the soul of the heaven, the movers' infinite power, providence and creation, though he knows that Aquinas usually defends him.",
+    "claims": [
+      "No single philosopher's authority is certain.",
+      "Aristotle is to be preferred but erred in many matters touching the faith."
+    ],
+    "concepts": [
+      "Aristoteles",
+      "Plato",
+      "auctoritas philosophorum",
+      "error Aristotelis",
+      "providentia",
+      "creatio ex nihilo"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e924-d1e109",
+        "Z4Yt34-d1e924-d1e114",
+        "Z4Yt34-d1e924-d1e327",
+        "Z4Yt34-d1e924-d1e340",
+        "Z4Yt34-d1e924-d1e391",
+        "Z4Yt34-d1e924-d1e435",
+        "Z4Yt34-d1e924-d1e444"
+      ]
+    }
+  },
+  "Z4Yt34-d1e924-d1e109": {
+    "summary": "Printed number of the fifth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e924-d1e114": {
+    "summary": "On single philosophers: their authority grows with their learning, but no one should bind himself to any of them, since all sometimes err. On the question who is first, Augustine prefers Plato and Aquinas Aristotle, as each was trained. Cano grants that Plato spoke more openly on immortality, providence, creation and rewards after death, but prefers Aristotle for his completeness, on condition that he is not always turned into a Christian against his text. In Italy he has heard of men who give Aristotle and Averroes the faith due to the apostles, from which have come denials of the soul's immortality and of providence. He will show places where Aristotle erred; on immortality he refers to Cajetan.",
+    "claims": [
+      "No single philosopher's authority is so great that one may never depart from it.",
+      "Aristotle is to be preferred to Plato, but his text should not be forced to agree with the faith.",
+      "Plato spoke more clearly than Aristotle on immortality, providence and creation."
+    ],
+    "concepts": [
+      "auctoritas philosophorum",
+      "Aristoteles",
+      "Plato",
+      "Averroes",
+      "immortalitas animae",
+      "providentia",
+      "Augustinus",
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e914-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e924-d1e327": {
+    "summary": "Aristotle's first error: in On Sleep and Waking he denies that God sends dreams, because he would send them to the wise and when awake.",
+    "claims": [
+      "Aristotle wrongly denied that God sends dreams."
+    ],
+    "concepts": [
+      "somnia",
+      "error Aristotelis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e924-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e924-d1e340": {
+    "summary": "Second and third errors: he withdraws matters of fortune from divine government, because they fall to the wicked and foolish; and he holds that whatever is incorruptible is ungenerated, from which it follows that the rational soul is either corruptible or eternal.",
+    "claims": [
+      "Aristotle's principle that everything incorruptible is ungenerated would make the soul either corruptible or eternal."
+    ],
+    "concepts": [
+      "fortuna",
+      "providentia",
+      "incorruptibile",
+      "ingenitum",
+      "anima rationalis",
+      "error Aristotelis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e924-d1e327"
+      ]
+    }
+  },
+  "Z4Yt34-d1e924-d1e391": {
+    "summary": "Fourth error: he defines God as an eternal and best animal, plays on the ambiguity of 'god' between the first mind and the heaven, and makes the prime mover the soul of the outermost sphere, as other minds are of theirs.",
+    "claims": [
+      "Aristotle made God the soul of the outermost heaven."
+    ],
+    "concepts": [
+      "Deus animal",
+      "motor primus",
+      "animatio caeli",
+      "error Aristotelis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e924-d1e340"
+      ]
+    }
+  },
+  "Z4Yt34-d1e924-d1e435": {
+    "summary": "Fifth error: he attributes infinite power to the intellectual movers of the heavens because they move through infinite time.",
+    "claims": [],
+    "concepts": [
+      "virtus infinita",
+      "intelligentiae",
+      "error Aristotelis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e924-d1e391"
+      ]
+    }
+  },
+  "Z4Yt34-d1e924-d1e444": {
+    "summary": "Sixth error and others: he hints that providence and rewards after death are fables invented to keep the people obedient, and holds that God cares for great things and neglects small ones. He denies God's freedom, recommends the exposure of deformed children and early abortion, and does not know creation from nothing or the resurrection. Clement and Epiphanius support this reading. Cano speaks with reserve because of Aquinas, who usually defends Aristotle, and asks only that he be read with caution or rejected in some points.",
+    "claims": [
+      "Aristotle treated providence and rewards after death as fables useful to the laws.",
+      "Aristotle did not recognize creation from nothing.",
+      "Aristotle must be read with caution."
+    ],
+    "concepts": [
+      "providentia",
+      "praemia et poenae",
+      "creatio ex nihilo",
+      "libertas Dei",
+      "resurrectio",
+      "error Aristotelis",
+      "abortus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e924-d1e435"
+      ]
+    }
+  }
+}

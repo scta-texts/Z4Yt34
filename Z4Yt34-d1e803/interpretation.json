@@ -1,0 +1,111 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e803.xml"
+  },
+  "Z4Yt34-d1e803": {
+    "summary": "Book 9, chapter 3 gives a short history of the rejection of philosophy, from Clement's opponents to Luther and Agrippa, and suspects that they fear exposure by reason. Against them stands the principle that truth does not oppose truth, so that the sciences can serve theology.",
+    "claims": [
+      "Truth is never opposed to truth, and the sciences therefore serve theology."
+    ],
+    "concepts": [
+      "philosophia",
+      "Lutherus",
+      "ancilla theologiae",
+      "veritas veritati non adversatur"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e803-d1e109",
+        "Z4Yt34-d1e803-d1e118",
+        "Z4Yt34-d1e803-d1e160",
+        "Z4Yt34-d1e803-d1e195",
+        "Z4Yt34-d1e803-d1e266"
+      ]
+    }
+  },
+  "Z4Yt34-d1e803-d1e109": {
+    "summary": "Printed number of the third chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e803-d1e118": {
+    "summary": "Shows from Clement of Alexandria that the error is old: some in his time wanted bare faith alone, like men who expect grapes without tending the vine.",
+    "claims": [],
+    "concepts": [
+      "sola fides nuda",
+      "philosophia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e803-d1e160": {
+    "summary": "Names recent supporters: Luther, who called all speculative disciplines errors, and Cornelius Agrippa, who attacked every human and divine discipline.",
+    "claims": [],
+    "concepts": [
+      "Lutherus",
+      "Cornelius Agrippa",
+      "disciplinae speculativae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e803-d1e118"
+      ]
+    }
+  },
+  "Z4Yt34-d1e803-d1e195": {
+    "summary": "Explains their motive: as Epicurus rejected logic and Muslim teachers keep their people from the disciplines, Lutherans draw their pupils from reasoning so that their errors will not be seen. Since truth never opposes truth, the scholastics rightly called the sciences as handmaids. Cano regrets that some Catholic schools also exclude human reasoning, which would make the best theologians those who remember most texts.",
+    "claims": [
+      "Truth is never opposed to truth.",
+      "The human sciences serve theology as handmaids."
+    ],
+    "concepts": [
+      "veritas veritati non adversatur",
+      "ancilla theologiae",
+      "disciplinae humanae",
+      "memoria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e803-d1e160"
+      ]
+    }
+  },
+  "Z4Yt34-d1e803-d1e266": {
+    "summary": "Describes Lutheran theology as one in which intelligence and a grasp of the order and causes of things count for nothing, and returns to the subject.",
+    "claims": [],
+    "concepts": [
+      "theologia Lutherana",
+      "ingenium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e803-d1e195"
+      ]
+    }
+  }
+}

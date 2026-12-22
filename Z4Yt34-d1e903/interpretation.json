@@ -1,0 +1,85 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e903.xml"
+  },
+  "Z4Yt34-d1e903": {
+    "summary": "Book 10, chapter 3 proves by example, testimony and reason that the best philosophers are useful to theologians. The Fathers and Paul cited them; and since Scripture does not teach the natural disciplines that its own understanding requires, theologians must learn them from those who did.",
+    "claims": [
+      "The best philosophers are useful to theologians.",
+      "Scripture does not teach all human disciplines."
+    ],
+    "concepts": [
+      "auctoritas philosophorum",
+      "exempla patrum",
+      "sufficientia scripturae",
+      "cognitio naturae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e903-d1e109",
+        "Z4Yt34-d1e903-d1e114",
+        "Z4Yt34-d1e903-d1e377"
+      ]
+    }
+  },
+  "Z4Yt34-d1e903-d1e109": {
+    "summary": "Printed number of the third chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e903-d1e114": {
+    "summary": "States that only those few philosophers who largely found the truth about nature and morals are useful to theologians, not all who wear the beard and cloak. The first proof is example. The great doctors of the ancient Church were philosophers; their commentaries on the six days are full of philosophy; Epiphanius himself argues from the natural history of the lioness for Mary's perpetual virginity; and Paul quotes Aratus, Euripides and Epimenides. In questions of the school the argument from the Fathers' example is to be preferred to reasons.",
+    "claims": [
+      "Only the few philosophers who attained the truth about nature and morals are useful to theology.",
+      "Paul and the Fathers confirmed their teaching by the testimony of philosophers and poets."
+    ],
+    "concepts": [
+      "auctoritas philosophorum",
+      "exempla patrum",
+      "Paulus",
+      "opus sex dierum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e893-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e903-d1e377": {
+    "summary": "The second proof is the testimony of Augustine, Socrates the historian and Jerome; the third is reason. Whoever must deal with human wisdom needs those who taught it best. It is absurd to say that Scripture contains all that is needed for forming human reason, since it does not teach the liberal arts. The knowledge of natural things needed for understanding Scripture must be sought from those who studied them. Whether arguments from the philosophers' authority are certain remains to be asked.",
+    "claims": [
+      "Scripture does not contain everything needed for the formation of human reason.",
+      "The knowledge of nature needed to understand Scripture must be learned from the philosophers."
+    ],
+    "concepts": [
+      "auctoritas philosophorum",
+      "sufficientia scripturae",
+      "artes liberales",
+      "cognitio naturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e903-d1e114",
+        "Z4Yt34-d1e814-d1e109"
+      ]
+    }
+  }
+}

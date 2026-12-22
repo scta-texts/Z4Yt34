@@ -1,0 +1,71 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e914.xml"
+  },
+  "Z4Yt34-d1e914": {
+    "summary": "Book 10, chapter 4 argues that the agreement of all philosophers gives certainty in philosophy. The argument is parallel to those for the Fathers and the scholastics: experts are to be believed in their own art, agreement between divided men has a higher cause, and God does not leave a people without teachers. In morals good men's judgment also counts, but Cano distrusts appeals to private spiritual vision.",
+    "claims": [
+      "The common judgment of all philosophers is certain in philosophical matters.",
+      "God gave the nations teachers of natural truth."
+    ],
+    "concepts": [
+      "consensus philosophorum",
+      "certitudo",
+      "providentia",
+      "iudicium boni viri",
+      "peritis in arte credendum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e914-d1e109",
+        "Z4Yt34-d1e914-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e914-d1e109": {
+    "summary": "Printed number of the fourth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e914-d1e114": {
+    "summary": "Holds that the agreement of all philosophers makes a philosophical doctrine certain. Every learner must believe the masters of his art, and to dissent when Plato, Aristotle, Galen and the others agree is to fight against nature. In morals the judgment of good men has weight even without reasons, because the sound palate judges flavours rightly; but Cano disapproves of those who in cases of conscience pass over learned men and consult 'spiritual' persons who speak from their own vision. God provided teachers of nature as he gave rabbis to the Jews and doctors to the Church; for this reason the philosophers could not all err about God, morals and what is needed for them, and the Greeks are without excuse. Agreement among men so ambitious, quarrelsome and widely separated can only come from nature. Jerome's rejection of the philosophers on the connection of the virtues concerns their use in a doctrine of faith.",
+    "claims": [
+      "The agreement of all philosophers makes a philosophical doctrine certain.",
+      "In moral matters the judgment of good and experienced men has weight even without reasons.",
+      "God's providence did not allow all the philosophers to err about God and the rule of life.",
+      "Agreement among men so divided can only come from the impulse of nature."
+    ],
+    "concepts": [
+      "consensus philosophorum",
+      "certitudo",
+      "auctoritas philosophorum",
+      "iudicium boni viri",
+      "prudentia",
+      "providentia",
+      "connexio virtutum",
+      "communes conceptiones"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e903-d1e377",
+        "Z4Yt34-d1e733-d1e109"
+      ]
+    }
+  }
+}

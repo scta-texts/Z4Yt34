@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e814.xml"
+  },
+  "Z4Yt34-d1e814": {
+    "summary": "Book 9, chapter 4 proves the necessity of natural reason for theology: without it the theologian loses his humanity, cannot defend the faith, and cannot have theology, which is a science reached by reasoning from principles. The main support is the maxim that grace perfects nature and does not remove it.",
+    "claims": [
+      "Natural reason is necessary to theology.",
+      "Theology as a science of divine things proceeds by syllogism."
+    ],
+    "concepts": [
+      "ratio naturalis",
+      "gratia et natura",
+      "theologia ut scientia",
+      "syllogismus"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e814-d1e109"
+      ]
+    }
+  },
+  "Z4Yt34-d1e814-d1e109": {
+    "summary": "Argues that a theologian needs natural reason. He bears two persons, the man who shares in reason and the theologian with arguments of his own, and would be foolish to lay down either, since the head does not tell the foot that it is not needed. Without reason he loses humanity, because it is the mark of man; faith, because holy ignorance cannot answer opponents; and theology itself, because disputation cannot be carried on without it. Grace perfects nature; the principles of faith often cannot be understood, or their consequences drawn, without natural discourse; and theology is the science of divine things, and science is acquired by syllogism. Scripture also speaks constantly of natural things.",
+    "claims": [
+      "Natural reason is not only useful but necessary to the theologian.",
+      "The theologian acts both as a man sharing in reason and as a theologian with proper arguments.",
+      "Grace does not destroy nature but perfects it.",
+      "Theology is a science of divine things and proceeds by syllogism.",
+      "Many things in the principles of theology cannot be understood without natural reasoning."
+    ],
+    "concepts": [
+      "ratio naturalis",
+      "gratia et natura",
+      "theologia ut scientia",
+      "syllogismus",
+      "humanitas",
+      "fides",
+      "philosophia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e803-d1e195"
+      ]
+    }
+  }
+}

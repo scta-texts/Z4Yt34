@@ -1,0 +1,93 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e834.xml"
+  },
+  "Z4Yt34-d1e834": {
+    "summary": "Book 9, chapter 6 shows from Christ and the apostles that natural reason has three uses with regard to faith: it leads unbelievers to it, chiefly through miracles and witnesses; it confirms believers; and it refutes those who resist. Christ's own argument against the Sadducees joins a premise of Scripture to one of reason. Reason remains the servant.",
+    "claims": [
+      "Reason and miracles prepare for faith, confirm it and refute its opponents.",
+      "Reason is a servant in theology and not its mistress."
+    ],
+    "concepts": [
+      "ratio ministra",
+      "praeparatio ad fidem",
+      "miracula",
+      "confirmatio fidei",
+      "praemissa naturalis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e834-d1e109",
+        "Z4Yt34-d1e834-d1e114",
+        "Z4Yt34-d1e834-d1e199"
+      ]
+    }
+  },
+  "Z4Yt34-d1e834-d1e109": {
+    "summary": "Printed number of the sixth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e834-d1e114": {
+    "summary": "Since heretics despise the Fathers, turns to the apostles, and shows first that reason leads outsiders to faith. God uses the incitements of nature in bringing faith into human minds, and miracles pave its way through the senses and reason: Sergius Paulus and the centurion believed when they had seen. Peter argues for the resurrection from Scripture with the help of reason, from eyewitnesses, and from a visible cure.",
+    "claims": [
+      "God uses the incitements of nature in bringing men to faith.",
+      "Signs and miracles prepare the way of faith through the senses and reason.",
+      "The apostles led hearers to faith by witnesses and evident signs."
+    ],
+    "concepts": [
+      "praeparatio ad fidem",
+      "miracula",
+      "signa",
+      "testes oculati",
+      "incitamenta naturae",
+      "resurrectio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e814-d1e109",
+        "Z4Yt34-d1e191-d1e781"
+      ]
+    }
+  },
+  "Z4Yt34-d1e834-d1e199": {
+    "summary": "Shows that reason also confirms believers and refutes opponents. Signs followed the preaching; at the council of Jerusalem external facts were reported to settle a controversy of faith, and the law on food was made by natural reason; Paul argued from creation at Lystra and Athens. Christ himself refuted the Sadducees by one premise from Scripture and another from natural reason. Against the dilemma that arguments are useless to the believer and vain for the unbeliever, Cano answers: 'I do not believe: I am led; I believe: I am confirmed; I resist: I am confounded', with reason as servant and not mistress.",
+    "claims": [
+      "Natural reason confirms believers, attracts the teachable and refutes opponents.",
+      "Christ argued from one revealed premise and one premise of natural reason.",
+      "In theology reason serves and does not rule."
+    ],
+    "concepts": [
+      "ratio ministra",
+      "confirmatio fidei",
+      "miracula",
+      "syllogismus theologicus",
+      "praemissa naturalis",
+      "Sadducaei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e834-d1e114",
+        "Z4Yt34-d1e632-d1e1118"
+      ]
+    }
+  }
+}

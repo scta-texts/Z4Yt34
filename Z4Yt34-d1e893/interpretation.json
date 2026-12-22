@@ -1,0 +1,73 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e893.xml"
+  },
+  "Z4Yt34-d1e893": {
+    "summary": "Book 10, chapter 2 gives the arguments against using philosophers' authority in theology: Christ's saying about thieves, the debt of the Arians to Aristotle, and Paul's judgment on the pagan wise. Luther renewed them against Aquinas and the school.",
+    "claims": [],
+    "concepts": [
+      "auctoritas philosophorum",
+      "Aristoteles",
+      "Lutherus",
+      "Ariani"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e893-d1e109",
+        "Z4Yt34-d1e893-d1e114",
+        "Z4Yt34-d1e893-d1e169"
+      ]
+    }
+  },
+  "Z4Yt34-d1e893-d1e109": {
+    "summary": "Printed number of the second chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e893-d1e114": {
+    "summary": "Arguments against the philosophers' authority: some understood the 'thieves and robbers' who came before Christ as the philosophers; and philosophers have opposed the Church's teaching, since the Arians, as Epiphanius and Jerome say, drew their arguments from Aristotle.",
+    "claims": [],
+    "concepts": [
+      "auctoritas philosophorum",
+      "Ariani",
+      "Aristoteles",
+      "fures et latrones"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e893-d1e169": {
+    "summary": "Adds that Paul calls the philosophers fools given up to a reprobate mind. Luther revived this old error when he condemned the scholastics, and Aquinas above all, for making Aristotle ruler over pious doctrine.",
+    "claims": [],
+    "concepts": [
+      "Lutherus",
+      "Aristoteles",
+      "Thomas Aquinas",
+      "auctoritas philosophorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e893-d1e114"
+      ]
+    }
+  }
+}

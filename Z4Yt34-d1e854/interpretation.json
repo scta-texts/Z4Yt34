@@ -1,0 +1,67 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e854.xml"
+  },
+  "Z4Yt34-d1e854": {
+    "summary": "Book 9, chapter 8 judges the strength of natural arguments in theology. Demonstrations are certain and the rest probable. The certainty of the first is defended on the ground that the natural light comes from God as much as the light of faith does, so that it cannot deceive.",
+    "claims": [
+      "Demonstrations of natural reason give theology certain arguments.",
+      "The lights of nature and of faith have the same divine source."
+    ],
+    "concepts": [
+      "demonstratio",
+      "lumen naturae",
+      "lumen fidei",
+      "certitudo",
+      "argumentum probabile"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e854-d1e109",
+        "Z4Yt34-d1e854-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e854-d1e109": {
+    "summary": "Printed number of the eighth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e854-d1e114": {
+    "summary": "Asks whether the locus gives firm arguments. Some natural arguments are certain, namely demonstrations from evident principles, and others only probable; Paul's saying that we live and move in God is an example of the first, and Peter's remark about the third hour of the second. Paul refers the manifest knowledge of nature to God, who revealed it. The light of nature and the light of faith both come from God, so that he would deceive us no less if we erred in the one than in the other. To reject natural reason is therefore impious as well as foolish.",
+    "claims": [
+      "Some natural arguments are demonstrations and certain, and others only probable.",
+      "The light of nature and the light of faith both come from God.",
+      "God would deceive us no less if we erred by the light of nature than if we erred by the light of faith."
+    ],
+    "concepts": [
+      "demonstratio",
+      "argumentum probabile",
+      "lumen naturae",
+      "lumen fidei",
+      "certitudo",
+      "veritas divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e834-d1e199"
+      ]
+    }
+  }
+}

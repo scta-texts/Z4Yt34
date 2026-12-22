@@ -1,0 +1,93 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:51Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e934.xml"
+  },
+  "Z4Yt34-d1e934": {
+    "summary": "Book 10, chapter 6 answers the objections briefly: true philosophers were sent by God, and since the Greeks took their wisdom from Moses and the prophets, theologians who cite them recover their own.",
+    "claims": [
+      "What the philosophers said well belongs by right to theology."
+    ],
+    "concepts": [
+      "auctoritas philosophorum",
+      "sapientia Hebraeorum",
+      "fures et latrones"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e934-d1e109",
+        "Z4Yt34-d1e934-d1e114",
+        "Z4Yt34-d1e934-d1e121",
+        "Z4Yt34-d1e934-d1e156"
+      ]
+    }
+  },
+  "Z4Yt34-d1e934-d1e109": {
+    "summary": "Printed number of the sixth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e934-d1e114": {
+    "summary": "Opening line of the reply to the arguments of chapter 2; the text goes on in the next paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e893-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e934-d1e121": {
+    "summary": "Answers the text on thieves: Christ rejects those who came without being sent, whereas true philosophers were provided by God. Clement calls the Greeks thieves because they boasted as their own the wisdom that they took from Moses and the prophets.",
+    "claims": [
+      "The Greek philosophers took part of their wisdom from Moses and the prophets."
+    ],
+    "concepts": [
+      "fures et latrones",
+      "Pythagoras",
+      "furtum Graecorum",
+      "sapientia Hebraeorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e934-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e934-d1e156": {
+    "summary": "Adds testimony that Aristotle talked with a learned Jew and that Plato learned from Hebrew sources. When theologians use what the philosophers said well, they are therefore taking back their own property. The other arguments need no answer.",
+    "claims": [
+      "In using the philosophers theology takes back what is its own."
+    ],
+    "concepts": [
+      "Plato",
+      "Aristoteles",
+      "sapientia Hebraeorum",
+      "spolia Aegyptiorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e934-d1e121"
+      ]
+    }
+  }
+}

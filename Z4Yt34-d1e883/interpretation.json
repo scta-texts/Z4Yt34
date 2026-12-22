@@ -1,0 +1,107 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e883.xml"
+  },
+  "Z4Yt34-d1e883": {
+    "summary": "Book 10, chapter 1 introduces the last two loci, philosophers and human history, with an account of how and why Cano came to write the work: scholastic theology had lost its best defenders, and he took up the task in the hours left by teaching and preaching.",
+    "claims": [],
+    "concepts": [
+      "schola",
+      "auctoritas philosophorum",
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e883-d1e109",
+        "Z4Yt34-d1e883-d1e122",
+        "Z4Yt34-d1e883-d1e127",
+        "Z4Yt34-d1e883-d1e132",
+        "Z4Yt34-d1e883-d1e138",
+        "Z4Yt34-d1e883-d1e143"
+      ]
+    }
+  },
+  "Z4Yt34-d1e883-d1e109": {
+    "summary": "First part of the printed title of Book 10, on the authority of the philosophers, the ninth locus.",
+    "claims": [],
+    "concepts": [
+      "auctoritas philosophorum",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e883-d1e122": {
+    "summary": "Continuation of the printed title of Book 10.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e883-d1e109"
+      ]
+    }
+  },
+  "Z4Yt34-d1e883-d1e127": {
+    "summary": "Continuation of the printed title of Book 10.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e883-d1e122"
+      ]
+    }
+  },
+  "Z4Yt34-d1e883-d1e132": {
+    "summary": "End of the printed title, giving the number of the tenth book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e883-d1e127"
+      ]
+    }
+  },
+  "Z4Yt34-d1e883-d1e138": {
+    "summary": "Printed number of the first chapter.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e883-d1e143": {
+    "summary": "Personal preface. Two loci remain, the philosophers and human history. Cano explains why he gives so much labour to scholastic matters: while great men taught in the university he hoped to free himself from its disputes, but with them dead, others leaving the field and the Lutherans attacking it, he judged that he could serve Christendom best by staying. Teaching, consultation and preaching left little time, and he writes in spare hours at his patron's order. He hopes at least to rouse others to the inquiry.",
+    "claims": [],
+    "concepts": [
+      "schola",
+      "otium scribendi",
+      "auctoritas philosophorum",
+      "historia humana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

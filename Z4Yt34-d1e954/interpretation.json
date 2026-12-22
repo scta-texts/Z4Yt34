@@ -1,0 +1,66 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:51Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e954.xml"
+  },
+  "Z4Yt34-d1e954": {
+    "summary": "Book 10, chapter 8 answers that civil law serves the theologian in many ways: it is joined to canon law, it was used by Augustine, and above all it is needed to judge questions of justice in contracts, wills and restitution, which moral philosophy treats only in general.",
+    "claims": [
+      "Civil law is needed to judge particular questions of justice."
+    ],
+    "concepts": [
+      "ius civile",
+      "iustitia",
+      "casus conscientiae",
+      "philosophia moralis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e954-d1e109",
+        "Z4Yt34-d1e954-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e954-d1e109": {
+    "summary": "Printed number of the eighth chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e954-d1e114": {
+    "summary": "Defends the usefulness of civil law to the theologian. It is so bound up with canon law that neither can be known alone; Augustine used imperial laws against the Donatists; and contracts, wills, prescription and restitution constantly come before confessors. Philosophers and Aquinas teach what is just in general, but particular cases cannot be decided without law. Examples of cases follow. The Digest surpasses the books of the philosophers, and since the law springs from moral philosophy, whoever neglects it tears away a good part of that discipline.",
+    "claims": [
+      "The theologian needs civil law to judge particular cases of justice.",
+      "Moral philosophy teaches what is just in general, and law what is just in particular.",
+      "Civil law is derived from moral philosophy."
+    ],
+    "concepts": [
+      "ius civile",
+      "ius canonicum",
+      "iustitia",
+      "restitutio",
+      "casus conscientiae",
+      "philosophia moralis",
+      "contractus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e944-d1e114"
+      ]
+    }
+  }
+}

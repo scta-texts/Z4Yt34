@@ -1,0 +1,71 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:51Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e944.xml"
+  },
+  "Z4Yt34-d1e944": {
+    "summary": "Book 10, chapter 7 counts the civil lawyers among the philosophers and sets out the arguments against using their authority in theology, chiefly that civil law concerns temporal affairs and was forbidden to clerics.",
+    "claims": [],
+    "concepts": [
+      "ius civile",
+      "philosophia moralis",
+      "res temporales"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e944-d1e109",
+        "Z4Yt34-d1e944-d1e114",
+        "Z4Yt34-d1e944-d1e171"
+      ]
+    }
+  },
+  "Z4Yt34-d1e944-d1e109": {
+    "summary": "Printed number of the seventh chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e944-d1e114": {
+    "summary": "Places the civil law under this locus, since jurists profess true philosophy as the rule of life, and gives arguments against its use in theology: priests and monks are forbidden to study it; it deals with temporal things and theology with eternal; and imperial edicts sometimes conflict with God's laws.",
+    "claims": [
+      "Civil law belongs to the locus of the philosophers because it is a discipline of right living."
+    ],
+    "concepts": [
+      "ius civile",
+      "philosophia moralis",
+      "iurisperiti",
+      "res temporales"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e944-d1e171": {
+    "summary": "Conclusion of the arguments: the theologian can take no suitable argument from civil law.",
+    "claims": [],
+    "concepts": [
+      "ius civile"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e944-d1e114"
+      ]
+    }
+  }
+}

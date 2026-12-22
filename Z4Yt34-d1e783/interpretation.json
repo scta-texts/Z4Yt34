@@ -1,0 +1,72 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e783.xml"
+  },
+  "Z4Yt34-d1e783": {
+    "summary": "Book 9, chapter 1 opens the locus of natural reason by rejecting the first of two opposite errors, that theology can be settled by human arguments. Theology descends from faith and argues first from authority; reason is borrowed from outside. Cano blames the sophistry of the universities for the weakness of Catholic theologians against the Lutherans.",
+    "claims": [
+      "Theology argues first from authority, because its principles are held by faith.",
+      "Natural reason is not a proper but a borrowed locus of theology."
+    ],
+    "concepts": [
+      "ratio naturalis",
+      "auctoritas",
+      "principia theologiae",
+      "sophismata",
+      "dialectica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e783-d1e109",
+        "Z4Yt34-d1e783-d1e127"
+      ]
+    }
+  },
+  "Z4Yt34-d1e783-d1e109": {
+    "summary": "Printed title of Book 9, on the eighth locus, which contains the arguments of natural reason, with the heading of the first chapter.",
+    "claims": [],
+    "concepts": [
+      "ratio naturalis",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e783-d1e127": {
+    "summary": "Introduces natural reason as a locus that is borrowed and not proper to theology, though the scholastics, and Aquinas above all, have used it richly. Two opposite errors must be avoided. The first, treated here, is that of men so given to argument that they seem never to have read Scripture or the Fathers. When Germany's heresies called for well-armed theologians, the schools had only the 'long reeds' of sophistry. Logic, as the art of dividing, defining and arguing, is necessary to a theologian, whereas sophisms are exercises for boys. Those who measure doctrine by human arguments destroy theology, because it descends from faith, where its own principles lie, and faith rests on Scripture and the Church's authority.",
+    "claims": [
+      "Natural reason is a locus borrowed by theology and not proper to it.",
+      "Theology descends from faith, in which its own principles are found.",
+      "In theology arguments from authority are to be preferred to arguments from reason.",
+      "Dialectic is necessary to the theologian and sophistry useless."
+    ],
+    "concepts": [
+      "ratio naturalis",
+      "auctoritas",
+      "principia theologiae",
+      "dialectica",
+      "sophismata",
+      "fides",
+      "loci alieni"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e702-d1e129"
+      ]
+    }
+  }
+}

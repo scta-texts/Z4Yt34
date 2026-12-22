@@ -1,0 +1,166 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e793.xml"
+  },
+  "Z4Yt34-d1e793": {
+    "summary": "Book 9, chapter 2 presents the second error, that theologians should use only Scripture and the Fathers and shun natural reason, with its arguments: patristic warnings against secular learning, biblical texts on vain wisdom, the apostles' ignorance of philosophy, and the sufficiency of Christ's teaching. They are answered in chapter 9.",
+    "claims": [],
+    "concepts": [
+      "ratio naturalis",
+      "philosophia",
+      "disciplinae humanae",
+      "sola scriptura",
+      "perfectio doctrinae Christianae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e793-d1e109",
+        "Z4Yt34-d1e793-d1e114",
+        "Z4Yt34-d1e793-d1e205",
+        "Z4Yt34-d1e793-d1e253",
+        "Z4Yt34-d1e793-d1e259",
+        "Z4Yt34-d1e793-d1e264",
+        "Z4Yt34-d1e793-d1e269",
+        "Z4Yt34-d1e793-d1e315",
+        "Z4Yt34-d1e793-d1e346"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e109": {
+    "summary": "Printed number of the second chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e793-d1e114": {
+    "summary": "Describes the opposite error, that of settling everything by Scripture, or at most the Fathers, and avoiding natural arguments as hostile to theology. Its supporters cite Gregory of Nazianzus, Jerome, Augustine against Felix (the Spirit makes Christians and not mathematicians), Ambrose, the fourth council of Carthage and Epiphanius against those who reason about God by syllogisms.",
+    "claims": [],
+    "concepts": [
+      "ratio naturalis",
+      "auctoritas patrum",
+      "disciplinae humanae",
+      "sola scriptura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e783-d1e127"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e205": {
+    "summary": "Scriptural texts used for the same error: Ecclesiastes on vanity, Proverbs on the seductress, and Paul on philosophy as empty deceit and on knowledge that puffs up.",
+    "claims": [],
+    "concepts": [
+      "vanitas",
+      "philosophia",
+      "scientia inflat"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e253": {
+    "summary": "Fragment of the quotation from 1 Timothy 6 in the preceding argument, split over several lines.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e205"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e259": {
+    "summary": "Continuation of the quotation from 1 Timothy 6.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e253"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e264": {
+    "summary": "Continuation of the quotation from 1 Timothy 6: such a man knows nothing but is sick about questions.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e259"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e269": {
+    "summary": "Draws the opponents' conclusion from 1 Timothy, that only Christ's teaching accords with piety, and adds two arguments: the Spirit taught the apostles all truth but no philosophy; and philosophy serves neither beginners, who receive only Christ crucified, nor the perfect, who receive a wisdom not of this world.",
+    "claims": [],
+    "concepts": [
+      "philosophia",
+      "apostoli",
+      "omnis veritas",
+      "sapientia huius saeculi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e264"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e315": {
+    "summary": "Another argument: philosophy is not needed for refuting philosophers, since the cross would be made void if it triumphed by human wisdom, and the weapons of Christian warfare are not carnal.",
+    "claims": [],
+    "concepts": [
+      "crux Christi",
+      "arma spiritualia",
+      "philosophia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e269"
+      ]
+    }
+  },
+  "Z4Yt34-d1e793-d1e346": {
+    "summary": "Continues with the simple man whose faith defeated a philosopher at Nicaea, a saying of Jerome, and the argument that Christ's teaching is perfect and needs no help.",
+    "claims": [],
+    "concepts": [
+      "concilium Nicaenum",
+      "fides simplex",
+      "perfectio doctrinae Christianae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e793-d1e315"
+      ]
+    }
+  }
+}

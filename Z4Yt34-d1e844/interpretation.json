@@ -1,0 +1,63 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:02:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e844.xml"
+  },
+  "Z4Yt34-d1e844": {
+    "summary": "Book 9, chapter 7 sets the limits for the use of philosophy in theology: not to assert the uncertain as certain, and not to waste effort on obscure and unnecessary questions. Its list of such questions is a criticism of the scholastic teaching of Cano's day.",
+    "claims": [
+      "Theologians should avoid both rash assertion and useless questions."
+    ],
+    "concepts": [
+      "quaestiones inutiles",
+      "docta ignorantia",
+      "opinio",
+      "moderatio"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e844-d1e109",
+        "Z4Yt34-d1e844-d1e114"
+      ]
+    }
+  },
+  "Z4Yt34-d1e844-d1e109": {
+    "summary": "Printed number of the seventh chapter, which has no title.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e844-d1e114": {
+    "summary": "Warns theologians of two faults in using these disciplines, taken from Cicero. The first is to treat what is uncertain as certain, as those do who fight for the opinions of Thomas or Scotus as if for their altars. The second is to spend much effort on obscure and unnecessary questions, such as universals, the principle of individuation, intension and remission, or whether God can make matter without form; Cano admits that he could hardly form an idea of some of these. Learned ignorance is wiser. Jerome's captive woman must have her hair and nails cut.",
+    "claims": [
+      "Theologians should not treat uncertain opinions as certain.",
+      "Theologians should leave aside obscure and useless questions."
+    ],
+    "concepts": [
+      "docta ignorantia",
+      "quaestiones inutiles",
+      "opinio",
+      "moderatio",
+      "sapientia saecularis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e783-d1e127"
+      ]
+    }
+  }
+}
