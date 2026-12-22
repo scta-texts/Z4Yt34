@@ -1,0 +1,92 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:52:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e415.xml"
+  },
+  "Z4Yt34-d1e415": {
+    "summary": "Book 4, chapter 2 defines the Church. In general it is the company of the faithful; more exactly it is either all who have ever had faith, or the Christian commonwealth entered by baptism and left only by schism or public judgment. Heretics are excluded, sinners are not, and a heretical office-holder keeps his place until he is removed.",
+    "claims": [
+      "The Church is the visible company of the faithful, good and bad.",
+      "Baptism makes members of the Christian commonwealth."
+    ],
+    "concepts": [
+      "ecclesia",
+      "baptismus",
+      "membrum ecclesiae",
+      "haeretici"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e415-d1e109",
+        "Z4Yt34-d1e415-d1e116",
+        "Z4Yt34-d1e415-d1e268"
+      ]
+    }
+  },
+  "Z4Yt34-d1e415-d1e109": {
+    "summary": "Printed title of the chapter: on what is meant by the word 'church'.",
+    "claims": [],
+    "concepts": [
+      "ecclesia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e415"
+      ]
+    }
+  },
+  "Z4Yt34-d1e415-d1e116": {
+    "summary": "Begins with the meaning of the term. 'Church' means a calling together, and differs from 'synagogue', a gathering such as is also said of cattle. Cano sets aside the wider senses, which include the angels and the blessed, to speak of the Church militant, the company of the faithful on earth. Neither the unbaptized unbelievers nor heretics are parts of it; Pope Nicholas defines it as the gathering of Catholics.",
+    "claims": [
+      "The Church militant is the company of the faithful on earth.",
+      "Heretics are not parts of the Church."
+    ],
+    "concepts": [
+      "ecclesia",
+      "synagoga",
+      "ecclesia militans",
+      "convocatio",
+      "haeretici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e415-d1e268": {
+    "summary": "Meets two objections, from a heretical pope and from the 'great house' of 2 Timothy, by distinguishing two senses. As the assembly of all the faithful from the beginning of the world, the Church is marked off by faith, and catechumens belong to it. As the Christian commonwealth, it is constituted by baptism, and its members are all the baptized who have not been cut off by the Church's public judgment, so that an office-holder remains a part while he holds his power. The vessels of the great house are the weak and strong, the good and bad within the Church, and not heretics, as Augustine took Cyprian to mean.",
+    "claims": [
+      "In one sense the Church is constituted by faith and in another by baptism.",
+      "In the second sense a secret heretic remains a part of the Church until public judgment cuts him off.",
+      "The Church is made up of all the faithful, strong and weak, just and sinful."
+    ],
+    "concepts": [
+      "ecclesia",
+      "baptismus",
+      "fides",
+      "papa haereticus",
+      "catechumeni",
+      "membrum ecclesiae",
+      "character"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e415-d1e116",
+        "Z4Yt34-d1e460-d1e109"
+      ]
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:52:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e404.xml"
+  },
+  "Z4Yt34-d1e404": {
+    "summary": "Book 4, chapter 1 collects the arguments against the Church's authority as a place of theological proof. Three lines run through them: that the Church has erred before; that it is invisible, because composed only of the predestined, the perfect or the just; and that its judgment cannot be found, either because the Latin Church is not the whole or because pastors do not represent it.",
+    "claims": [],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "ecclesia invisibilis",
+      "praedestinati",
+      "error ecclesiae",
+      "repraesentatio ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e404-d1e109",
+        "Z4Yt34-d1e404-d1e127",
+        "Z4Yt34-d1e404-d1e134",
+        "Z4Yt34-d1e404-d1e221",
+        "Z4Yt34-d1e404-d1e238",
+        "Z4Yt34-d1e404-d1e286",
+        "Z4Yt34-d1e404-d1e319",
+        "Z4Yt34-d1e404-d1e365",
+        "Z4Yt34-d1e404-d1e456",
+        "Z4Yt34-d1e404-d1e550",
+        "Z4Yt34-d1e404-d1e610",
+        "Z4Yt34-d1e404-d1e684",
+        "Z4Yt34-d1e404-d1e778",
+        "Z4Yt34-d1e404-d1e796",
+        "Z4Yt34-d1e404-d1e816",
+        "Z4Yt34-d1e404-d1e877",
+        "Z4Yt34-d1e404-d1e900"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e109": {
+    "summary": "Printed title of the fourth book: on the authority of the Catholic Church, which holds the third place.",
+    "claims": [],
+    "concepts": [
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e404-d1e127": {
+    "summary": "Printed title of the chapter: on the arguments with which the Church's authority is attacked.",
+    "claims": [],
+    "concepts": [
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e134": {
+    "summary": "Turns to the third place and states its question: whether the common sense of the faithful yields firm arguments for doctrine. Those who denied that the Church has such authority, from Montanus and Nestorius to Wyclif and Luther, either despised the Church outright or transferred its name to themselves, and the two come to the same thing.",
+    "claims": [
+      "The question is whether the common sense of the faithful can prove theological doctrines."
+    ],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "sensus fidelium",
+      "locus theologicus",
+      "haeretici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e404-d1e221": {
+    "summary": "First argument against the Church: Aaron and the people worshipped the calf, so the Church too can err in the worship of images.",
+    "claims": [],
+    "concepts": [
+      "idololatria",
+      "imagines",
+      "error ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e238": {
+    "summary": "Second argument: in the time of Isaiah and Jeremiah the whole people, priests and prophets included, fell away from the true God, and it is the same Church now.",
+    "claims": [],
+    "concepts": [
+      "synagoga",
+      "error ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e286": {
+    "summary": "Third argument: the Church need not be visible, as the days of Elijah and the exile show, and it is useless to await the judgment of a Church that one cannot identify.",
+    "claims": [],
+    "concepts": [
+      "ecclesia invisibilis",
+      "ecclesia visibilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e319": {
+    "summary": "Supports the third argument by Hilary's complaints in the Arian crisis, which seem to look for the Church in scattered holy people and not in bishops and buildings, and by the periods of papal schism.",
+    "claims": [],
+    "concepts": [
+      "ecclesia invisibilis",
+      "schisma",
+      "Ariani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e286"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e365": {
+    "summary": "Argues further that even if the Church had been visible until now, it could be hidden hereafter as a punishment, as happened to Israel and to the Eastern Church. Paul foretells a falling away, and Christ asks whether he will find faith. An argument from the authority of a hidden Church would be uncertain.",
+    "claims": [],
+    "concepts": [
+      "ecclesia invisibilis",
+      "defectio",
+      "iudicium Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e286"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e456": {
+    "summary": "Fourth argument: the Church consists only of the predestined, who are known to God alone, and so the Church is unknown to us. The evidence comes from Augustine, the ark, the titles of Christ's sheep and sons, and John's 'they were not of us'.",
+    "claims": [],
+    "concepts": [
+      "praedestinati",
+      "ecclesia invisibilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e550": {
+    "summary": "Fifth argument: the true Church is spotless, whereas all its supposed members have some stain; so there is now no such Church, or it is hidden. Hebrews describes it as spiritual and not as something that can be touched.",
+    "claims": [],
+    "concepts": [
+      "ecclesia immaculata",
+      "perfectio",
+      "ecclesia spiritualis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e610": {
+    "summary": "Sixth argument: the Church that we believe is holy, and so can contain only the holy. Sinners are members of the devil, dead members in name only, and chaff that does not enter the bread.",
+    "claims": [],
+    "concepts": [
+      "sanctitas ecclesiae",
+      "peccatores",
+      "membrum ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134",
+        "Z4Yt34-d1e404-d1e684"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e684": {
+    "summary": "Continues the preceding paragraph with passages in which Augustine, Cyprian and Jerome seem to say that the wicked are not in Christ's body. If the Church must be holy, it cannot give certain testimony until it is known to be holy, and only God knows hearts.",
+    "claims": [],
+    "concepts": [
+      "peccatores",
+      "corpus Christi",
+      "sanctitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e610"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e778": {
+    "summary": "Further argument: Christ gave the mark of his sheep, that they hear his voice; whoever does not hear it is no part of the Church.",
+    "claims": [],
+    "concepts": [
+      "nota ecclesiae",
+      "oves Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e610"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e796": {
+    "summary": "Further argument: if the Church contained good and bad, it should rather be called wicked because of the many than holy because of the few. So only the good compose it, and it is unseen.",
+    "claims": [],
+    "concepts": [
+      "sanctitas ecclesiae",
+      "ecclesia invisibilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e610"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e816": {
+    "summary": "Further argument: the Greek Church has one Lord, one faith and one baptism, and so is also a Church. Separation from the pope does not take the name away, so the Latin Church cannot by itself claim the authority of the universal Church.",
+    "claims": [],
+    "concepts": [
+      "ecclesia Graeca",
+      "schisma",
+      "unitas ecclesiae",
+      "ecclesia Romana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e877": {
+    "summary": "Further argument: only the Church spread over the whole world is commended by Scripture, and the present Church is no longer universal.",
+    "claims": [],
+    "concepts": [
+      "catholicitas",
+      "ecclesia universalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e404-d1e900": {
+    "summary": "Last argument: the sense of all the faithful cannot be ascertained, and pastors cannot stand for the Church, since the prophets denounced the pastors of their time, and Jeremiah and Micaiah stood alone against them. The Council of Basel's deposition of Eugenius creates a dilemma: either councils do not represent the Church or all later bishops descend from schismatics. Calvin's charge that Catholics lack the two marks of the Church is dismissed for now as abuse.",
+    "claims": [],
+    "concepts": [
+      "pastores ecclesiae",
+      "repraesentatio ecclesiae",
+      "sensus fidelium",
+      "concilium Basiliense",
+      "notae ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e134"
+      ]
+    }
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:56:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e523.xml"
+  },
+  "Z4Yt34-d1e523": {
+    "summary": "Book 5, chapter 5 resolves five questions left open by the conclusions. A council held through legates is not certain before the pope confirms it. Its bishops are nevertheless judges, though the majority does not bind the pope. Its definitions are not Scripture: they come from human inquiry assisted by the Spirit, and they declare or infer from a revelation completed in the apostles. Decrees of faith are recognized by signs of an obligation laid on the whole Church, and explanations and passing remarks are not included. In morals the Church cannot err in what is necessary for salvation or in serious laws for all, but can err in particular cases and in matters of fact or prudence.",
+    "claims": [
+      "Papal confirmation is needed for the certainty of a council held through legates.",
+      "The definitions of councils are not Scripture and add no new revelation.",
+      "Only what is proposed to the whole Church as binding belief is a decree of faith.",
+      "The Church cannot err in morals necessary for salvation, but it can in particular judgments."
+    ],
+    "concepts": [
+      "confirmatio pontificis",
+      "iudices",
+      "assistentia Spiritus sancti",
+      "definitio fidei",
+      "conclusio theologica",
+      "doctrina morum",
+      "canonizatio",
+      "censura theologica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e523-d1e109",
+        "Z4Yt34-d1e523-d1e116",
+        "Z4Yt34-d1e523-d1e132",
+        "Z4Yt34-d1e523-d1e308",
+        "Z4Yt34-d1e523-d1e660",
+        "Z4Yt34-d1e523-d1e745",
+        "Z4Yt34-d1e523-d1e804",
+        "Z4Yt34-d1e523-d1e949",
+        "Z4Yt34-d1e523-d1e1004",
+        "Z4Yt34-d1e523-d1e1020",
+        "Z4Yt34-d1e523-d1e1128",
+        "Z4Yt34-d1e523-d1e1263",
+        "Z4Yt34-d1e523-d1e1279",
+        "Z4Yt34-d1e523-d1e1325",
+        "Z4Yt34-d1e523-d1e1451",
+        "Z4Yt34-d1e523-d1e1592",
+        "Z4Yt34-d1e523-d1e1637",
+        "Z4Yt34-d1e523-d1e1705",
+        "Z4Yt34-d1e523-d1e2182",
+        "Z4Yt34-d1e523-d1e2198",
+        "Z4Yt34-d1e523-d1e2209",
+        "Z4Yt34-d1e523-d1e2285",
+        "Z4Yt34-d1e523-d1e2299",
+        "Z4Yt34-d1e523-d1e2315",
+        "Z4Yt34-d1e523-d1e2352",
+        "Z4Yt34-d1e523-d1e2411",
+        "Z4Yt34-d1e523-d1e2513",
+        "Z4Yt34-d1e523-d1e2539",
+        "Z4Yt34-d1e523-d1e2577",
+        "Z4Yt34-d1e523-d1e2632",
+        "Z4Yt34-d1e523-d1e2840",
+        "Z4Yt34-d1e523-d1e2942",
+        "Z4Yt34-d1e523-d1e3018",
+        "Z4Yt34-d1e523-d1e3027"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e109": {
+    "summary": "Printed title of the chapter: untying some knots by which even learned men are often held.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e116": {
+    "summary": "Postpones the replies to the opening arguments until some difficulties raised by the conclusions have been removed.",
+    "claims": [],
+    "concepts": [
+      "dubitatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e262"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e132": {
+    "summary": "First question: does a council held through papal legates have certain authority, or must the pope's confirmation be awaited? Gives the case for the second view, held by Cajetan and Torquemada. The ancient councils asked for confirmation of their doctrine; the pope cannot transfer to legates the firmness promised to Peter alone; Second Ephesus and Basel erred although legates were present.",
+    "claims": [
+      "The firmness of faith promised to Peter is not passed on to papal legates."
+    ],
+    "concepts": [
+      "legati pontificis",
+      "confirmatio pontificis",
+      "Caietanus",
+      "Turrecremata",
+      "privilegium Petri"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e116",
+        "Z4Yt34-d1e511-d1e262"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e308": {
+    "summary": "Gives the opposite view, that a general council with legates is certain before confirmation because it represents the Church and is gathered in the Holy Spirit, and then Cano's solution. If legates and council disagree, the decrees have no apostolic authority. If legates act against their instructions, they do not act by delegated power. If they have no instructions, the decrees on faith are still not so certain that to doubt them is heresy. The whole Church cannot err, but its greater part can, and so can the greater part of a council with the legates; when all the bishops agree, however, their judgment is that of the Spirit.",
+    "claims": [
+      "The judgment of the greater part of a council, even with the legates, is not certain before papal confirmation.",
+      "The judgment of all the bishops together is the judgment of the Holy Spirit.",
+      "Legates who act against their instructions do not carry the pope's authority."
+    ],
+    "concepts": [
+      "legati pontificis",
+      "confirmatio pontificis",
+      "repraesentatio ecclesiae",
+      "maior pars concilii",
+      "Spiritus sanctus",
+      "unanimitas episcoporum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e132",
+        "Z4Yt34-d1e511-d1e517"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e660": {
+    "summary": "Second question: are the fathers of a council judges or only the pope's advisers? For the second: decretals are issued in the pope's name 'with the council's approval', and Deuteronomy gives the decree to one priest. For the first: James says 'I judge' at Jerusalem, and the decrees are ascribed to the apostles and elders.",
+    "claims": [],
+    "concepts": [
+      "iudices",
+      "consiliarii",
+      "patres concilii",
+      "sacro approbante concilio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e308"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e745": {
+    "summary": "Answers that the bishops are true judges. If they were only advisers, learned theologians would be summoned and untaught bishops would not. They too have the keys, and all subscribe the decree as its authors.",
+    "claims": [
+      "The bishops in a council are judges and not only advisers."
+    ],
+    "concepts": [
+      "iudices",
+      "episcopi",
+      "potestas clavium",
+      "consiliarii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e660"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e804": {
+    "summary": "Meets the consequence that the pope would then have to follow the majority. The councils' own words are those of judges, but in matters of faith votes are weighed and not counted: the wise are few, Micaiah alone spoke truth against four hundred, and most of Second Ephesus followed Dioscorus. The pope is not bound to the greater part, but must recall few or many to the true faith.",
+    "claims": [
+      "In judging faith, the opinion of the majority need not be followed.",
+      "The pope is not bound by the majority of a council."
+    ],
+    "concepts": [
+      "maior pars concilii",
+      "suffragia",
+      "Romanus pontifex",
+      "iudices",
+      "sapientes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e745"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e949": {
+    "summary": "Adds that councils are judged by weight and not by number, and that the pope gives the weight. If the greater part judges truly, the pope will not oppose it, since Christ's special providence keeps the Church from splitting.",
+    "claims": [
+      "Papal authority and not the number of bishops gives a council its weight.",
+      "The pope will not oppose a council that judges truly."
+    ],
+    "concepts": [
+      "maior pars concilii",
+      "auctoritas pontificis",
+      "providentia Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e804"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1004": {
+    "summary": "Third question: if councils confirmed by the pope are directed by the Holy Spirit, are their definitions sacred Scripture? Scripture is what is written under the Spirit's inspiration.",
+    "claims": [],
+    "concepts": [
+      "scriptura sacra",
+      "definitio concilii",
+      "inspiratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e949"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1020": {
+    "summary": "Reports that a learned man conceded this in Cano's presence, with support from Gratian, Innocent III and the argument that faith believes only what God has revealed. Cano calls the view ill-considered. Sacred authors write from God's immediate revelation or inspiration and need no reasoning; popes and councils proceed in a human way, weighing arguments, and God's help then keeps them from error.",
+    "claims": [
+      "The definitions of councils are not sacred Scripture.",
+      "Sacred authors write by God's immediate revelation or inspiration, whereas popes and councils reach their judgment by inquiry."
+    ],
+    "concepts": [
+      "scriptura sacra",
+      "inspiratio",
+      "revelatio",
+      "assistentia Spiritus sancti",
+      "disquisitio",
+      "definitio concilii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1004",
+        "Z4Yt34-d1e303-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1128": {
+    "summary": "Shows from Jerusalem and Nicaea that the Spirit assists fathers who inquire and not those who sleep. Adds a second difference: the Spirit was with the sacred writers in every detail, but is with councils only in what is necessary for salvation. They can therefore err on philosophy or on facts, and popes have judged differently about Catherine's stigmata without any danger to faith. An objection about the decrees of Jerusalem is raised.",
+    "claims": [
+      "The Holy Spirit assists councils only in what is necessary for salvation.",
+      "Councils and popes can err in questions of philosophy and of historical fact.",
+      "The Spirit assists those who inquire diligently."
+    ],
+    "concepts": [
+      "assistentia Spiritus sancti",
+      "necessaria ad salutem",
+      "quaestio facti",
+      "philosophia",
+      "diligentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1020"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1263": {
+    "summary": "Second objection: if popes and councils can err when they are not diligent, and we do not know whether they were diligent, all their definitions are uncertain.",
+    "claims": [],
+    "concepts": [
+      "diligentia",
+      "certitudo definitionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1128"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1279": {
+    "summary": "Answers the first objection: the decree of Jerusalem is Scripture because Luke included it in his history, just as Pilate's words belong to the canon because the evangelist wrote them. The apostolic canons handed down by Clement are therefore not Scripture, though some Fathers speak loosely.",
+    "claims": [
+      "Words are canonical because a sacred author wrote them and not because of who spoke them."
+    ],
+    "concepts": [
+      "canon",
+      "auctor sacer",
+      "concilium Hierosolymitanum",
+      "canones apostolorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1128"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1325": {
+    "summary": "Takes up the second objection, which troubled Silvester. Some reply that the Apostolic See errs only when the pope judges without due counsel. Cano grants that rash judgments would have no force, but holds that to doubt the judges' diligence would weaken every definition. God, who promises an end, also provides the means to it: in promising the Church firmness of faith he has promised the prayers and other helps by which it is preserved.",
+    "claims": [
+      "God, in promising the Church firmness in faith, also provides the means to preserve it.",
+      "To make definitions depend on proof of diligence would undermine them all."
+    ],
+    "concepts": [
+      "diligentia",
+      "finis et media",
+      "sedes apostolica",
+      "providentia",
+      "Silvester Prierias"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1263"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1451": {
+    "summary": "Concludes that pope and council always do what is needed when they pronounce on faith. If God promised a rich harvest, it would be foolish to doubt whether men would sow. If something necessary were omitted, the faithful, who must obey, would err, and even blameless error is excluded from the Church; and every judgment would need another about its diligence.",
+    "claims": [
+      "When pope or council defines the faith, nothing necessary to a right judgment has been omitted.",
+      "A definition does not need a further judgment about the diligence behind it."
+    ],
+    "concepts": [
+      "diligentia",
+      "finis et media",
+      "infallibilitas",
+      "error inculpatus",
+      "promissio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1325",
+        "Z4Yt34-d1e437-d1e319"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1592": {
+    "summary": "Answers the argument from Gratian: he misread Augustine, perhaps through a corrupt manuscript. Augustine speaks of the authority of churches that received apostolic letters, not of papal decretals as canonical Scripture.",
+    "claims": [
+      "Augustine does not count papal decretals among the canonical Scriptures."
+    ],
+    "concepts": [
+      "Gratianus",
+      "epistolae decretales",
+      "canon",
+      "emendatio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1020"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1637": {
+    "summary": "Answers the argument from Innocent: canon law is sometimes called sacred or divine to distinguish it from civil law, and that is another sense of 'sacred scripture'. The quoted saying is in any case Augustine's.",
+    "claims": [
+      "Canon law is called sacred only by contrast with civil law."
+    ],
+    "concepts": [
+      "ius canonicum",
+      "aequivocatio",
+      "scriptura sacra"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1020"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e1705": {
+    "summary": "Contains the last reply to the third question and the whole fourth question. Councils can define two kinds of conclusion: those drawn from what is believed, alone or with a premise known by natural light, which belong to faith secondarily; and those that the Spirit revealed to the apostles and the council makes clear, which belong to faith properly. No new revelations are to be expected: councils judge the sense of Scripture, trace apostolic traditions and determine what follows from them, using the loci described in this work. Fourth question: how are a council's decrees of faith to be recognized? They must bind the whole Church to believe. The signs are that those who hold the contrary are judged heretics; the form 'if anyone says, let him be anathema'; automatic excommunication; and an express statement that something is to be firmly believed as a doctrine of faith. What is said as opinion, explanation, reply or in passing is not a definition. Firmiter thus does not define that angels are incorporeal or were created together with the world.",
+    "claims": [
+      "Conclusions drawn from revealed premises belong to faith secondarily and mediately.",
+      "Revelation was completed with the apostles, and councils only declare or infer from it.",
+      "A decree of faith is one that is proposed to the whole Church with an obligation to believe.",
+      "What a council says by way of explanation or in passing is not a definition of faith."
+    ],
+    "concepts": [
+      "conclusio theologica",
+      "revelatio",
+      "definitio fidei",
+      "notae definitionis",
+      "anathema",
+      "obligatio credendi",
+      "obiter dicta",
+      "angeli",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1020",
+        "Z4Yt34-d1e353-d1e160"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2182": {
+    "summary": "Last question: can councils err in morals? First argument that they can: Christ prayed only that Peter's faith should not fail.",
+    "claims": [],
+    "concepts": [
+      "mores",
+      "infallibilitas",
+      "oratio Christi pro Petro"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2198": {
+    "summary": "Second argument: only what is revealed is believed with certain faith, and decisions on morals are not a matter of faith.",
+    "claims": [],
+    "concepts": [
+      "revelatio",
+      "mores",
+      "certitudo fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2182"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2209": {
+    "summary": "Third argument, from canonization and the approval of religious orders. Aquinas and Antoninus say only that it is piously believed that the Church does not err in canonizing, since it relies on human witnesses; and some orders have been approved with harm to religion.",
+    "claims": [],
+    "concepts": [
+      "canonizatio",
+      "testimonium humanum",
+      "approbatio ordinum",
+      "pia credulitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2182"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2285": {
+    "summary": "Prepares the answer with a first division: theological questions are either speculative or practical.",
+    "claims": [
+      "Theological questions concern either contemplation or conduct."
+    ],
+    "concepts": [
+      "quaestio speculativa",
+      "quaestio practica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2182"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2299": {
+    "summary": "Second division: some questions must be known for salvation and others are only useful.",
+    "claims": [
+      "Not every theological question concerns what is necessary for salvation."
+    ],
+    "concepts": [
+      "necessaria ad salutem",
+      "utilia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2285"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2315": {
+    "summary": "Explains that 'Church' here means general councils and the pope, whose judgments are connected like body and head, and turns from faith to morals.",
+    "claims": [
+      "The judgments of Church, councils and Apostolic See are one connected authority."
+    ],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "sedes apostolica",
+      "iudicium morum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2285"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2352": {
+    "summary": "First conclusion: the Church cannot err in teaching the morals necessary for salvation, such as whether the laity must receive both species. God does not fail in what is necessary, and Christ's sheep need moral teaching as much as teaching on faith.",
+    "claims": [
+      "The Church cannot err in teaching on morals necessary for salvation."
+    ],
+    "concepts": [
+      "doctrina morum",
+      "necessaria ad salutem",
+      "infallibilitas",
+      "communio sub una specie"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2299",
+        "Z4Yt34-d1e523-d1e2315"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2411": {
+    "summary": "Further proofs: Paul calls the Church the pillar of truth in a context that concerns conduct; an error would make Christ, who commands obedience to the pastors, responsible; the gospel law is complete; and the keys open what is closed by ignorance of either kind. Private acts of the keys can go wrong, but not judgments common to the whole Church.",
+    "claims": [
+      "The keys extend to questions of morals as well as of faith.",
+      "A pope can err in private acts of the keys, but not in common judgments on what is necessary."
+    ],
+    "concepts": [
+      "columna veritatis",
+      "potestas clavium",
+      "iudicium commune",
+      "iudicium privatum",
+      "lex evangelica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2352"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2513": {
+    "summary": "Confirms this from Constance and Martin V, who condemn those who say that the Church errs in giving communion under one species.",
+    "claims": [
+      "The Church does not err in its practice of communion under one species."
+    ],
+    "concepts": [
+      "communio sub una specie",
+      "concilium Constantiense",
+      "consuetudo ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2352"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2539": {
+    "summary": "Second conclusion: in a serious matter important for Christian conduct, the Church cannot command the whole people anything contrary to the gospel or natural reason. This does not approve every law: in some of them prudence and moderation are lacking.",
+    "claims": [
+      "The Church cannot impose on all the faithful, in a serious matter, a law contrary to the gospel or to natural reason.",
+      "Church laws can lack prudence and moderation."
+    ],
+    "concepts": [
+      "lex ecclesiastica",
+      "ratio naturalis",
+      "evangelium",
+      "prudentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2352"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2577": {
+    "summary": "Proves the second conclusion: the Church cannot define vice as virtue, and a law that approved evil would do so in effect, making Christ the author of the error. What holds of the Church holds of the council that represents it. The end of the paragraph is damaged.",
+    "claims": [
+      "A Church law commanding evil would amount to an error in faith."
+    ],
+    "concepts": [
+      "lex ecclesiastica",
+      "virtus et vitium",
+      "repraesentatio ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2539"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2632": {
+    "summary": "Asks whether it is heresy to call some custom of the Church bad, and declines to say so. Constance so declared, but it had no head at the time, and a council without its head is not certain in decreeing on faith; Martin V condemned such people 'as heretics or as savouring of heresy'. Trent worded its canon on the eucharistic procession with similar care. Cano distinguishes customs received from Christ and the apostles, where to charge the Church with error is heresy, from later ones, where it is rash and may savour of heresy but is not heresy.",
+    "claims": [
+      "It is not heresy, though it is rash, to say that the Church errs in a custom introduced after the apostles.",
+      "To say that the Church errs in a custom received from Christ and the apostles is heresy.",
+      "A council without its head cannot decree with certainty on faith."
+    ],
+    "concepts": [
+      "consuetudo ecclesiae",
+      "haeresis",
+      "sapiens haeresim",
+      "censura theologica",
+      "concilium sine capite",
+      "traditio apostolica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2539",
+        "Z4Yt34-d1e523-d1e2513"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2840": {
+    "summary": "Third conclusion: the Church can err through ignorance in matters that concern particular persons or churches, not only in facts but in particular precepts, as when it orders a man secretly married to live with a second wife. The reason is general: no decree can be certain if one of its premises is uncertain, since the conclusion follows the weaker part. Judgments that rest on human testimony, such as canonizations, do not therefore yield certain faith, though it is rash and irreligious to question them.",
+    "claims": [
+      "The Church can err in judgments and precepts that concern particular persons.",
+      "No decree of the Church is more certain than the least certain premise on which it depends.",
+      "Canonization does not rest on certain faith, but to deny it is rash and irreligious."
+    ],
+    "concepts": [
+      "iudicium particulare",
+      "quaestio facti",
+      "conclusio sequitur debiliorem partem",
+      "canonizatio",
+      "temeritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2539",
+        "Z4Yt34-d1e523-d1e2209"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e2942": {
+    "summary": "Strengthens the last point: to doubt one canonization would open all the saints' holiness to doubt, and a law that the damned should be honoured would be a serious error in morals. God must therefore be believed to prevent it by special providence. Those who deny this are rash and irreligious, not heretics.",
+    "claims": [
+      "God by special providence keeps the Church from error in canonizing saints.",
+      "To deny the Church's judgment in canonization is rash but not heretical."
+    ],
+    "concepts": [
+      "canonizatio",
+      "providentia specialis",
+      "cultus sanctorum",
+      "temeritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2840"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e3018": {
+    "summary": "Defers fuller treatment of the last argument, on religious orders, to another occasion.",
+    "claims": [],
+    "concepts": [
+      "approbatio ordinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2209"
+      ]
+    }
+  },
+  "Z4Yt34-d1e523-d1e3027": {
+    "summary": "Answers it briefly. Those who defend every papal judgment without distinction weaken the Apostolic See: Peter does not need our lies or flattery. Approving an order depends on prudence as well as knowledge, and in this popes can err; councils and later popes have suppressed orders already approved. Privileges now easily granted, or extorted, are not certain judgments of the Apostolic See.",
+    "claims": [
+      "Indiscriminate defence of papal judgments weakens the authority of the Apostolic See.",
+      "The pope can err in approving a religious order.",
+      "Papal privileges are not judgments that bind all the faithful."
+    ],
+    "concepts": [
+      "approbatio ordinum",
+      "prudentia",
+      "privilegium",
+      "sedes apostolica",
+      "adulatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e523-d1e2209",
+        "Z4Yt34-d1e523-d1e2840"
+      ]
+    }
+  }
+}

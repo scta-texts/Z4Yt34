@@ -1,0 +1,244 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:56:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e478.xml"
+  },
+  "Z4Yt34-d1e478": {
+    "summary": "Book 5, chapter 1 collects twelve arguments against the authority of councils: the bishops are not the whole Church; the Jewish council condemned Christ; a covenant like Levi's can be lost through sin; councils have erred, contradicted and corrected one another; and a council is either uncertain without the pope or superfluous with him. They are answered in chapter 6.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum",
+      "error in fide",
+      "concilium supra papam",
+      "pactum",
+      "Romanus pontifex"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e478-d1e109",
+        "Z4Yt34-d1e478-d1e125",
+        "Z4Yt34-d1e478-d1e134",
+        "Z4Yt34-d1e478-d1e143",
+        "Z4Yt34-d1e478-d1e164",
+        "Z4Yt34-d1e478-d1e186",
+        "Z4Yt34-d1e478-d1e316",
+        "Z4Yt34-d1e478-d1e358",
+        "Z4Yt34-d1e478-d1e374",
+        "Z4Yt34-d1e478-d1e411",
+        "Z4Yt34-d1e478-d1e430",
+        "Z4Yt34-d1e478-d1e454",
+        "Z4Yt34-d1e478-d1e493"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e109": {
+    "summary": "Printed title of Book 5, on the authority of councils, which is placed fourth among the loci.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum",
+      "loci theologici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e478-d1e125": {
+    "summary": "Printed title of the chapter: containing the arguments that heretics use to weaken the authority of this locus.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e134": {
+    "summary": "Places the authority of councils directly after that of the Church and announces that heretics attack it with many arguments.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum",
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "Z4Yt34-d1e478-d1e143": {
+    "summary": "First argument: the Church as a whole is the pillar of truth, but only cardinals and bishops attend a council. They are fewer than the rest of the Church, and not superior in virtue or wisdom, so that the Church should be the rule for the council and not the reverse.",
+    "claims": [],
+    "concepts": [
+      "columna veritatis",
+      "episcopi",
+      "regula fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e164": {
+    "summary": "Second argument: the priests and Pharisees held a council and gave an impious judgment against Christ, and bishops could do the same.",
+    "claims": [],
+    "concepts": [
+      "concilium",
+      "sacerdotium",
+      "iudicium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e186": {
+    "summary": "Third argument: if bishops cannot err, this must rest on a covenant, but none appears. If there is one, it must be understood like the covenant with Levi, which Malachi says was broken through the priests' sins. Jerome holds that God's promises are fulfilled for those who keep his commandments, and applies the prophets' rebukes of blind shepherds to the clergy of his own time.",
+    "claims": [],
+    "concepts": [
+      "pactum",
+      "sacerdotium",
+      "promissio conditionalis",
+      "ignorantia pastorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e316": {
+    "summary": "Fourth argument: Christ's promise to be present where two or three are gathered would prove as much for provincial councils, yet Cyprian's council at Carthage erred on baptism. The promise also holds only for those gathered in Christ's name, and the bishops would first have to prove that they are.",
+    "claims": [],
+    "concepts": [
+      "congregatio in nomine Christi",
+      "concilium provinciale",
+      "rebaptismus",
+      "verbum Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e358": {
+    "summary": "Fifth argument: the councils of Rimini, Second Ephesus and Constantinople under the emperor Leo erred, though very many bishops were present.",
+    "claims": [],
+    "concepts": [
+      "concilium generale",
+      "error in fide"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e374": {
+    "summary": "Three arguments run together. The council in Trullo, taken as the sixth synod, erred in several canons; Albert Pighius found errors in the acts of the sixth and seventh synods; and Constance defined that a council is above the pope while Florence and Fifth Lateran defined the opposite.",
+    "claims": [],
+    "concepts": [
+      "canones Trullani",
+      "Albertus Pighius",
+      "concilium supra papam",
+      "contradictio conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e411": {
+    "summary": "Ninth argument: Basel declared it heretical to deny that a council is above the pope, yet no one since has regarded those who deny it as heretics.",
+    "claims": [],
+    "concepts": [
+      "concilium Basiliense",
+      "concilium supra papam",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e430": {
+    "summary": "Tenth argument: Augustine says that earlier plenary councils are often corrected by later ones, and Isidore gives a rule for choosing between councils that disagree.",
+    "claims": [],
+    "concepts": [
+      "emendatio conciliorum",
+      "concilium plenarium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e454": {
+    "summary": "Eleventh argument, a dilemma: a council without its head has sometimes erred, and with its head it is needless, because the pope can pronounce rightly on faith without it. Gregory of Nazianzus says he never saw a council come to a good end.",
+    "claims": [],
+    "concepts": [
+      "concilium sine capite",
+      "Romanus pontifex",
+      "utilitas concilii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  },
+  "Z4Yt34-d1e478-d1e493": {
+    "summary": "Last argument, from Oecolampadius: a Roman council forced Berengar to swear to false words about the eucharist. Luther's bare assertions that Constance and even the council of the apostles erred are added. Cano will nevertheless defend this locus.",
+    "claims": [],
+    "concepts": [
+      "Berengarius",
+      "eucharistia",
+      "Lutherus",
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e134"
+      ]
+    }
+  }
+}

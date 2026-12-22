@@ -1,0 +1,238 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:53:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e449.xml"
+  },
+  "Z4Yt34-d1e449": {
+    "summary": "Book 4, chapter 5 defends the claim that the Church's pastors cannot all err. The apostles did not all lose faith at the Passion, and were not yet pastors. The harder objection, that only the Church of the holy is the pillar of truth, is answered from the purpose of the promises: gifts meant for the common good must belong to a Church that can be seen and that includes the wicked. The formula 'I believe the Church', not 'in' it, marks the Church as something believed and not as the end of faith.",
+    "claims": [
+      "The Church's pastors cannot all err together in faith.",
+      "The visible Church, good and bad, is the pillar of truth.",
+      "The Church is not the end of faith."
+    ],
+    "concepts": [
+      "pastores ecclesiae",
+      "columna veritatis",
+      "ecclesia visibilis",
+      "credere in ecclesiam",
+      "claves ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e449-d1e109",
+        "Z4Yt34-d1e449-d1e116",
+        "Z4Yt34-d1e449-d1e155",
+        "Z4Yt34-d1e449-d1e171",
+        "Z4Yt34-d1e449-d1e181",
+        "Z4Yt34-d1e449-d1e188",
+        "Z4Yt34-d1e449-d1e364",
+        "Z4Yt34-d1e449-d1e637",
+        "Z4Yt34-d1e449-d1e728",
+        "Z4Yt34-d1e449-d1e757",
+        "Z4Yt34-d1e449-d1e819"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e109": {
+    "summary": "Printed title of the chapter: setting out some objections against the last conclusion.",
+    "claims": [],
+    "concepts": [
+      "pastores ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e116": {
+    "summary": "Raises an objection made by some theologians: at the Passion all the apostles lost faith, which remained in the Virgin alone, as the one candle left burning in the liturgy signifies; so all the bishops could lose it too.",
+    "claims": [],
+    "concepts": [
+      "fides apostolorum",
+      "passio Christi",
+      "pastores ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e837"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e155": {
+    "summary": "First argument for the objection: Christ foretold that all would be scandalized and the sheep scattered.",
+    "claims": [],
+    "concepts": [
+      "scandalum",
+      "fides apostolorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e171": {
+    "summary": "Second argument: the apostles took the women's news of the resurrection for nonsense.",
+    "claims": [],
+    "concepts": [
+      "resurrectio",
+      "incredulitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e181": {
+    "summary": "Third argument: Christ rebuked them all for unbelief.",
+    "claims": [],
+    "concepts": [
+      "incredulitas",
+      "fides apostolorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e188": {
+    "summary": "Fourth argument, from Augustine, and the reply to them all. It is not even probable that all the apostles lost faith, since the Gospels blame some and not all, and faith once received is lost only by unbelief. The arguments show at most a failure to confess the faith, or the loss of living faith. Even if they had lost it, they were not yet the Church's pastors. That pastors are men who can be deceived proves nothing either, for so were prophets and apostles, and it is not human nature but the Spirit's government that preserves them.",
+    "claims": [
+      "The apostles did not all lose faith at the Passion.",
+      "Failure to confess faith is different from loss of faith.",
+      "Pastors are fallible by nature but are preserved together in the truth by the Holy Spirit."
+    ],
+    "concepts": [
+      "fides apostolorum",
+      "confessio fidei",
+      "fides viva",
+      "pastores ecclesiae",
+      "Spiritus veritatis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e155",
+        "Z4Yt34-d1e449-d1e171",
+        "Z4Yt34-d1e449-d1e181"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e364": {
+    "summary": "Explains first why we say that we believe the Church and not 'in' the Church: not because men are liars, but because the Church is not the end of our faith. Then a harder question is raised: is the 'pillar of truth' the Church of the holy, as heretics claim, or the Church that contains the wicked? Four arguments are given for the first. Cano replies in general that if the promises belonged only to the good, no law, sacrament or definition would be sure. The promises were made to the Church that the apostles founded, a visible and mixed body; the real commonwealth is to be considered and not an imaginary one.",
+    "claims": [
+      "We believe the Church but not in the Church, because it is not the end of faith.",
+      "Christ's promises were made to the visible Church that contains good and bad.",
+      "If the promises belonged only to the just, no definition of the Church would be certain."
+    ],
+    "concepts": [
+      "credere in ecclesiam",
+      "columna veritatis",
+      "ecclesia sanctorum",
+      "ecclesia visibilis",
+      "promissio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e319",
+        "Z4Yt34-d1e426-d1e472"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e637": {
+    "summary": "Answers the first argument. When a word is ambiguous one may not choose a sense at will, but must look to context and to the nature of the thing. Gifts meant for the common good would be useless, and even harmful, if they belonged to hidden members. The mixed Church is also properly, and not loosely, called the Church, since the word does not mean a perfect virtue.",
+    "claims": [
+      "An ambiguous word must be interpreted from its context and subject matter.",
+      "The mixed body of good and bad is properly called the Church."
+    ],
+    "concepts": [
+      "aequivocatio",
+      "ratio interpretandi",
+      "ecclesia visibilis",
+      "bonum commune"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e364"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e728": {
+    "summary": "Second answer to Jerome's testimony: in phrases such as 'the Church of Christ' the genitive draws the mind to the good, though God's people includes sinners.",
+    "claims": [],
+    "concepts": [
+      "ecclesia Christi",
+      "populus Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e637"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e757": {
+    "summary": "Answers the remaining arguments. God's house is also the great house with its different vessels. When Augustine says that only the just have the keys, he means not that only they exercise power but that the gifts were given for the sake of the good, as goods are given to stewards for the household.",
+    "claims": [
+      "The keys were given for the sake of the good, though the wicked can also administer them."
+    ],
+    "concepts": [
+      "claves ecclesiae",
+      "potestas ecclesiastica",
+      "dispensator",
+      "domus Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e364"
+      ]
+    }
+  },
+  "Z4Yt34-d1e449-d1e819": {
+    "summary": "Illustrates this by gifts made to bishops for the poor, and explains in the same way Augustine's words that the unity of the Church, and not one man Peter, received the keys: Peter and the ministers received them for the Church's sake. Other interpretations are listed.",
+    "claims": [
+      "Peter received the keys for the sake of the Church and not for himself."
+    ],
+    "concepts": [
+      "claves ecclesiae",
+      "Petrus",
+      "unitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e449-d1e757"
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:56:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e511.xml"
+  },
+  "Z4Yt34-d1e511": {
+    "summary": "Book 5, chapter 4 states the doctrine of the book in eight conclusions. The deciding factor throughout is the pope's confirmation: with it any council, general, provincial or episcopal, gives a certain argument in faith; without it none does, however large or lawfully assembled. Unconfirmed local councils still provide probable arguments. Behind this stands the claim that controversies of faith require a living judge.",
+    "claims": [
+      "A council confirmed by the pope cannot err in faith.",
+      "A council not confirmed by the pope can err, even if it is general.",
+      "Unconfirmed local councils give probable arguments."
+    ],
+    "concepts": [
+      "confirmatio pontificis",
+      "concilium generale",
+      "concilium provinciale",
+      "synodus episcopalis",
+      "iudex vivus",
+      "argumentum probabile"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e511-d1e109",
+        "Z4Yt34-d1e511-d1e116",
+        "Z4Yt34-d1e511-d1e214",
+        "Z4Yt34-d1e511-d1e262",
+        "Z4Yt34-d1e511-d1e517",
+        "Z4Yt34-d1e511-d1e602",
+        "Z4Yt34-d1e511-d1e652",
+        "Z4Yt34-d1e511-d1e665",
+        "Z4Yt34-d1e511-d1e798",
+        "Z4Yt34-d1e511-d1e868",
+        "Z4Yt34-d1e511-d1e902",
+        "Z4Yt34-d1e511-d1e1041"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e109": {
+    "summary": "Printed title of the chapter: setting out the conclusions that contain the authority of this locus.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e116": {
+    "summary": "First conclusion: a general council neither assembled nor confirmed by the pope's authority can err in faith, as Rimini and Constantinople under Leo did. Popes and councils themselves say that a council without the Roman bishop has no force. Bucer calls this a lie and appeals to Nicaea and the apostolic canons.",
+    "claims": [
+      "A general council without the pope's authority can err in faith."
+    ],
+    "concepts": [
+      "concilium generale",
+      "Romanus pontifex",
+      "error in fide",
+      "Bucerus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e358"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e214": {
+    "summary": "Answers Bucer: his histories tell against him, and the canons he cites concern provincial synods, whereas general councils cannot be assembled without the pope any more than a kingdom's estates without the king. To say that a council's decrees hold when they are 'for the truth' decides nothing, unless someone can say when that is so.",
+    "claims": [
+      "A general council cannot be assembled without the pope's consent."
+    ],
+    "concepts": [
+      "convocatio",
+      "concilium generale",
+      "iudex controversiarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e262": {
+    "summary": "Contains the second and third conclusions. Second: even a general council assembled by the pope can err in faith if he does not confirm it, as Second Ephesus and Basel show. Third: a general council confirmed by the pope makes doctrine certain, and the contrary is heretical. Without this, condemned heresies would return, the Nicene creed would be doubtful, and no way to settle questions of faith would remain, since Scripture is a mute judge that cannot say how its own words are to be taken. The people would have either to follow an erring council into error or to resist, against 'who hears you hears me'. The Pharisees are to be heard when they teach God's law, not when they teach their own.",
+    "claims": [
+      "A general council assembled but not confirmed by the pope can err in faith.",
+      "A general council confirmed by the pope cannot err in faith, and to deny this is heretical.",
+      "Controversies of faith need a living judge, since Scripture cannot pronounce on its own meaning."
+    ],
+    "concepts": [
+      "confirmatio pontificis",
+      "concilium generale",
+      "iudex vivus",
+      "scriptura muta",
+      "infallibilitas",
+      "cathedra Moysi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e116",
+        "Z4Yt34-d1e500-d1e261"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e517": {
+    "summary": "Further proofs of the third conclusion. Martin V has suspects asked whether they believe that a general council represents the universal Church; Augustine calls its judgment the agreement of the whole Church; Paul referred a dispute to the council at Jerusalem, whose decision both sides obeyed and which called its judgment that of the Holy Spirit; and the Church has always regarded those condemned by councils as heretics.",
+    "claims": [
+      "A general council represents the universal Church.",
+      "The judgment of a confirmed council is the judgment of the Holy Spirit."
+    ],
+    "concepts": [
+      "repraesentatio ecclesiae",
+      "concilium Hierosolymitanum",
+      "Spiritus sanctus",
+      "consensus ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e262"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e602": {
+    "summary": "Fourth conclusion: a provincial council not confirmed by the pope can err in faith, as several did. If a general council without him can err, a provincial one can do so all the more.",
+    "claims": [
+      "An unconfirmed provincial council can err in faith."
+    ],
+    "concepts": [
+      "concilium provinciale",
+      "error in fide"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e652": {
+    "summary": "Fifth conclusion: a provincial council confirmed by the pope cannot err in faith, since many heretics were condemned only by such councils.",
+    "claims": [
+      "A provincial council confirmed by the pope cannot err in faith."
+    ],
+    "concepts": [
+      "concilium provinciale",
+      "confirmatio pontificis",
+      "damnatio haereticorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e602"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e665": {
+    "summary": "Gives examples and proofs of the fifth conclusion. It would not be possible to assemble a general council against every heretic; no confirmed provincial council has ever erred; the seventh and eighth synods accept local councils; and the council of Jerusalem was itself provincial, yet was believed because Peter presided. This answers Erasmus, who thought himself not strictly bound by Milevis.",
+    "claims": [
+      "The certainty of a confirmed provincial council comes from the pope, who cannot err in judging faith."
+    ],
+    "concepts": [
+      "concilium provinciale",
+      "concilium Milevitanum",
+      "Petrus",
+      "Erasmus",
+      "confirmatio pontificis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e652"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e798": {
+    "summary": "Sixth conclusion: provincial councils without papal confirmation still give a probable argument, since very few of them went astray, and since the Church, by not resisting what became known to it, tacitly approved the rest.",
+    "claims": [
+      "An unconfirmed provincial council supplies a probable argument in matters of faith.",
+      "An error that the Church knows and does not resist would be approved by it."
+    ],
+    "concepts": [
+      "argumentum probabile",
+      "concilium provinciale",
+      "consensus tacitus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e602"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e868": {
+    "summary": "Seventh conclusion: an episcopal synod whose decrees of faith the pope confirms gives a certain argument. The only case Cano recalls is the synod of Alcalá under Carrillo, which condemned a master of Osma for errors on the keys and penance.",
+    "claims": [
+      "An episcopal synod confirmed by the pope gives a certain argument."
+    ],
+    "concepts": [
+      "synodus episcopalis",
+      "confirmatio pontificis",
+      "Petrus de Osma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e652"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e902": {
+    "summary": "Last conclusion: an episcopal synod by itself gives a probable but not a certain judgment of heresy. Lucius III excommunicates those whom bishops with their clergy have judged heretics. Some restrict this to manifest heresy, because faith is the concern of all; Cano thinks it more probable that it applies simply, because the text says 'judged' and not 'declared' and uses one verb of the Roman Church and of bishops.",
+    "claims": [
+      "An episcopal synod gives a probable judgment of heresy, but not a certain one.",
+      "Local synods can truly judge a case of heresy and not merely declare it."
+    ],
+    "concepts": [
+      "synodus episcopalis",
+      "iudicium haeresis",
+      "excommunicatio",
+      "Ad abolendam"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e868"
+      ]
+    }
+  },
+  "Z4Yt34-d1e511-d1e1041": {
+    "summary": "Completes the last conclusion with a third case, heresy not evident to all but recognized as such by learned theologians. In such cases local tribunals and inquisitors judge lawfully, though their judgments can be false; where the bishops and theologians themselves disagree, the matter goes to the Apostolic See. That a cause concerns everyone does not stop lesser judges from hearing it, as with treason.",
+    "claims": [
+      "Local synods and inquisitors lawfully judge cases of faith on which theologians agree, though they can err.",
+      "Disputed questions of faith must be referred to the Apostolic See."
+    ],
+    "concepts": [
+      "iudicium haeresis",
+      "inquisitores",
+      "sedes apostolica",
+      "haeresis manifesta",
+      "pertinacia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e511-d1e902"
+      ]
+    }
+  }
+}

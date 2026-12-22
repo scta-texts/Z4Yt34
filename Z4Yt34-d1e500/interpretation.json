@@ -1,0 +1,86 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:56:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e500.xml"
+  },
+  "Z4Yt34-d1e500": {
+    "summary": "Book 5, chapter 3 sorts councils in two ways, by extent (general, provincial and episcopal) and by their relation to the pope (assembled by his authority or not, confirmed by him or not). The next chapter assigns a degree of authority to each class.",
+    "claims": [
+      "Councils differ in extent and in their relation to papal summons and confirmation."
+    ],
+    "concepts": [
+      "genera conciliorum",
+      "concilium generale",
+      "concilium provinciale",
+      "confirmatio pontificis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e500-d1e109",
+        "Z4Yt34-d1e500-d1e116",
+        "Z4Yt34-d1e500-d1e261"
+      ]
+    }
+  },
+  "Z4Yt34-d1e500-d1e109": {
+    "summary": "Printed title of the chapter: setting out the various kinds of synod.",
+    "claims": [],
+    "concepts": [
+      "genera conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e500"
+      ]
+    }
+  },
+  "Z4Yt34-d1e500-d1e116": {
+    "summary": "Corrects Gratian's twofold division by adding a third kind: general, provincial and episcopal councils. A council is general when all the bishops are lawfully summoned and there is also a general gathering, though not every bishop must be present; absence through malice or neglect does not remove the name, or the first four councils would lose it. Provincial councils are summoned by a metropolitan or primate, episcopal synods by each bishop in his diocese.",
+    "claims": [
+      "A general council requires a general summons and a general gathering, but not the presence of every bishop.",
+      "Councils are general, provincial or episcopal."
+    ],
+    "concepts": [
+      "concilium generale",
+      "concilium provinciale",
+      "synodus episcopalis",
+      "convocatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e489-d1e199"
+      ]
+    }
+  },
+  "Z4Yt34-d1e500-d1e261": {
+    "summary": "Adds a second division that cuts across the first: councils assembled by the pope's authority or not, and councils confirmed by him or not. Second Ephesus and Basel were summoned by popes but not confirmed; Constance was confirmed though not so assembled. This sets the order of the conclusions.",
+    "claims": [
+      "A council can be assembled by the pope without being confirmed by him, and the reverse."
+    ],
+    "concepts": [
+      "confirmatio pontificis",
+      "convocatio",
+      "concilium Constantiense",
+      "concilium Basiliense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e500-d1e116"
+      ]
+    }
+  }
+}

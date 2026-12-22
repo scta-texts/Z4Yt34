@@ -1,0 +1,135 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:52:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e426.xml"
+  },
+  "Z4Yt34-d1e426": {
+    "summary": "Book 4, chapter 3 refutes three errors that confine the Church to the perfect, the predestined or the just. Besides Scripture, Cano's constant argument is that such a Church could not be recognized, and so its rulers would have no certain power and its judgments no force. The Church is visible and comprises all the faithful, good and bad.",
+    "claims": [
+      "The Church comprises all the faithful, both good and bad.",
+      "A hidden Church could make no certain judgment of faith."
+    ],
+    "concepts": [
+      "membrum ecclesiae",
+      "ecclesia visibilis",
+      "potestas ecclesiastica",
+      "praedestinati",
+      "peccatores"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e426-d1e109",
+        "Z4Yt34-d1e426-d1e116",
+        "Z4Yt34-d1e426-d1e160",
+        "Z4Yt34-d1e426-d1e273",
+        "Z4Yt34-d1e426-d1e472"
+      ]
+    }
+  },
+  "Z4Yt34-d1e426-d1e109": {
+    "summary": "Printed title of the chapter: on who the faithful are of whom the Church is truly and properly composed.",
+    "claims": [],
+    "concepts": [
+      "membrum ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e426"
+      ]
+    }
+  },
+  "Z4Yt34-d1e426-d1e116": {
+    "summary": "Distinguishes three errors about the parts of the Church: that only the perfect belong to it (Cathars, Donatists, Anabaptists), only the predestined (Wyclif, Hus), or only the good (the leading Lutherans).",
+    "claims": [
+      "Three errors restrict the Church to the perfect, the predestined or the just."
+    ],
+    "concepts": [
+      "membrum ecclesiae",
+      "perfecti",
+      "praedestinati",
+      "Donatistae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e415-d1e268"
+      ]
+    }
+  },
+  "Z4Yt34-d1e426-d1e160": {
+    "summary": "Refutes the first error. Scripture teaches that no one on earth is without sin; Peter himself was rebuked; and Paul finds the weak and disorderly in the churches. If its members had to be spotless there would be no Church on earth.",
+    "claims": [
+      "No member of the Church on earth is wholly without sin."
+    ],
+    "concepts": [
+      "perfectio",
+      "peccatum",
+      "ecclesia militans"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e426-d1e116",
+        "Z4Yt34-d1e404-d1e550"
+      ]
+    }
+  },
+  "Z4Yt34-d1e426-d1e273": {
+    "summary": "Refutes the second error, first by its consequences, condemned at Constance: if office depended on predestination, no one could know who his rulers were, and every law and definition would be in doubt. Then Scripture is cited: the city on the hill, the net, the field and the ten virgins show a visible and mixed Church. People are named God's people, sons and members by present justice and not by foreknowledge, and baptism, not predestination, brings them into the body.",
+    "claims": [
+      "The Church does not consist only of the predestined.",
+      "If ecclesiastical power depended on predestination, all laws and definitions would be uncertain.",
+      "Baptism and not predestination makes one a member of the Church."
+    ],
+    "concepts": [
+      "praedestinati",
+      "ecclesia visibilis",
+      "potestas ecclesiastica",
+      "concilium Constantiense",
+      "baptismus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e426-d1e116",
+        "Z4Yt34-d1e404-d1e456"
+      ]
+    }
+  },
+  "Z4Yt34-d1e426-d1e472": {
+    "summary": "Refutes the third error. The same parables, the letters to Corinth and Galatia and the sacrament of penance show that sinners are within the Church. Those who admit only the just want to escape the Church's judgment, since anyone condemned could object that his judges were not good. Christ commanded obedience to the scribes in Moses' seat, and Paul held that a steward's power does not depend on his virtue. The name of the Church therefore covers all the faithful, good and bad.",
+    "claims": [
+      "Sinners who keep the faith are members of the Church.",
+      "Ecclesiastical power does not depend on the virtue of its holder.",
+      "If only the just formed the Church, no judgment of the Church could be certain."
+    ],
+    "concepts": [
+      "peccatores",
+      "potestas ecclesiastica",
+      "iudicium ecclesiae",
+      "ecclesia visibilis",
+      "poenitentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e426-d1e116",
+        "Z4Yt34-d1e404-d1e610"
+      ]
+    }
+  }
+}

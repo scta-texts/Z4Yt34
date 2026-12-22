@@ -1,0 +1,528 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:56:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e534.xml"
+  },
+  "Z4Yt34-d1e534": {
+    "summary": "Book 5, chapter 6 answers the arguments of chapter 1. The councils that erred lacked papal confirmation. The canons in Trullo are not those of the sixth synod and were rejected at Rome, and the decrees of Constance and Basel on the superiority of a council were not definitions of faith. Truth is promised to an office, not to its holder's virtue or learning. The pope's own certainty does not make councils superfluous, because he must judge after deliberation. The defence of Berengar's oath appeals to the sense of the faithful.",
+    "claims": [
+      "The councils that erred were not confirmed by the pope.",
+      "The conciliarist decrees of Constance and Basel are not definitions of faith.",
+      "The canons in Trullo have no authority from the sixth synod."
+    ],
+    "concepts": [
+      "confirmatio pontificis",
+      "canones Trullani",
+      "concilium Constantiense",
+      "concilium Basiliense",
+      "concilium supra papam",
+      "officium et persona",
+      "sensus fidelium"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e534-d1e109",
+        "Z4Yt34-d1e534-d1e116",
+        "Z4Yt34-d1e534-d1e201",
+        "Z4Yt34-d1e534-d1e249",
+        "Z4Yt34-d1e534-d1e283",
+        "Z4Yt34-d1e534-d1e422",
+        "Z4Yt34-d1e534-d1e433",
+        "Z4Yt34-d1e534-d1e477",
+        "Z4Yt34-d1e534-d1e575",
+        "Z4Yt34-d1e534-d1e645",
+        "Z4Yt34-d1e534-d1e705",
+        "Z4Yt34-d1e534-d1e729",
+        "Z4Yt34-d1e534-d1e745",
+        "Z4Yt34-d1e534-d1e756",
+        "Z4Yt34-d1e534-d1e821",
+        "Z4Yt34-d1e534-d1e891",
+        "Z4Yt34-d1e534-d1e1142",
+        "Z4Yt34-d1e534-d1e1160",
+        "Z4Yt34-d1e534-d1e1180",
+        "Z4Yt34-d1e534-d1e1196",
+        "Z4Yt34-d1e534-d1e1454",
+        "Z4Yt34-d1e534-d1e1543",
+        "Z4Yt34-d1e534-d1e1742",
+        "Z4Yt34-d1e534-d1e1784",
+        "Z4Yt34-d1e534-d1e1865"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e109": {
+    "summary": "Printed title of the chapter: in which the arguments of the first chapter are refuted.",
+    "claims": [],
+    "concepts": [
+      "auctoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e116": {
+    "summary": "Answers the first argument: 'Church' is also said of its rulers, and a body's strength depends on its head. Some bishops are unlearned, but so were the apostles. Pastors are firm in faith not because of greater wisdom but by Christ's special care, and unworthy ministers keep their power.",
+    "claims": [
+      "The bishops' firmness in faith comes from Christ's providence and not from their learning."
+    ],
+    "concepts": [
+      "episcopi",
+      "providentia Christi",
+      "ignorantia pastorum",
+      "potestas ordinis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e143",
+        "Z4Yt34-d1e437-d1e121"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e201": {
+    "summary": "Answers the second argument: the priests' deeds were wicked, but Caiaphas's judgment that one man should die for the people was true and, as John says, prophetic, because he was high priest that year. In the same way the pope's judgments can be true though his life is not good.",
+    "claims": [
+      "The truth of a pontiff's judgment does not depend on his life.",
+      "Caiaphas prophesied by reason of his office."
+    ],
+    "concepts": [
+      "Caiphas",
+      "prophetia",
+      "officium et persona",
+      "iudicium pontificis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e164"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e249": {
+    "summary": "Answers the third argument: there is a covenant of truth, first with Peter and his successors, and then with the apostles and the Church, to which the pastors minister. The covenant with the Jewish priesthood was temporary.",
+    "claims": [
+      "Christ promised truth to Peter, to the apostles and to their successors.",
+      "The old covenant and priesthood were temporary."
+    ],
+    "concepts": [
+      "pactum",
+      "promissio Christi",
+      "sacerdotium vetus",
+      "successio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e186"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e283": {
+    "summary": "Continues: the prophets' threats foretold the fall of a priesthood that was growing old, while the promises to the Church are everlasting. Their rebukes concern us too, but the difference between Synagogue and Church must be kept.",
+    "claims": [
+      "The old priesthood was to fail, but the promises to the Church are perpetual."
+    ],
+    "concepts": [
+      "Synagoga et Ecclesia",
+      "foedus aeternum",
+      "prophetia",
+      "sacerdotium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e249"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e422": {
+    "summary": "Adds that Jerome applies the prophets' words to particular churches and priests, and not to the Catholic Church or its priesthood.",
+    "claims": [
+      "Jerome's rebukes concern particular priests and not the priesthood of the whole Church."
+    ],
+    "concepts": [
+      "Hieronymus",
+      "ecclesia particularis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e283"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e433": {
+    "summary": "Raises a difficulty from Isaiah 22: the peg fixed in a sure place, which signifies Christ, will be removed, and all that hangs on it will fall.",
+    "claims": [],
+    "concepts": [
+      "prophetia",
+      "firmitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e249"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e477": {
+    "summary": "Answers from Jerome that this refers to the last days, when the faithful will be few but the Church and its teachers will remain. The reading is in any case anagogical, and no certain argument can be drawn from that sense. Prophets, like preachers, also say of all what is true of most.",
+    "claims": [
+      "No certain argument can be drawn from the anagogical sense.",
+      "The Church and its pastors will last to the end of the world."
+    ],
+    "concepts": [
+      "sensus anagogicus",
+      "sensus litteralis",
+      "novissimi dies",
+      "indefectibilitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e433",
+        "Z4Yt34-d1e460-d1e173"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e575": {
+    "summary": "Answers the fourth argument: the authority of councils does not rest on 'where two or three are gathered', which commends agreement in prayer. If it is applied to councils, those meet in Christ's name that his vicar summons; and for the promise it is enough that those gathered should be either confirmed if right or corrected if wrong.",
+    "claims": [
+      "The authority of councils does not rest on the saying about two or three gathered together.",
+      "A council meets in Christ's name when Christ's vicar summons it."
+    ],
+    "concepts": [
+      "congregatio in nomine Christi",
+      "convocatio",
+      "vicarius Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e316"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e645": {
+    "summary": "Answers the fifth argument: Rimini, Second Ephesus and the iconoclast council were held against the popes, or not confirmed, and were later condemned. The first council of Constantinople, with fewer bishops, is received like the gospels; the difference lies in the confirmation of the one for whom Christ prayed.",
+    "claims": [
+      "The councils that erred lacked papal confirmation."
+    ],
+    "concepts": [
+      "concilium Ariminense",
+      "concilium Ephesinum secundum",
+      "confirmatio pontificis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e358",
+        "Z4Yt34-d1e511-d1e116"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e705": {
+    "summary": "Turns to the sixth argument and asks whether the canons of the council in Trullo have Church authority. First argument that they do: Gratian always cites them as canons of the sixth synod.",
+    "claims": [],
+    "concepts": [
+      "canones Trullani",
+      "sexta synodus",
+      "Gratianus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e374"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e729": {
+    "summary": "Second argument: Innocent III cites the sixth of these canons as belonging to the sixth synod.",
+    "claims": [],
+    "concepts": [
+      "canones Trullani",
+      "Innocentius III"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e745": {
+    "summary": "Third argument: Pope Hadrian is said to approve the canons.",
+    "claims": [],
+    "concepts": [
+      "canones Trullani",
+      "Hadrianus I"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e756": {
+    "summary": "Fourth argument: speakers at the seventh synod, above all Tarasius, attribute them to the sixth, and later popes and councils use them.",
+    "claims": [],
+    "concepts": [
+      "canones Trullani",
+      "septima synodus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e821": {
+    "summary": "Cano takes the opposite view, with Anastasius the Librarian, Theophanes and Humbert. First proof: the sixth synod issued no canons, and the later assembly under Justinian had neither the pope nor his legates, as its subscriptions show.",
+    "claims": [
+      "The council in Trullo was not the sixth synod and had no papal authority."
+    ],
+    "concepts": [
+      "canones Trullani",
+      "sexta synodus",
+      "subscriptiones",
+      "Anastasius Bibliothecarius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e891": {
+    "summary": "Second proof, from Bede and Platina: Popes Sergius and John VII refused to subscribe. Cano then cross-examines the council from its own preface, which admits that it was called to supply canons lacking in the fifth and sixth synods; an assembly without heresy or schism to settle was a pretext of Justinian against the Latins. Its second and third canons approve the apostolic canons and Cyprian's decree on rebaptism and reject the Roman rule on bigamists.",
+    "claims": [
+      "Popes rejected the council in Trullo.",
+      "Some canons of the council in Trullo are contrary to the received doctrine and discipline of the Church."
+    ],
+    "concepts": [
+      "canones Trullani",
+      "Sergius I",
+      "Iustinianus II",
+      "rebaptismus",
+      "canones apostolorum",
+      "quinisexta"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e821"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1142": {
+    "summary": "Objects to canon 13, which lets subdeacons, deacons and priests live with their wives, and imposes a Greek custom on the whole Church.",
+    "claims": [
+      "Canon 13 in Trullo wrongly imposed the Greek custom on the whole Church."
+    ],
+    "concepts": [
+      "coniugium clericorum",
+      "mos Graecorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e891"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1160": {
+    "summary": "Objects to canon 36, which gives Constantinople privileges equal to Rome's; Leo had already opposed this claim, though later popes chose not to contradict it.",
+    "claims": [],
+    "concepts": [
+      "primatus Romanus",
+      "sedes Constantinopolitana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e891"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1180": {
+    "summary": "Objects to the canon that allows only the presanctified offering on the weekdays of Lent.",
+    "claims": [],
+    "concepts": [
+      "missa praesanctificatorum",
+      "quadragesima"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e891"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1196": {
+    "summary": "Finishes the sixth argument and answers the seventh. Canon 55 condemns the Roman Saturday fast, and canon 67 treats a temporary apostolic precept on blood as permanent. Gratian confused Tarasius's words with Hadrian's, and Innocent followed Gratian. What individuals said in passing at the seventh synod was not its judgment, for a council that uses one canon does not approve the rest, any more than Paul approved all of Menander. Pighius's doubts about the sixth and seventh synods need no long answer, since councils are infallible in faith and in what is necessary for salvation, and not in matters of historical fact.",
+    "claims": [
+      "To cite one canon of a collection is not to approve the whole.",
+      "What individuals say in a council in passing is not the council's judgment.",
+      "Councils are infallible in faith and not in their account of historical facts."
+    ],
+    "concepts": [
+      "canones Trullani",
+      "obiter dicta",
+      "Gratianus",
+      "praeceptum temporarium",
+      "Albertus Pighius",
+      "quaestio facti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e534-d1e705",
+        "Z4Yt34-d1e534-d1e745",
+        "Z4Yt34-d1e534-d1e756",
+        "Z4Yt34-d1e478-d1e374",
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1454": {
+    "summary": "Answers the eighth argument with Cajetan: when Constance issued its decree on council and pope, it was not a universal council, because there was a schism between three claimants. Martin V confirmed only what was decided in a conciliar way against heretics; the decree was issued without inquiry and does not have the form of a definition.",
+    "claims": [
+      "The decree of Constance on the superiority of the council is not a definition of faith.",
+      "Martin V confirmed only the decrees of Constance against heretics."
+    ],
+    "concepts": [
+      "concilium Constantiense",
+      "concilium supra papam",
+      "Caietanus",
+      "conciliariter",
+      "schisma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e374",
+        "Z4Yt34-d1e523-d1e1705"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1543": {
+    "summary": "Answers the ninth argument. Eugenius IV moved the council of Basel to Ferrara and then Florence, and what the assembly did afterwards has no authority; the Church kept Eugenius as pope, and Fifth Lateran calls the later assembly a conventicle. Cano declines to discuss the Paris masters' appeal against Lateran but says that it gives scandal. The decrees of its second session were a mere repetition of Constance, passed by few bishops and without inquiry.",
+    "claims": [
+      "The council of Basel had no authority after Eugenius IV transferred it.",
+      "Its early decree on conciliar superiority was not a definition of faith."
+    ],
+    "concepts": [
+      "concilium Basiliense",
+      "translatio concilii",
+      "concilium supra papam",
+      "concilium Lateranense V",
+      "appellatio ad concilium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e411",
+        "Z4Yt34-d1e534-d1e1454"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1742": {
+    "summary": "Answers the tenth argument: unconfirmed plenary councils can be corrected by others, but no example can be found of a confirmed one that was. Augustine seems in any case to speak of laws, whose defects experience reveals, and not of the truth of faith, which is not learned by experience.",
+    "claims": [
+      "No council confirmed by the pope has been corrected in faith by a later one.",
+      "Laws and not truths of faith are corrected in the light of experience."
+    ],
+    "concepts": [
+      "emendatio conciliorum",
+      "experientia",
+      "lex",
+      "veritas fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e430"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1784": {
+    "summary": "Answers the eleventh argument: councils are not useless though the pope is a firm judge. He must define after due deliberation, and the council helps him in it, as James confirmed Peter's judgment from the prophets. What many have agreed on is also more readily accepted. Gregory of Nazianzus spoke from his experience of provincial synods.",
+    "claims": [
+      "A council helps the pope to judge and makes the faith more acceptable to the people.",
+      "The pope must define after deliberation and with counsel."
+    ],
+    "concepts": [
+      "utilitas concilii",
+      "Romanus pontifex",
+      "consilium",
+      "consensus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e454",
+        "Z4Yt34-d1e523-d1e1451"
+      ]
+    }
+  },
+  "Z4Yt34-d1e534-d1e1865": {
+    "summary": "Answers the last argument by defending Berengar's oath with Thomas Netter. The faithful say that they see and touch Christ when they see and touch the species, and in a question of faith the common sense of the faithful has no small weight. Christ's body has taken the place of the bread in such a way that whatever belonged to the bread by reason of its accidents, unless it is contrary to faith in the sacrament, is said of the body, so that it is truly broken and eaten.",
+    "claims": [
+      "Christ's body is truly said to be touched and broken by reason of the sacramental species.",
+      "The common sense of the faithful carries weight in a question of faith."
+    ],
+    "concepts": [
+      "Berengarius",
+      "eucharistia",
+      "species sacramentales",
+      "sensus fidelium",
+      "communicatio idiomatum",
+      "Thomas Waldensis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e478-d1e493",
+        "Z4Yt34-d1e460-d1e2459"
+      ]
+    }
+  }
+}

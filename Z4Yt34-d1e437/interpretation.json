@@ -1,0 +1,238 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:53:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e437.xml"
+  },
+  "Z4Yt34-d1e437": {
+    "summary": "Book 4, chapter 4 states Cano's doctrine of the Church's infallibility in four conclusions: the Church's faith cannot fail; it cannot err in what it believes, even blamelessly; this holds of the present Church as well as the ancient; and it holds of its pastors and teachers taken together. The ground is Christ's promise of the Spirit to the body as a whole. The Church adds no new revelation, but its assent is certain without the condition, required by Calvin and Bucer, that it should first be shown to have understood Scripture correctly.",
+    "claims": [
+      "The Church cannot err in what it believes as a doctrine of faith.",
+      "The pastors of the Church cannot all err together in faith.",
+      "The Church teaches as faith only what the apostles received."
+    ],
+    "concepts": [
+      "infallibilitas ecclesiae",
+      "indefectibilitas ecclesiae",
+      "Spiritus veritatis",
+      "pastores ecclesiae",
+      "iudicium fidei",
+      "verbum Dei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e437-d1e109",
+        "Z4Yt34-d1e437-d1e116",
+        "Z4Yt34-d1e437-d1e121",
+        "Z4Yt34-d1e437-d1e195",
+        "Z4Yt34-d1e437-d1e290",
+        "Z4Yt34-d1e437-d1e319",
+        "Z4Yt34-d1e437-d1e467",
+        "Z4Yt34-d1e437-d1e778",
+        "Z4Yt34-d1e437-d1e837",
+        "Z4Yt34-d1e437-d1e924"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e109": {
+    "summary": "Printed title of the chapter: on the authority of the Catholic Church in doctrine of faith.",
+    "claims": [],
+    "concepts": [
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e116": {
+    "summary": "First words of the opening sentence, which the next paragraph completes.",
+    "claims": [],
+    "concepts": [
+      "ecclesia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e121"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e121": {
+    "summary": "Announces that the Church's authority provides theologians with the firmest arguments, and first extends the meaning of 'church' to its rulers, in whom its authority chiefly resides. As Aristotle says, a city is above all its principal part, and in Scripture the elders act as the whole people. Four conclusions will follow.",
+    "claims": [
+      "The Church's authority provides the firmest arguments in theology.",
+      "The name 'church' can be given to its pastors, in whom its authority resides."
+    ],
+    "concepts": [
+      "auctoritas ecclesiae",
+      "pastores ecclesiae",
+      "repraesentatio ecclesiae",
+      "potestas ecclesiastica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e415-d1e268"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e195": {
+    "summary": "First conclusion: the faith of the Church cannot fail. The union of Christ and his bride rests on faith and cannot be dissolved; his kingdom is without end; and the gates of hell will not prevail.",
+    "claims": [
+      "The faith of the Church cannot fail."
+    ],
+    "concepts": [
+      "indefectibilitas ecclesiae",
+      "fides ecclesiae",
+      "sponsa Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e121"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e290": {
+    "summary": "Second conclusion: the Church cannot err in believing. Cano separates this from the weaker view that the Church will always keep faith and charity but might be blamelessly ignorant or mistaken on some point. The example is the Virgin's freedom from original sin, supposing for argument's sake that it had not been revealed.",
+    "claims": [
+      "The Church cannot err in what it believes."
+    ],
+    "concepts": [
+      "infallibilitas ecclesiae",
+      "error probabilis",
+      "immaculata conceptio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e195",
+        "Z4Yt34-d1e437-d1e319"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e319": {
+    "summary": "Completes the contrast and proves the second conclusion. On the weaker view a blameless error would not destroy the Church's faith, and Aquinas and Torquemada seem on the surface to hold this. Cano requires more: whatever the Church holds as a doctrine of faith is true. The body is moved by its head, so that its error would be Christ's; and the Spirit of truth was promised for ever, not to the apostles only but also to their successors.",
+    "claims": [
+      "Whatever the Church holds as a doctrine of faith is true.",
+      "An error of the Church in faith would be attributable to Christ its head.",
+      "The Spirit of truth was promised to the Church for ever and not to the apostles alone."
+    ],
+    "concepts": [
+      "infallibilitas ecclesiae",
+      "corpus Christi",
+      "Spiritus veritatis",
+      "promissio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e290"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e467": {
+    "summary": "Answers the reply that the promise was made to individual Christians. The Spirit, like the soul, belongs first to the whole body and to its members for its sake, according to their measure, so that a gift of the members must belong all the more to the body. If the Church could err in one doctrine it could also err about a book, and the argument 'the Church holds Matthew as canonical, therefore it is' would fail. Against Calvin and Bucer, who make the Church credible only when it speaks according to God's word rightly understood, Cano objects that this makes everything doubtful, since no judge remains to say when it has understood rightly; on that condition anyone at all should be believed.",
+    "claims": [
+      "The Spirit of truth belongs first to the whole Church and through it to its members.",
+      "If the Church could err in one doctrine, its testimony to the canon would also be uncertain.",
+      "To believe the Church only on condition that it interprets Scripture rightly is not to believe the Church."
+    ],
+    "concepts": [
+      "Spiritus veritatis",
+      "corpus Christi",
+      "infallibilitas ecclesiae",
+      "canon",
+      "fides conditionalis",
+      "Calvinus",
+      "interpretatio scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e319"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e778": {
+    "summary": "Corrects Calvin's account of the Catholic position. Catholics too bind faith to the word of God, and give the Church firm assent only in what they know to come from God; but they are certain that God governs it, so that it teaches nothing as faith that the apostles did not receive. The real disagreement is whether the apostles handed on anything unwritten.",
+    "claims": [
+      "Faith is bound inseparably to the word of God.",
+      "The Church teaches as faith only what was delivered to the apostles.",
+      "The dispute with the Lutherans turns on whether the apostles handed on anything unwritten."
+    ],
+    "concepts": [
+      "verbum Dei",
+      "revelatio",
+      "traditio",
+      "assensus fidei",
+      "novitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e467",
+        "Z4Yt34-d1e342-d1e553"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e837": {
+    "summary": "Third conclusion: the present and future Church, and not only the ancient one, cannot err in faith, since Christ's promises extend to the end of the world. Fourth conclusion, partly illegible here: not only the whole Church but also its leaders and pastors cannot err in faith. Cano means all of them together, since the error of a few pastors harms the faith no more than the error of a few believers.",
+    "claims": [
+      "The Church of every age is unable to err in faith.",
+      "The pastors and doctors of the Church cannot all err together in faith."
+    ],
+    "concepts": [
+      "infallibilitas ecclesiae",
+      "pastores ecclesiae",
+      "ecclesia praesens"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e319"
+      ]
+    }
+  },
+  "Z4Yt34-d1e437-d1e924": {
+    "summary": "Proves the fourth conclusion. God gave pastors and teachers so that the faithful should not be tossed about by every wind of doctrine. If all of them erred, the people would either have to follow them into error, and the whole Church would err, or to reject them, and its unity would be destroyed. The truth of faith cannot be sought from the common people: they cannot all be asked, and much belongs to doctrine of which they know nothing. The practice of councils, Hegesippus, Irenaeus, Cyprian and Augustine identifies the Church's mind with that of its bishops.",
+    "claims": [
+      "If all the pastors erred, the whole Church would err or be divided.",
+      "The judgment of doctrine belongs to pastors and teachers and not to the people."
+    ],
+    "concepts": [
+      "pastores ecclesiae",
+      "iudicium fidei",
+      "sensus fidelium",
+      "unitas ecclesiae",
+      "successio episcoporum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e437-d1e837",
+        "Z4Yt34-d1e404-d1e900"
+      ]
+    }
+  }
+}

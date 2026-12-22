@@ -1,0 +1,553 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T17:53:21Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "8d2570d76b6218a7d9bfe2d5407e5daec4f8f56f",
+    "generation_method": "hierarchical",
+    "source_file": "cod-se3E3d_Z4Yt34-d1e460.xml"
+  },
+  "Z4Yt34-d1e460": {
+    "summary": "Book 4, chapter 6 answers the arguments of chapter 1. Its main tool is the rule that what belongs to the best or largest part is said of the whole; with it Cano explains both the prophets' rebukes and the praises of the Church as holy and spotless. The wicked are parts, though not living members, of the Church, and secret heretics keep their place and power until they are excluded. The common sense of the faithful gives a certain argument in what concerns them all, but the judgment of doctrine belongs to the pastors. The Church is catholic by its faith as well as its extent, and is better known than the marks that Calvin proposes for finding it.",
+    "claims": [
+      "The common sense of the faithful is a certain argument in matters known to all.",
+      "The wicked are parts but not living members of the Church.",
+      "The Church is more evident than the marks proposed for recognizing it."
+    ],
+    "concepts": [
+      "sensus fidelium",
+      "synecdoche",
+      "membrum ecclesiae",
+      "haereticus occultus",
+      "catholicitas",
+      "notae ecclesiae",
+      "unitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "Z4Yt34-d1e460-d1e109",
+        "Z4Yt34-d1e460-d1e116",
+        "Z4Yt34-d1e460-d1e173",
+        "Z4Yt34-d1e460-d1e416",
+        "Z4Yt34-d1e460-d1e469",
+        "Z4Yt34-d1e460-d1e563",
+        "Z4Yt34-d1e460-d1e732",
+        "Z4Yt34-d1e460-d1e804",
+        "Z4Yt34-d1e460-d1e960",
+        "Z4Yt34-d1e460-d1e1275",
+        "Z4Yt34-d1e460-d1e1428",
+        "Z4Yt34-d1e460-d1e1465",
+        "Z4Yt34-d1e460-d1e1535",
+        "Z4Yt34-d1e460-d1e1637",
+        "Z4Yt34-d1e460-d1e1711",
+        "Z4Yt34-d1e460-d1e1722",
+        "Z4Yt34-d1e460-d1e1864",
+        "Z4Yt34-d1e460-d1e1871",
+        "Z4Yt34-d1e460-d1e2296",
+        "Z4Yt34-d1e460-d1e2459",
+        "Z4Yt34-d1e460-d1e2557",
+        "Z4Yt34-d1e460-d1e2607",
+        "Z4Yt34-d1e460-d1e2671",
+        "Z4Yt34-d1e460-d1e2693",
+        "Z4Yt34-d1e460-d1e2783",
+        "Z4Yt34-d1e460-d1e2788",
+        "Z4Yt34-d1e460-d1e2793",
+        "Z4Yt34-d1e460-d1e2798"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e109": {
+    "summary": "Printed title of the chapter: in which the arguments of the first chapter are refuted.",
+    "claims": [],
+    "concepts": [
+      "auctoritas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e116": {
+    "summary": "Answers the argument from the golden calf. Moses, Joshua and probably others did not consent; Aaron was not yet consecrated, and sinned through fear and not through unbelief. The claim concerns priests whom Christ has set over the Church.",
+    "claims": [
+      "Not all of Israel's leaders erred in worshipping the calf."
+    ],
+    "concepts": [
+      "idololatria",
+      "Aaron",
+      "pastores ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e221"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e173": {
+    "summary": "Answers the argument from Isaiah and Jeremiah with Augustine: Scripture often rebukes a whole people as if none were good, though some remained, as Ezekiel, the Psalms and Paul's letters show. Many of these prophecies also describe the Jews after the coming of the Messiah.",
+    "claims": [
+      "Scripture speaks of a whole people as wicked when only the greater part is so."
+    ],
+    "concepts": [
+      "synecdoche",
+      "ratio interpretandi",
+      "prophetia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e238"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e416": {
+    "summary": "Answers the argument for a hidden Church. The Church is a lamp on a stand. Even in the time of Elijah seven thousand were faithful, and the temple and priesthood in Jerusalem were known to them.",
+    "claims": [
+      "The Church is visible, and was visible even in Elijah's time."
+    ],
+    "concepts": [
+      "ecclesia visibilis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e286"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e469": {
+    "summary": "Adds that what befell the old people, whose commonwealth was to end, does not prove the same of the Church. Hilary's words are explained by Augustine: he was rebuking the timid and slow-witted in a time of confusion, when the strongest still stood out.",
+    "claims": [
+      "The Church can be obscured by scandals but remains visible in its strongest members."
+    ],
+    "concepts": [
+      "ecclesia visibilis",
+      "Ariani",
+      "Hilarius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e319",
+        "Z4Yt34-d1e404-d1e365"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e563": {
+    "summary": "Shows from Jerome that the ship was tossed but did not sink, and that in papal schisms the faith remains, though the pastors' judgments are uncertain without a certain head. To the argument from the falling away, Cano answers that it may have been fulfilled in Germany's defection from pope and emperor, and that Christ's words about faith on earth concern perfect faith. Faith cannot survive in one person only, since the Church is a collective name.",
+    "claims": [
+      "Without a certain head the judgments of pastors are weak and uncertain.",
+      "The faith of the Church cannot survive in a single person."
+    ],
+    "concepts": [
+      "schisma",
+      "defectio",
+      "fides perfecta",
+      "caput ecclesiae",
+      "indefectibilitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e319",
+        "Z4Yt34-d1e404-d1e365"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e732": {
+    "summary": "Completes the reply. Wheat and weeds last together to the end; the ceasing of the sacrifice refers to the end of the Synagogue; the smoke of the abyss fits Luther; and the Church's outward glory comes from its inward virtue.",
+    "claims": [],
+    "concepts": [
+      "ecclesia visibilis",
+      "sacrificium",
+      "Antichristus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e365"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e804": {
+    "summary": "Lays down a rule for the remaining arguments: what belongs to a part is often said of the whole, as we call a people warlike. The Church is called holy because of its good members and an enclosed garden because of the elect, who are its best part; Luther himself explains the matter by synecdoche. The ark is a figure of the Church because no one is saved outside it, not because everyone in it is saved.",
+    "claims": [
+      "What belongs to the principal part of the Church is rightly said of the whole.",
+      "The Church is called holy because of its good members."
+    ],
+    "concepts": [
+      "synecdoche",
+      "sanctitas ecclesiae",
+      "electi",
+      "arca Noe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e456"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e960": {
+    "summary": "Answers the rest of the argument about the predestined. Christ is Saviour of all and yet not all are saved; sons can be disinherited, and bad sons are still sons by baptism; Christ's fold includes goats until the judgment. 'They were not of us' refers to false disciples or false apostles, and even if it refers to the elect it does not follow that they were not in the Church.",
+    "claims": [
+      "Those who are not elect can be true parts of the Church.",
+      "Baptism makes sons of God even of those who later live badly."
+    ],
+    "concepts": [
+      "praedestinati",
+      "filii Dei",
+      "ovile Christi",
+      "baptismus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e456"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1275": {
+    "summary": "Answers the argument from the spotless Church. Augustine applies Paul's words to future glory, but Cano prefers to take them of the present effect of baptism, which removes every stain. The Church is holy and immaculate not in every part but in many members.",
+    "claims": [
+      "The Church is now immaculate in its newly baptized and holy members, though not in every part."
+    ],
+    "concepts": [
+      "ecclesia immaculata",
+      "baptismus",
+      "gloria",
+      "sanctitas ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e550"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1428": {
+    "summary": "Adds that 'immaculate' can also be said of those who are free from grave sin, though all contract some venial fault.",
+    "claims": [
+      "Those free from mortal sin can be called immaculate."
+    ],
+    "concepts": [
+      "ecclesia immaculata",
+      "peccatum veniale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e1275"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1465": {
+    "summary": "Draws the conclusion that the spotless Church still exists in some of its members, and begins to explain John's statement that those born of God do not sin. Bernard refers it to the predestined, and Augustine, followed by Aquinas, to sons of God in so far as they are such.",
+    "claims": [],
+    "concepts": [
+      "perfectio",
+      "filii Dei",
+      "peccatum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e1428",
+        "Z4Yt34-d1e404-d1e550"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1535": {
+    "summary": "Reports the grounds of Augustine's reading but prefers Jerome's, that John speaks of mortal sin only. The whole letter argues against those who thought faith sufficient without works.",
+    "claims": [
+      "John's statement that God's sons do not sin concerns mortal sin."
+    ],
+    "concepts": [
+      "peccatum mortale",
+      "fides et opera",
+      "caritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e1465"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1637": {
+    "summary": "Continues the explanation: a son of God cannot commit a crime while charity remains in him, but he can cast charity away. Cano applies this to contemporaries who neglect their neighbour and the commandments for the sake of little prayers and meditations, and falsely claim to know God.",
+    "claims": [
+      "Whoever keeps charity does not sin mortally, but charity can be lost.",
+      "Knowledge of God without love of neighbour is false."
+    ],
+    "concepts": [
+      "caritas",
+      "peccatum mortale",
+      "contemplatio",
+      "amor proximi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e1535"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1711": {
+    "summary": "Passes over the text from Hebrews as needing no answer.",
+    "claims": [],
+    "concepts": [
+      "ecclesia spiritualis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e550"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1722": {
+    "summary": "Answers the argument that a holy Church can contain only the holy. A people can be called holy though not all in it are, or because it is consecrated to God by baptism. Cano then distinguishes part from member: 'member' implies life, so that the wicked are parts of the Church but not members of it or of Christ. All that Augustine denies of the wicked concerns names that belong properly to the good.",
+    "claims": [
+      "The wicked are parts of the Church but not, properly speaking, members of it.",
+      "The Church is holy also because it is consecrated to God by baptism."
+    ],
+    "concepts": [
+      "pars ecclesiae",
+      "membrum ecclesiae",
+      "sanctitas ecclesiae",
+      "corpus Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e610",
+        "Z4Yt34-d1e404-d1e684"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1864": {
+    "summary": "Refers the tenth argument, on Christ's sheep, to what has been said.",
+    "claims": [],
+    "concepts": [
+      "ovile Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e778",
+        "Z4Yt34-d1e460-d1e960"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e1871": {
+    "summary": "Answers two arguments. The same people can be called holy because of the good and wicked because of the bad. On the Greeks: they are outside the one Church because they are schismatics, and also heretics, above all in denying the one pastor instituted in Peter. When a pope dies the Church remains one and keeps the Spirit, but is maimed, and its judgments in controversies are not so certain. In Ephesians Paul describes the perfect unity of the just; there is also a looser unity, and secret heretics who have not been excluded remain in the Church by baptism and the sacraments, so that a secretly heretical prelate keeps his power and is called head by reason of his place and not of life.",
+    "claims": [
+      "The Greeks are not in the Catholic Church, because of schism and heresy.",
+      "When the papal see is vacant the Church's judgments are less certain.",
+      "Secret heretics remain parts of the Church, and a secretly heretical prelate keeps his jurisdiction."
+    ],
+    "concepts": [
+      "unitas ecclesiae",
+      "schisma",
+      "ecclesia Graeca",
+      "sede vacante",
+      "haereticus occultus",
+      "iurisdictio",
+      "papa haereticus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e796",
+        "Z4Yt34-d1e404-d1e816"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2296": {
+    "summary": "Answers the argument from catholicity. The Church is universal in place and peoples, and also in its faith, which is one for all, everywhere and at all times; Vincent of Lérins's rule is quoted. It now extends to a new world. Yet even if the faith were confined to one province, that Church would be catholic because it keeps the faith that the apostles spread through the whole world.",
+    "claims": [
+      "A doctrine is catholic if it has been believed everywhere, always and by all.",
+      "The Church would remain catholic even if it were confined to one province."
+    ],
+    "concepts": [
+      "catholicitas",
+      "universalitas",
+      "quod semper quod ubique",
+      "novus orbis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e877"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2459": {
+    "summary": "Answers the argument that the sense of all the faithful cannot be known, by distinguishing two kinds of belief. On what concerns everyone equally, such as the incarnation, the common sense of the faithful is easily known and gives a certain argument. On what belongs to the learned, such as the canonicity of Hebrews, the people's opinion is not to be asked, and the wise among them believe what the Church believes. In neither case do people or scholars pass judgment, which belongs to pastors.",
+    "claims": [
+      "The common sense of the faithful gives a certain argument in matters that concern all of them equally.",
+      "In matters proper to the learned, only the judgment of the learned is to be sought.",
+      "The power to judge and define belongs only to the Church's pastors."
+    ],
+    "concepts": [
+      "sensus fidelium",
+      "fides implicita",
+      "doctores",
+      "pastores ecclesiae",
+      "iudicium fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e900"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2557": {
+    "summary": "Answers Calvin's two marks of the Church, pure preaching and right administration of the sacraments. They would be sound marks if there were someone to apply them, but each side claims them, as all heretics have, so that in every dispute the Church itself would be in question.",
+    "claims": [
+      "Calvin's marks of the Church cannot identify it, because each side claims them for itself."
+    ],
+    "concepts": [
+      "notae ecclesiae",
+      "Calvinus",
+      "iudex controversiarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e404-d1e900"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2607": {
+    "summary": "Argues that the Church is better known than the questions that Calvin raises, and that he contradicts himself, now admitting churches under the pope and now denying them. If all Catholics are idolaters, there was no good person among them before Luther.",
+    "claims": [
+      "The Church is better known than the marks proposed for recognizing it."
+    ],
+    "concepts": [
+      "notae ecclesiae",
+      "ecclesia visibilis",
+      "Calvinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2557"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2671": {
+    "summary": "Completes the dilemma: either there was no Church anywhere before Luther, against Christ's promises, or there were good people in the Catholic Church, and the Lutherans have left the true Church.",
+    "claims": [
+      "If there was no Church before Luther, Christ's promises failed."
+    ],
+    "concepts": [
+      "indefectibilitas ecclesiae",
+      "Lutherani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2607"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2693": {
+    "summary": "Adds that the Fathers whom everyone admits to be the Church's members stand with the Catholics, and that the name itself is a mark: Lutherans are named after a man and Christians after Christ. The closing sentence of the book begins here.",
+    "claims": [
+      "A sect named after a human teacher is not the Church of Christ."
+    ],
+    "concepts": [
+      "notae ecclesiae",
+      "nomen catholicum",
+      "patres"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2671"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2783": {
+    "summary": "Continuation of the closing sentence of the book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2693"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2788": {
+    "summary": "Continuation of the closing sentence, turning to the remaining places.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2783"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2793": {
+    "summary": "Continuation of the closing sentence.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2788"
+      ]
+    }
+  },
+  "Z4Yt34-d1e460-d1e2798": {
+    "summary": "Last word of the closing sentence, followed by the printed note marking the end of the fourth book.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "Z4Yt34-d1e460-d1e2793"
+      ]
+    }
+  }
+}
